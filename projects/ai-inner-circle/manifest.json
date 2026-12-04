@@ -1,0 +1,11 @@
+{
+  "checked_on": "2026-11-30",
+  "dataset_sha256": "c4806235ee91b0f52a472c8c8cc9dabe7382aa67f4e252691a77eade946e8674",
+  "counts": {
+    "people": 262,
+    "relationships": 1931,
+    "sources": 705,
+    "errors": 0
+  },
+  "reproducible": "npm run analyze:ai-inner-circle"
+}
