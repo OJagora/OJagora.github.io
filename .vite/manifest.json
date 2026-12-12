@@ -1,0 +1,103 @@
+{
+  "_AiEfficiencyPage-!~{008}~.js": {
+    "file": "assets/AiEfficiencyPage-LMT_oBdV.css",
+    "src": "_AiEfficiencyPage-!~{008}~.js"
+  },
+  "index.html": {
+    "file": "assets/index-DGMO5bsy.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/components/AiProfitabilityPage.jsx",
+      "src/components/AiUsageGrowthPage.jsx",
+      "src/components/AiEfficiencyPage.jsx",
+      "src/components/PretrainingLossPage.jsx",
+      "src/components/AiAccessGapPage.jsx",
+      "src/components/AiInnerCirclePage.jsx",
+      "src/components/PretrainingLossPage.jsx",
+      "src/components/AiProfitabilityPage.jsx",
+      "src/components/AiUsageGrowthPage.jsx",
+      "src/components/AiInnerCirclePage.jsx",
+      "src/components/AiAccessGapPage.jsx",
+      "src/components/AiEfficiencyPage.jsx"
+    ],
+    "css": [
+      "assets/index-DDh5WZqQ.css"
+    ]
+  },
+  "src/components/AiAccessGapPage.jsx": {
+    "file": "assets/AiAccessGapPage-Cay6wAkU.js",
+    "name": "AiAccessGapPage",
+    "src": "src/components/AiAccessGapPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiAccessGapPage-C3q2BQJE.css",
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/AiEfficiencyPage.jsx": {
+    "file": "assets/AiEfficiencyPage-W8nyKMAa.js",
+    "name": "AiEfficiencyPage",
+    "src": "src/components/AiEfficiencyPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/AiInnerCirclePage.jsx": {
+    "file": "assets/AiInnerCirclePage-CfGQ4wCc.js",
+    "name": "AiInnerCirclePage",
+    "src": "src/components/AiInnerCirclePage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiInnerCirclePage-sVJOiq2A.css"
+    ]
+  },
+  "src/components/AiProfitabilityPage.jsx": {
+    "file": "assets/AiProfitabilityPage-BIvoLoJn.js",
+    "name": "AiProfitabilityPage",
+    "src": "src/components/AiProfitabilityPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiProfitabilityPage-W7y4hBla.css"
+    ]
+  },
+  "src/components/AiUsageGrowthPage.jsx": {
+    "file": "assets/AiUsageGrowthPage-CvbrJJdW.js",
+    "name": "AiUsageGrowthPage",
+    "src": "src/components/AiUsageGrowthPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiUsageGrowthPage-30fZhIsg.css",
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/PretrainingLossPage.jsx": {
+    "file": "assets/PretrainingLossPage-tfcGB2WW.js",
+    "name": "PretrainingLossPage",
+    "src": "src/components/PretrainingLossPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/PretrainingLossPage-RXo2kgpY.css"
+    ]
+  }
+}

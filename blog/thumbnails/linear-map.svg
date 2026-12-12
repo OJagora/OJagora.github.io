@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#bfcede" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="#faf9f5" d="M0 0H640V360H0z"/>
+  <path fill="url(#grid)" d="M0 0H640V360H0z"/>
+  <path stroke="#64738b" d="M0 288H640M144 0V360"/>
+  <path fill="#2458c5" opacity=".12" d="M144 288l144-48 48-144-144 48z"/>
+  <g fill="none" stroke-width="5">
+    <g stroke-dasharray="10 8">
+      <path d="M144 288 480 48" stroke="#cd4527"/>
+      <path d="M144 288 288 240" stroke="#2458c5"/>
+      <path d="M144 288 192 144" stroke="#007969"/>
+    </g>
+    <path d="M144 288 240 240" stroke="#cd4527"/>
+    <path d="M144 288h48" stroke="#2458c5"/>
+    <path d="M144 288v-48" stroke="#007969"/>
+  </g>
+  <g stroke-width="3" stroke="#fff">
+    <circle cx="480" cy="48" r="9" fill="#cd4527"/>
+    <circle cx="240" cy="240" r="9" fill="#cd4527"/>
+    <circle cx="288" cy="240" r="9" fill="#2458c5"/>
+    <circle cx="192" cy="144" r="9" fill="#007969"/>
+  </g>
+  <g font-size="32" font-style="italic" font-family="Georgia,serif">
+    <text x="498" y="58" fill="#cd4527">f(v)</text>
+    <text x="305" y="247" fill="#2458c5">f(b₁)</text>
+    <text x="178" y="118" fill="#007969">f(b₂)</text>
+  </g>
+</svg>
