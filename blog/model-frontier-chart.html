@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'unsafe-inline'; img-src 'none'; font-src 'none'; connect-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Model intelligence vs. cost</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fff;
+      --foreground: #1a1c1f;
+      --border: #e2dfea;
+      --muted-foreground: #6d6d7e;
+      --popover: #fff;
+      --popover-foreground: #1a1c1f;
+      --blue: #4b2b7c;
+      --font-size-base: 14px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      padding: 0 0 24px;
+      background: #fff;
+      color: var(--foreground);
+      font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    #model-intelligence-cost { width: 100%; max-width: 736px; margin: 0 auto; color: var(--foreground); }
+    #model-intelligence-cost h1 { margin: 1.1rem 0; font-size: clamp(1.75rem, 4.2vw, 3rem); line-height: 1.04; letter-spacing: -.045em; color: #25104f; }
+    #model-intelligence-cost h1 em { font-family: Georgia, serif; font-weight: 500; color: #4b2b7c; }
+    #model-intelligence-cost .text-small { font-size: 13px; line-height: 1.6; }
+    #model-intelligence-cost .text-muted { color: var(--muted-foreground); }
+    #model-intelligence-cost .viz-row { display: flex; flex-wrap: wrap; align-items: center; }
+    #model-intelligence-cost .frontier-key { display: flex; }
+    @media (max-width: 460px) { body { padding: 0 0 24px; } }
+  </style>
+</head>
+<body>
+<div id="model-intelligence-cost">
+  <h1>Model intelligence <em>vs. cost</em></h1>
+  <p class="text-small"><a href="model-frontier-v4-chart.html" target="_top">View archived Intelligence Index v4 chart</a></p>
+  <p class="text-small">92 model families · 0 average scores across reasoning settings · single listed setting for the rest</p>
+  <div class="chart-controls">
+  <div class="cost-switch" role="group" aria-label="Choose cost measure">
+    <button type="button" data-cost-view="price" aria-pressed="true">Blended API price</button>
+    <button type="button" data-cost-view="task" aria-pressed="false">Cost per task</button>
+  </div>
+  <div class="cost-switch" role="group" aria-label="Choose frontier type">
+    <button type="button" data-frontier-view="year" aria-pressed="true">Year-end frontiers</button>
+    <button type="button" data-frontier-view="pareto" aria-pressed="false">Pareto line</button>
+  </div>
+  </div>
+  <details class="provider-filter">
+    <summary>Providers: <span data-provider-summary>All providers</span></summary>
+    <fieldset>
+      <legend class="text-small">Choose providers to compare</legend>
+      <div class="provider-actions">
+        <button type="button" data-provider-action="all">Select all</button>
+        <button type="button" data-provider-action="clear">Clear</button>
+      </div>
+      <div class="provider-options" data-provider-options></div>
+      <p class="text-small text-muted">Frontiers use the selected providers in both cost views.</p>
+    </fieldset>
+  </details>
+  <p class="text-small text-muted" data-view-note aria-live="polite">Blended API price per million tokens · 92 families shown</p>
+  <div class="viz-row" aria-label="Color represents model release date">
+    <span class="text-small">Release date</span>
+    <span class="text-small" data-earliest-release>Earliest release</span>
+    <span class="date-ramp" aria-hidden="true"></span>
+    <span class="text-small" data-latest-release>Latest release</span>
+  </div>
+  <div class="frontier-key">
+    <span class="frontier-swatch" aria-hidden="true"></span>
+    <span class="text-small" data-frontier-key>Year-end frontiers · current</span>
+  </div>
+  <div class="chart-host">
+    <svg class="chart" role="img" aria-label="Scatter plot of model family intelligence against cost. Higher scores are higher on the chart; lower costs are farther right. Use the controls above to choose providers and blended API token price or measured cost per Intelligence Index task. Dot color shows release date. The frontier control chooses year-end frontiers or a Pareto line for the selected providers.">
+      <desc>The blended-price view shows one dot per model family, with an arithmetic mean score across reasoning settings where measured. The task-cost view shows one dot per measured model configuration and effort setting. Blended API price uses Artificial Analysis's 7:2:1 cache-hit, input, and output token ratio. Each year-end frontier includes only models released by 31 December of that year.</desc>
+    </svg>
+    <div class="tooltip" role="tooltip"></div>
+  </div>
+  <p class="text-small text-muted">Data updated 19 December 2026 · Artificial Analysis Intelligence Index v5.1 · latest listed model release: <span class="latest-release-date">date shown on chart</span>. The blended-price view shows 92 model families, averaging scores and prices across listed settings. Prices use Artificial Analysis's 7:2:1 cache-hit, input, and output token ratio per million tokens. Only models with scores published for this index version are included; coverage of older releases may be limited. Source-estimated scores are marked in tooltips. Scores from different index versions are not directly comparable. The task-cost view shows 92 configurations with published benchmark costs, including actual token use, caching, and reasoning. Configurations without measured costs are omitted. Each year-end frontier includes models released by 31 December of its label year; “current” includes all shown releases. Frontiers use this dataset’s values, not archived historical prices or scores. The Pareto line connects models for which no selected model is both at least as capable and no more expensive, with at least one strict improvement. Colours span the earliest to latest release currently shown; all points have dark outlines for contrast.</p>
+  <p class="text-small text-muted">Sources: <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">Artificial Analysis Data API</a> · <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">Intelligence Index methodology</a></p>
+  <style>
+    #model-intelligence-cost { width: 100%; max-width: 736px; color: var(--foreground); }
+    #model-intelligence-cost .chart-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+    #model-intelligence-cost .cost-switch { display: inline-flex; gap: 4px; padding: 3px; border: 1px solid var(--border); border-radius: 7px; background: #f5f3fa; }
+    #model-intelligence-cost .cost-switch button { border: 0; border-radius: 5px; padding: 7px 10px; background: transparent; color: var(--foreground); font: inherit; cursor: pointer; }
+    #model-intelligence-cost .cost-switch button[aria-pressed="true"] { background: #25104f; color: var(--background, #fff); }
+    #model-intelligence-cost .cost-switch button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #model-intelligence-cost .provider-filter { margin-top: 10px; border: 1px solid var(--border); border-radius: 7px; background: var(--popover); }
+    #model-intelligence-cost .provider-filter summary { padding: 8px 10px; cursor: pointer; }
+    #model-intelligence-cost .provider-filter summary:focus-visible,
+    #model-intelligence-cost .provider-filter button:focus-visible,
+    #model-intelligence-cost .provider-filter input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #model-intelligence-cost .provider-filter fieldset { min-width: 0; margin: 0; padding: 8px 10px; border: 0; border-top: 1px solid var(--border); }
+    #model-intelligence-cost .provider-actions { display: flex; gap: 8px; margin-bottom: 8px; }
+    #model-intelligence-cost .provider-actions button { border: 1px solid var(--border); border-radius: 5px; padding: 5px 10px; background: var(--popover); color: var(--foreground); font: inherit; cursor: pointer; }
+    #model-intelligence-cost .provider-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 4px 12px; max-height: 200px; overflow-y: auto; padding: 3px; }
+    #model-intelligence-cost .provider-options label { display: flex; align-items: center; gap: 7px; min-height: 32px; cursor: pointer; }
+    #model-intelligence-cost .provider-options input { margin: 0; accent-color: var(--blue); }
+    #model-intelligence-cost .provider-filter p { margin: 8px 0 0; }
+    #model-intelligence-cost [data-view-note] { margin: 6px 0 0; }
+    #model-intelligence-cost .viz-row { gap: 8px; margin: 10px 0 6px; }
+    #model-intelligence-cost .frontier-key { display: flex; align-items: center; gap: 8px; margin: 0 0 2px; }
+    #model-intelligence-cost .frontier-swatch {
+      display: inline-block;
+      width: 24px;
+      height: 0;
+      border-top: 2px dotted #8b8b8b;
+    }
+    #model-intelligence-cost .date-ramp {
+      display: inline-block;
+      width: min(180px, 42vw);
+      height: 10px;
+      background: linear-gradient(90deg, #000004 0%, #4f0b6f 25%, #8c2981 45%, #de4968 65%, #fe9f6d 82%, #fcfdbf 100%);
+    }
+    #model-intelligence-cost .chart-host { position: relative; width: 100%; margin: 1rem 0; border: 1px solid var(--border); border-radius: 1rem; background: #fcfcfe; box-shadow: 0 7px 30px #25104f06; }
+    #model-intelligence-cost svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
+    #model-intelligence-cost svg.chart text { fill: var(--foreground); font-family: inherit; font-size: 12px; }
+    #model-intelligence-cost .grid line { stroke: var(--border); stroke-opacity: .72; }
+    #model-intelligence-cost .plot-frame { fill: none; stroke: var(--border); stroke-width: 1; }
+    #model-intelligence-cost .axis path { stroke: var(--border); }
+    #model-intelligence-cost .axis line { stroke: var(--border); }
+    #model-intelligence-cost .axis text { fill: var(--muted-foreground); }
+    #model-intelligence-cost svg.chart .frontier-line { fill: none; stroke: #8b8b8b; stroke-width: 2; stroke-dasharray: 2 4; stroke-linecap: round; }
+    #model-intelligence-cost svg.chart .frontier-label { fill: #666; font-size: 12px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
+    #model-intelligence-cost .mark { stroke: #36323d; stroke-width: 0.7px; }
+    #model-intelligence-cost .tooltip {
+      position: absolute;
+      display: none;
+      z-index: 2;
+      max-width: min(300px, calc(100% - 16px));
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      background: var(--popover);
+      color: var(--popover-foreground);
+      pointer-events: none;
+      font-size: var(--font-size-base);
+    }
+    #model-intelligence-cost .tooltip .text-small { color: var(--muted-foreground); }
+    #model-intelligence-cost a { color: var(--blue); }
+    @media (max-width: 420px) {
+      #model-intelligence-cost .date-ramp { width: min(120px, 34vw); }
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script>
+    (function () {
+      const root = document.getElementById("model-intelligence-cost");
+      const svg = d3.select(root.querySelector("svg.chart"));
+      const tip = root.querySelector(".tooltip");
+      const host = root.querySelector(".chart-host");
+      let costView = "price";
+      let frontierView = "year";
+      const records = [["Muse Glimmer (High)","Meta","2026-08-10",6,0.20800000000000002,1,6,6,0],["GLM-5.3-Flash (Max)","Z.ai","2026-08-26",26,0.101,1,26,26,0],["Grok 4.7 (High)","SpaceXAI","2026-09-21",33,1.35,1,33,33,0],["Grok 4.7 (Low)","SpaceXAI","2026-09-21",28,1.35,1,28,28,0],["Grok 4.7 (Xhigh)","SpaceXAI","2026-09-21",34,1.35,1,34,34,0],["MiMo-V2.6-Pro","Xiaomi","2026-09-21",27,0.17551999999999998,1,27,27,0],["Claude Opus 5.5 (High, Default Fallback)","Anthropic","2026-09-22",48,2.94,1,48,48,0],["Claude Opus 5.5 (Low, Default Fallback)","Anthropic","2026-09-22",32,2.94,1,32,32,0],["Claude Opus 5.5 (Max, Default Fallback)","Anthropic","2026-09-22",55,2.94,1,55,55,0],["Claude Opus 5.5 (Medium, Default Fallback)","Anthropic","2026-09-22",45,2.94,1,45,45,0],["Claude Opus 5.5 (Xhigh, Default Fallback)","Anthropic","2026-09-22",54,2.94,1,54,54,0],["GPT-6 Luna (High)","OpenAI","2026-09-22",19,0.077,1,19,19,0],["GPT-6 Luna (Low)","OpenAI","2026-09-22",9,0.077,1,9,9,0],["GPT-6 Luna (Max)","OpenAI","2026-09-22",24,0.077,1,24,24,0],["GPT-6 Luna (Medium)","OpenAI","2026-09-22",16,0.077,1,16,16,0],["GPT-6 Luna (Non-reasoning)","OpenAI","2026-09-22",9,0.077,1,9,9,0],["GPT-6 Luna (Xhigh)","OpenAI","2026-09-22",21,0.077,1,21,21,0],["Claude Sonnet 5.5 (High, Default Fallback)","Anthropic","2026-09-28",38,1.47,1,38,38,0],["Claude Sonnet 5.5 (Low, Default Fallback)","Anthropic","2026-09-28",23,1.47,1,23,23,0],["Claude Sonnet 5.5 (Max, Default Fallback)","Anthropic","2026-09-28",52,1.47,1,52,52,0],["Claude Sonnet 5.5 (Medium, Default Fallback)","Anthropic","2026-09-28",28,1.47,1,28,28,0],["Claude Sonnet 5.5 (Xhigh, Default Fallback)","Anthropic","2026-09-28",46,1.47,1,46,46,0],["Claude Haiku 5.5 (High)","Anthropic","2026-10-07",26,0.077,1,26,26,0],["Claude Haiku 5.5 (Low)","Anthropic","2026-10-07",17,0.077,1,17,17,0],["Claude Haiku 5.5 (Max)","Anthropic","2026-10-07",34,0.077,1,34,34,0],["Claude Haiku 5.5 (Medium)","Anthropic","2026-10-07",22,0.077,1,22,22,0],["Claude Haiku 5.5 (Xhigh)","Anthropic","2026-10-07",31,0.077,1,31,31,0],["Muse Wonder (High)","Meta","2026-10-12",36,2.94,1,36,36,0],["Muse Wonder (Max)","Meta","2026-10-12",40,2.94,1,40,40,0],["Nemotron 3.5 Super VL","NVIDIA","2026-10-15",13,0.10800000000000001,1,13,13,0],["Beam 1.0","Reflection","2026-10-16",15,0.22800000000000004,1,15,15,0],["DeepSeek V4.1 Flash 1017 (Max)","DeepSeek","2026-10-17",31,0.1842,1,31,31,0],["Kimi K3.1 Pro","Kimi","2026-10-23",43,1.54,1,43,43,0],["GPT-6.1 Terra (High)","OpenAI","2026-10-26",38,0.735,1,38,38,0],["GPT-6.1 Terra (Low)","OpenAI","2026-10-26",25,0.735,1,25,25,0],["GPT-6.1 Terra (Max)","OpenAI","2026-10-26",47,0.735,1,47,47,0],["GPT-6.1 Terra (Medium)","OpenAI","2026-10-26",34,0.735,1,34,34,0],["GPT-6.1 Terra (Non-reasoning)","OpenAI","2026-10-26",28,0.735,1,28,28,0],["GPT-6.1 Terra (Xhigh)","OpenAI","2026-10-26",41,0.735,1,41,41,0],["Gemini 4 Carbon (High)","Google","2026-10-28",55,2.94,1,55,55,0],["Gemini 4 Carbon (Low)","Google","2026-10-28",50,2.94,1,50,50,0],["Gemini 4 Carbon (Medium)","Google","2026-10-28",53,2.94,1,53,53,0],["Mistral Large 4 (High)","Mistral","2026-10-29",24,0.399,1,24,24,0],["Tencent Hy4","Tencent","2026-11-03",32,0.44539999999999996,1,32,32,0],["Inkling 2 Small","Thinking Machines","2026-11-05",28,0.181,1,28,28,0],["Claude Fable 5.2 (High, Default Fallback)","Anthropic","2026-11-09",58,5.74,1,58,58,0],["Claude Fable 5.2 (Low, Default Fallback)","Anthropic","2026-11-09",51,5.74,1,51,51,0],["Claude Fable 5.2 (Max, Default Fallback)","Anthropic","2026-11-09",62,5.74,1,62,62,0],["Claude Fable 5.2 (Medium, Default Fallback)","Anthropic","2026-11-09",54,5.74,1,54,54,0],["Claude Fable 5.2 (Xhigh, Default Fallback)","Anthropic","2026-11-09",59,5.74,1,59,59,0],["Gemini 4 Hydrogen (High)","Google","2026-11-12",47,1.1025,1,47,47,0],["Gemini 4 Hydrogen (Low)","Google","2026-11-12",22,1.1025,1,22,22,0],["Gemini 4 Hydrogen (Medium)","Google","2026-11-12",36,1.1025,1,36,36,0],["Gemini 4 Hydrogen (Xhigh)","Google","2026-11-12",50,1.1025,1,50,50,0],["Qwen4 Max","Alibaba","2026-11-16",39,0.8025,1,39,39,0],["Tencent Hy4 Flash","Tencent","2026-11-16",22,0.04410000000000001,1,22,22,0],["GPT-6.2 Sol (High)","OpenAI","2026-11-17",51,1.47,1,51,51,0],["GPT-6.2 Sol (Low)","OpenAI","2026-11-17",36,1.47,1,36,36,0],["GPT-6.2 Sol (Max)","OpenAI","2026-11-17",54,1.47,1,54,54,0],["GPT-6.2 Sol (Medium)","OpenAI","2026-11-17",48,1.47,1,48,48,0],["GPT-6.2 Sol (Xhigh)","OpenAI","2026-11-17",52,1.47,1,52,52,0],["Gemini 4 Neon (High)","Google","2026-11-18",57,2.205,1,57,57,0],["Gemini 4 Neon (Low)","Google","2026-11-18",39,2.205,1,39,39,0],["Gemini 4 Neon (Medium)","Google","2026-11-18",51,2.205,1,51,51,0],["Gemini 4 Neon (Xhigh)","Google","2026-11-18",59,2.205,1,59,59,0],["Inkling 2 Mini","Thinking Machines","2026-11-20",19,0.0905,1,19,19,0],["ERNIE 5.5 Flash Preview","Baidu","2026-11-23",29,0.1886,1,29,29,0],["Step 5","StepFun","2026-11-30",36,0.54,1,36,36,0],["Amazon Ergo","Amazon","2026-12-01",35,0.521,1,35,35,0],["GLM-5.4 (Low)","Z.ai","2026-12-02",27,0.9019999999999999,1,27,27,0],["GLM-5.4 (Max)","Z.ai","2026-12-02",37,0.9019999999999999,1,37,37,0],["MiniMax-M4 (Low)","MiniMax","2026-12-03",37,0.5050000000000001,1,37,37,0],["MiniMax-M4 (Max)","MiniMax","2026-12-03",43,0.5050000000000001,1,43,43,0],["Qwen4 35B A3B (Non-reasoning)","Alibaba","2026-12-04",14,0.0501,1,14,14,0],["Qwen4 35B A3B (Xhigh)","Alibaba","2026-12-04",24,0.0501,1,24,24,0],["Ling 3.2 Flash","InclusionAI","2026-12-05",29,0.0475,1,29,29,0],["Muse Ember 1.1 (Max)","Meta","2026-12-08",37,0.0504,1,37,37,0],["Solar Mini 4.5","Upstage","2026-12-08",23,0.067,1,23,23,0],["GPT-6.3 Astra (High)","OpenAI","2026-12-11",58,5.88,1,58,58,0],["GPT-6.3 Astra (Low)","OpenAI","2026-12-11",39,5.88,1,39,39,0],["GPT-6.3 Astra (Max)","OpenAI","2026-12-11",61,5.88,1,61,61,0],["GPT-6.3 Astra (Medium)","OpenAI","2026-12-11",54,5.88,1,54,54,0],["GPT-6.3 Astra (Xhigh)","OpenAI","2026-12-11",59,5.88,1,59,59,0],["DeepSeek V4.1 Flash 1214 (High)","DeepSeek","2026-12-14",36,0.1842,1,36,36,0],["DeepSeek V4.1 Flash 1214 (Max)","DeepSeek","2026-12-14",38,0.1842,1,38,38,0],["Mistral 5 Flash (Max)","Mistral","2026-12-17",37,0.11949999999999998,1,37,37,0],["Mistral 5 Nano (Max)","Mistral","2026-12-17",33,0.058750000000000004,1,33,33,0],["Gemini Helium (High)","Google","2026-12-18",50,1.1025,1,50,50,0],["Gemini Helium (Low)","Google","2026-12-18",25,1.1025,1,25,25,0],["Gemini Helium (Medium)","Google","2026-12-18",40,1.1025,1,40,40,0],["Gemini Helium (Minimal)","Google","2026-12-18",21,1.1025,1,21,21,0],["Gemini Helium (Xhigh)","Google","2026-12-18",55,1.1025,1,55,55,0]].map(function (r) {
+        return { name: r[0], provider: r[1], date: new Date(r[2] + "T00:00:00Z"),
+          score: r[3], price: r[4], settings: r[5], low: r[6], high: r[7], estimatedSettings: r[8] };
+      });
+      const taskRecords = [["Muse Glimmer (High)","Meta","2026-08-10",6,0.17,0.20800000000000002,false],["GLM-5.3-Flash (Max)","Z.ai","2026-08-26",26,0.81,0.101,false],["Grok 4.7 (High)","SpaceXAI","2026-09-21",33,11.31,1.35,false],["Grok 4.7 (Low)","SpaceXAI","2026-09-21",28,4.28,1.35,false],["Grok 4.7 (Xhigh)","SpaceXAI","2026-09-21",34,14.89,1.35,false],["MiMo-V2.6-Pro","Xiaomi","2026-09-21",27,0.32,0.17551999999999998,false],["Claude Opus 5.5 (High, Default Fallback)","Anthropic","2026-09-22",48,4.17,2.94,false],["Claude Opus 5.5 (Low, Default Fallback)","Anthropic","2026-09-22",32,1.16,2.94,false],["Claude Opus 5.5 (Max, Default Fallback)","Anthropic","2026-09-22",55,12.22,2.94,false],["Claude Opus 5.5 (Medium, Default Fallback)","Anthropic","2026-09-22",45,2.91,2.94,false],["Claude Opus 5.5 (Xhigh, Default Fallback)","Anthropic","2026-09-22",54,7.4,2.94,false],["GPT-6 Luna (High)","OpenAI","2026-09-22",19,0.11,0.077,false],["GPT-6 Luna (Low)","OpenAI","2026-09-22",9,0.0048,0.077,false],["GPT-6 Luna (Max)","OpenAI","2026-09-22",24,0.27,0.077,false],["GPT-6 Luna (Medium)","OpenAI","2026-09-22",16,0.0524,0.077,false],["GPT-6 Luna (Non-reasoning)","OpenAI","2026-09-22",9,0.16,0.077,false],["GPT-6 Luna (Xhigh)","OpenAI","2026-09-22",21,0.16,0.077,false],["Claude Sonnet 5.5 (High, Default Fallback)","Anthropic","2026-09-28",38,1.98,1.47,false],["Claude Sonnet 5.5 (Low, Default Fallback)","Anthropic","2026-09-28",23,0.63,1.47,false],["Claude Sonnet 5.5 (Max, Default Fallback)","Anthropic","2026-09-28",52,12.25,1.47,false],["Claude Sonnet 5.5 (Medium, Default Fallback)","Anthropic","2026-09-28",28,0.94,1.47,false],["Claude Sonnet 5.5 (Xhigh, Default Fallback)","Anthropic","2026-09-28",46,4.96,1.47,false],["Claude Haiku 5.5 (High)","Anthropic","2026-10-07",26,0.84,0.077,false],["Claude Haiku 5.5 (Low)","Anthropic","2026-10-07",17,0.18,0.077,false],["Claude Haiku 5.5 (Max)","Anthropic","2026-10-07",34,2.28,0.077,false],["Claude Haiku 5.5 (Medium)","Anthropic","2026-10-07",22,0.46,0.077,false],["Claude Haiku 5.5 (Xhigh)","Anthropic","2026-10-07",31,1.33,0.077,false],["Muse Wonder (High)","Meta","2026-10-12",36,5.21,2.94,false],["Muse Wonder (Max)","Meta","2026-10-12",40,7.83,2.94,false],["Nemotron 3.5 Super VL","NVIDIA","2026-10-15",13,0.87,0.10800000000000001,false],["Beam 1.0","Reflection","2026-10-16",15,0.41,0.22800000000000004,false],["DeepSeek V4.1 Flash 1017 (Max)","DeepSeek","2026-10-17",31,0.69,0.1842,false],["Kimi K3.1 Pro","Kimi","2026-10-23",43,4.59,1.54,false],["GPT-6.1 Terra (High)","OpenAI","2026-10-26",38,0.31,0.735,false],["GPT-6.1 Terra (Low)","OpenAI","2026-10-26",25,0.0783,0.735,false],["GPT-6.1 Terra (Max)","OpenAI","2026-10-26",47,1.08,0.735,false],["GPT-6.1 Terra (Medium)","OpenAI","2026-10-26",34,0.2,0.735,false],["GPT-6.1 Terra (Non-reasoning)","OpenAI","2026-10-26",28,0.27,0.735,false],["GPT-6.1 Terra (Xhigh)","OpenAI","2026-10-26",41,0.46,0.735,false],["Gemini 4 Carbon (High)","Google","2026-10-28",55,8.8,2.94,false],["Gemini 4 Carbon (Low)","Google","2026-10-28",50,8.01,2.94,false],["Gemini 4 Carbon (Medium)","Google","2026-10-28",53,7.53,2.94,false],["Mistral Large 4 (High)","Mistral","2026-10-29",24,2.77,0.399,false],["Tencent Hy4","Tencent","2026-11-03",32,1.19,0.44539999999999996,false],["Inkling 2 Small","Thinking Machines","2026-11-05",28,1.37,0.181,false],["Claude Fable 5.2 (High, Default Fallback)","Anthropic","2026-11-09",58,11,5.74,false],["Claude Fable 5.2 (Low, Default Fallback)","Anthropic","2026-11-09",51,3.74,5.74,false],["Claude Fable 5.2 (Max, Default Fallback)","Anthropic","2026-11-09",62,32.63,5.74,false],["Claude Fable 5.2 (Medium, Default Fallback)","Anthropic","2026-11-09",54,4.61,5.74,false],["Claude Fable 5.2 (Xhigh, Default Fallback)","Anthropic","2026-11-09",59,18.26,5.74,false],["Gemini 4 Hydrogen (High)","Google","2026-11-12",47,2.17,1.1025,false],["Gemini 4 Hydrogen (Low)","Google","2026-11-12",22,0.41,1.1025,false],["Gemini 4 Hydrogen (Medium)","Google","2026-11-12",36,0.9,1.1025,false],["Gemini 4 Hydrogen (Xhigh)","Google","2026-11-12",50,3.61,1.1025,false],["Qwen4 Max","Alibaba","2026-11-16",39,3.72,0.8025,false],["Tencent Hy4 Flash","Tencent","2026-11-16",22,0.0675,0.04410000000000001,false],["GPT-6.2 Sol (High)","OpenAI","2026-11-17",51,0.65,1.47,false],["GPT-6.2 Sol (Low)","OpenAI","2026-11-17",36,0.22,1.47,false],["GPT-6.2 Sol (Max)","OpenAI","2026-11-17",54,1.14,1.47,false],["GPT-6.2 Sol (Medium)","OpenAI","2026-11-17",48,0.47,1.47,false],["GPT-6.2 Sol (Xhigh)","OpenAI","2026-11-17",52,0.73,1.47,false],["Gemini 4 Neon (High)","Google","2026-11-18",57,4.39,2.205,false],["Gemini 4 Neon (Low)","Google","2026-11-18",39,1.02,2.205,false],["Gemini 4 Neon (Medium)","Google","2026-11-18",51,2.18,2.205,false],["Gemini 4 Neon (Xhigh)","Google","2026-11-18",59,7.52,2.205,false],["Inkling 2 Mini","Thinking Machines","2026-11-20",19,0.71,0.0905,false],["ERNIE 5.5 Flash Preview","Baidu","2026-11-23",29,1.29,0.1886,false],["Step 5","StepFun","2026-11-30",36,1.93,0.54,false],["Amazon Ergo","Amazon","2026-12-01",35,2.12,0.521,false],["GLM-5.4 (Low)","Z.ai","2026-12-02",27,3.47,0.9019999999999999,false],["GLM-5.4 (Max)","Z.ai","2026-12-02",37,6.62,0.9019999999999999,false],["MiniMax-M4 (Low)","MiniMax","2026-12-03",37,1.49,0.5050000000000001,false],["MiniMax-M4 (Max)","MiniMax","2026-12-03",43,1.91,0.5050000000000001,false],["Qwen4 35B A3B (Non-reasoning)","Alibaba","2026-12-04",14,0.94,0.0501,false],["Qwen4 35B A3B (Xhigh)","Alibaba","2026-12-04",24,0.71,0.0501,false],["Ling 3.2 Flash","InclusionAI","2026-12-05",29,1.05,0.0475,false],["Muse Ember 1.1 (Max)","Meta","2026-12-08",37,0.0882,0.0504,false],["Solar Mini 4.5","Upstage","2026-12-08",23,1.16,0.067,false],["GPT-6.3 Astra (High)","OpenAI","2026-12-11",58,2.39,5.88,false],["GPT-6.3 Astra (Low)","OpenAI","2026-12-11",39,0.41,5.88,false],["GPT-6.3 Astra (Max)","OpenAI","2026-12-11",61,8.06,5.88,false],["GPT-6.3 Astra (Medium)","OpenAI","2026-12-11",54,1.2,5.88,false],["GPT-6.3 Astra (Xhigh)","OpenAI","2026-12-11",59,3.37,5.88,false],["DeepSeek V4.1 Flash 1214 (High)","DeepSeek","2026-12-14",36,0.96,0.1842,false],["DeepSeek V4.1 Flash 1214 (Max)","DeepSeek","2026-12-14",38,0.97,0.1842,false],["Mistral 5 Flash (Max)","Mistral","2026-12-17",37,0.99,0.11949999999999998,false],["Mistral 5 Nano (Max)","Mistral","2026-12-17",33,0.56,0.058750000000000004,false],["Gemini Helium (High)","Google","2026-12-18",50,2.28,1.1025,false],["Gemini Helium (Low)","Google","2026-12-18",25,0.21,1.1025,false],["Gemini Helium (Medium)","Google","2026-12-18",40,0.91,1.1025,false],["Gemini Helium (Minimal)","Google","2026-12-18",21,0.15,1.1025,false],["Gemini Helium (Xhigh)","Google","2026-12-18",55,3.8,1.1025,false]].map(function (r) {
+        return { name: r[0], provider: r[1], date: new Date(r[2] + "T00:00:00Z"),
+          score: r[3], taskCost: r[4], price: r[5], estimated: r[6] };
+      });
+      const providers = Array.from(new Set(records.concat(taskRecords).map(function (d) {
+        return d.provider;
+      }))).sort(function (a, b) { return a.localeCompare(b); });
+      const selectedProviders = new Set(providers);
+      const providerOptions = root.querySelector("[data-provider-options]");
+      providers.forEach(function (provider) {
+        const label = document.createElement("label");
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.dataset.provider = provider;
+        checkbox.checked = true;
+        label.append(checkbox, document.createTextNode(provider));
+        providerOptions.append(label);
+        checkbox.addEventListener("change", function () {
+          if (checkbox.checked) selectedProviders.add(provider); else selectedProviders.delete(provider);
+          draw();
+        });
+      });
+      root.querySelectorAll("[data-provider-action]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          selectedProviders.clear();
+          if (button.dataset.providerAction === "all") {
+            providers.forEach(function (provider) { selectedProviders.add(provider); });
+          }
+          providerOptions.querySelectorAll("input").forEach(function (checkbox) {
+            checkbox.checked = selectedProviders.has(checkbox.dataset.provider);
+          });
+          draw();
+        });
+      });
+      const latestReleaseDate = d3.max(records, function (d) { return d.date; });
+      const latestReleaseLabel = d3.utcFormat("%d %b %Y")(latestReleaseDate);
+      root.querySelector(".latest-release-date").textContent = latestReleaseLabel;
+      function cross(a, b, c) {
+        const ax = Math.log(a.cost), bx = Math.log(b.cost), cx = Math.log(c.cost);
+        return (bx - ax) * (c.score - a.score) - (b.score - a.score) * (cx - ax);
+      }
+      function buildFrontier(source, label) {
+        if (!source.length) return null;
+        const sortedPrices = source.slice().sort(function (a, b) {
+          return a.cost - b.cost || b.score - a.score;
+        });
+        const priceLeaders = sortedPrices.filter(function (d, i) {
+          return i === 0 || d.cost !== sortedPrices[i - 1].cost;
+        });
+        if (priceLeaders.length === 1) {
+          return { label: label, slope: 0, intercept: priceLeaders[0].score };
+        }
+        const upperHull = [];
+        priceLeaders.forEach(function (d) {
+          while (upperHull.length >= 2 && cross(upperHull[upperHull.length - 2], upperHull[upperHull.length - 1], d) >= 0) {
+            upperHull.pop();
+          }
+          upperHull.push(d);
+        });
+        const bestScore = d3.max(source, function (d) { return d.score; });
+        const bestScoreIndex = upperHull.findIndex(function (d) { return d.score === bestScore; });
+        const pair = bestScoreIndex > 0
+          ? [upperHull[bestScoreIndex - 1], upperHull[bestScoreIndex]]
+          : upperHull.slice(0, 2);
+        const slope = (pair[1].score - pair[0].score) /
+          (Math.log(pair[1].cost) - Math.log(pair[0].cost));
+        return { label: label, slope: slope, intercept: pair[0].score - slope * Math.log(pair[0].cost) };
+      }
+      function paretoPoints(source) {
+        const sorted = source.slice().sort(function (a, b) {
+          return a.cost - b.cost || b.score - a.score;
+        });
+        let best = -Infinity;
+        return sorted.filter(function (d) {
+          if (d.score <= best) return false;
+          best = d.score;
+          return true;
+        });
+      }
+      const firstReleaseYear = d3.min(records, function (d) { return d.date.getUTCFullYear(); });
+      const currentYear = latestReleaseDate.getUTCFullYear();
+      const magmaStops = d3.range(33).map(function (i) {
+        const t = i / 32;
+        return d3.interpolateMagma(t) + " " + (t * 100) + "%";
+      });
+      const dateRamp = root.querySelector(".date-ramp");
+      const dateFormat = d3.utcFormat("%b %-d, %Y");
+      const money = function (v) {
+        if (v >= 100) return "$" + d3.format(".0f")(v);
+        if (v >= 10) return "$" + d3.format(".1f")(v).replace(/\.0$/, "");
+        if (v >= 1) return "$" + d3.format(".2f")(v).replace(/0+$/, "").replace(/\.$/, "");
+        return "$" + d3.format(".2~g")(v);
+      };
+      const taskMoney = function (v) {
+        return "$" + d3.format(v < 0.01 ? ".3~g" : ".3~f")(v);
+      };
+      const esc = function (s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      };
+      let tree;
+      let hideTimer;
+      function hideTip() { tip.style.display = "none"; }
+      function showTip(d, event) {
+        clearTimeout(hideTimer);
+        const effortLine = costView === "task" ? "" : d.settings > 1
+          ? "<div>" + d.settings + " settings averaged · range " + d.low.toFixed(1) + "–" + d.high.toFixed(1) + "</div>"
+          : "<div>Single listed setting</div>";
+        const costLine = costView === "task"
+          ? "<div>" + taskMoney(d.taskCost) + " / Intelligence Index task</div>" +
+            (Number.isFinite(d.price) ? "<div class=\"text-small\">" + money(d.price) + " / 1M tokens blended</div>" : "")
+          : "<div>" + money(d.price) + " / 1M tokens blended</div>";
+        tip.innerHTML = "<strong>" + esc(d.name) + "</strong>" +
+          '<div class="text-small">' + esc(d.provider) + " · released " + dateFormat(d.date) + "</div>" +
+          "<div>" + (costView === "price" ? "Mean score " : "Index score ") + d.score.toFixed(2) + "</div>" +
+          costLine + effortLine + (d.estimatedSettings > 0
+            ? "<div class=\"text-small\">Source estimates: " + d.estimatedSettings + " of " + d.settings + " settings</div>"
+            : d.estimated ? "<div class=\"text-small\">Source-estimated index score</div>" : "");
+        tip.style.display = "block";
+        const box = host.getBoundingClientRect();
+        const x0 = event.clientX - box.left + 12;
+        const y0 = event.clientY - box.top + 12;
+        const left = Math.max(4, Math.min(x0, box.width - tip.offsetWidth - 4));
+        const top = Math.max(4, Math.min(y0, box.height - tip.offsetHeight - 4));
+        tip.style.left = left + "px";
+        tip.style.top = top + "px";
+      }
+      function draw() {
+        hideTip();
+        root.querySelector("[data-provider-summary]").textContent = selectedProviders.size === providers.length
+          ? "All providers" : selectedProviders.size === 0 ? "None selected"
+          : selectedProviders.size <= 2 ? providers.filter(function (provider) {
+            return selectedProviders.has(provider);
+          }).join(", ") : selectedProviders.size + " selected";
+        const activeRecords = (costView === "price" ? records : taskRecords).filter(function (d) {
+          return selectedProviders.has(d.provider);
+        }).map(function (d) {
+          return Object.assign({ cost: costView === "price" ? d.price : d.taskCost }, d);
+        });
+        const visibleDates = d3.extent(activeRecords, function (d) { return d.date; });
+        const hasDates = activeRecords.length > 0;
+        const singleDate = hasDates && +visibleDates[0] === +visibleDates[1];
+        const formatRelease = d3.utcFormat("%d %b %Y");
+        root.querySelector("[data-earliest-release]").textContent = hasDates
+          ? formatRelease(visibleDates[0]) : "No models shown";
+        root.querySelector("[data-latest-release]").textContent = hasDates
+          ? formatRelease(visibleDates[1]) : "";
+        dateRamp.style.background = !hasDates ? "#d3d3d3" : singleDate
+          ? d3.interpolateMagma(0.5) : "linear-gradient(90deg, " + magmaStops.join(", ") + ")";
+        const color = hasDates && !singleDate
+          ? d3.scaleSequential(visibleDates, d3.interpolateMagma)
+          : function () { return d3.interpolateMagma(0.5); };
+        root.querySelector("[data-view-note]").textContent = costView === "price"
+          ? "Blended API price per million tokens · " + activeRecords.length + " families shown"
+          : "Measured Intelligence Index cost per task · " + activeRecords.length + " configurations shown";
+        root.querySelectorAll("[data-cost-view]").forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.costView === costView));
+        });
+        root.querySelectorAll("[data-frontier-view]").forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.frontierView === frontierView));
+        });
+        root.querySelector("[data-frontier-key]").textContent = frontierView === "year"
+          ? "Year-end frontiers · current" : "Pareto line · selected providers";
+        const frontiers = [];
+        for (let year = firstReleaseYear; year < currentYear; year += 1) {
+          const yearEnd = new Date(Date.UTC(year, 11, 31, 23, 59, 59, 999));
+          const frontier = buildFrontier(activeRecords.filter(function (d) { return d.date <= yearEnd; }), String(year));
+          if (frontier) frontiers.push(frontier);
+        }
+        const currentFrontier = buildFrontier(activeRecords, "current");
+        if (currentFrontier) frontiers.push(currentFrontier);
+        const width = Math.max(320, Math.round(host.getBoundingClientRect().width));
+        const height = width < 460 ? 470 : 520;
+        const margin = { top: 16, right: 16, bottom: 76, left: 68 };
+        const plotW = width - margin.left - margin.right;
+        const plotH = height - margin.top - margin.bottom;
+        svg.attr("viewBox", "0 0 " + width + " " + height);
+        svg.selectAll("*:not(title):not(desc)").remove();
+        if (!activeRecords.length) {
+          tree = null;
+          svg.attr("viewBox", "0 0 " + width + " 120");
+          svg.append("text").attr("text-anchor", "middle")
+            .attr("x", width / 2).attr("y", 50)
+            .text(selectedProviders.size ? "No models with this cost measure." : "No providers selected.");
+          svg.append("text").attr("text-anchor", "middle")
+            .attr("x", width / 2).attr("y", 74).text("Choose providers above to show models.");
+          return;
+        }
+        const g = svg.append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+        const priceExtent = d3.extent(activeRecords, function (d) { return d.cost; });
+        const scoreExtent = d3.extent(activeRecords, function (d) { return d.score; });
+        const x = d3.scaleLog()
+          .domain([Math.max(0.001, priceExtent[0] / 1.4), priceExtent[1] * 1.4])
+          .range([plotW, 0])
+          .clamp(true);
+        const yPad = Math.max(1, (scoreExtent[1] - scoreExtent[0]) * 0.06);
+        const y = d3.scaleLinear()
+          .domain([Math.min(0, scoreExtent[0]), scoreExtent[1] + yPad])
+          .range([plotH, 0])
+          .nice();
+        g.append("rect").attr("class", "plot-frame")
+          .attr("data-chart-frame", "")
+          .attr("x", 0).attr("y", 0).attr("width", plotW).attr("height", plotH);
+        const yAxis = d3.axisLeft(y).ticks(width < 420 ? 4 : 6).tickSize(-plotW).tickPadding(7);
+        g.append("g").attr("class", "grid").call(yAxis.tickFormat(""));
+        const costTicks = [0.001, 0.01, 0.1, 1, 10, 100, 1000].filter(function (v) {
+          return v >= priceExtent[0] / 1.4 && v <= priceExtent[1] * 1.4;
+        });
+        if (width < 420 && costTicks.length > 4) costTicks.splice(1, costTicks.length - 3);
+        const xAxis = d3.axisBottom(x).tickValues(costTicks).tickFormat(money).tickSize(-plotH).tickPadding(8);
+        g.append("g").attr("class", "grid").attr("transform", "translate(0," + plotH + ")")
+          .call(xAxis.tickFormat(""));
+        g.append("g").attr("class", "axis").call(d3.axisLeft(y).ticks(width < 420 ? 4 : 6).tickSize(0).tickPadding(7));
+        g.append("g").attr("class", "axis").attr("transform", "translate(0," + plotH + ")")
+          .call(d3.axisBottom(x).tickValues(costTicks).tickFormat(money).tickSize(0).tickPadding(8));
+        svg.append("text").attr("class", "axis-title").attr("data-axis", "y")
+          .attr("text-anchor", "middle")
+          .attr("transform", "translate(15," + (margin.top + plotH / 2) + ") rotate(-90)")
+          .text("Intelligence Index score");
+        svg.append("text").attr("class", "axis-title").attr("data-axis", "x")
+          .attr("text-anchor", "middle")
+          .attr("x", margin.left + plotW / 2).attr("y", height - 12)
+          .text(costView === "price" ? "Blended API price per 1M tokens · cheaper to the right" : "Measured cost per Intelligence Index task · cheaper to the right");
+        const frontierGeometry = (frontierView === "year" ? frontiers : []).map(function (frontier) {
+          const intercept = frontier.intercept;
+          let logMin = Math.log(x.domain()[0]);
+          let logMax = Math.log(x.domain()[1]);
+          if (frontier.slope !== 0) {
+            const yDomain = y.domain();
+            const logScoreMin = (yDomain[0] - intercept) / frontier.slope;
+            const logScoreMax = (yDomain[1] - intercept) / frontier.slope;
+            logMin = Math.max(logMin, Math.min(logScoreMin, logScoreMax));
+            logMax = Math.min(logMax, Math.max(logScoreMin, logScoreMax));
+          }
+          const points = [logMin, logMax].map(function (logPrice) {
+            return { cost: Math.exp(logPrice), score: intercept + frontier.slope * logPrice };
+          });
+          const left = points[1], right = points[0];
+          const leftX = x(left.cost), leftY = y(left.score);
+          const rightX = x(right.cost), rightY = y(right.score);
+          const dx = rightX - leftX, dy = rightY - leftY;
+          const length = Math.hypot(dx, dy) || 1;
+          const roomAbove = 22;
+          const shiftAlong = leftY < roomAbove && dy > 0
+            ? (roomAbove - leftY) * dx / dy
+            : 0;
+          const anchorX = leftX + shiftAlong;
+          const anchorY = leftY + shiftAlong * dy / dx;
+          return {
+            label: frontier.label,
+            points: points,
+            angle: Math.atan2(dy, dx) * 180 / Math.PI,
+            labelX: Math.max(2, Math.min(plotW - 44, anchorX + dy / length * 6)),
+            labelY: anchorY - dx / length * 6,
+          };
+        });
+        const frontierLine = d3.line()
+          .x(function (d) { return x(d.cost); })
+          .y(function (d) { return y(d.score); });
+        g.append("g").attr("class", "frontier-lines").attr("aria-hidden", "true")
+          .selectAll("path").data(frontierGeometry).join("path")
+          .attr("class", "frontier-line").attr("d", function (d) { return frontierLine(d.points); });
+        if (frontierView === "pareto") {
+          g.append("path").datum(paretoPoints(activeRecords))
+            .attr("class", "frontier-line pareto-line").attr("aria-hidden", "true")
+            .attr("d", frontierLine);
+        }
+        g.append("g").attr("class", "marks").selectAll("circle").data(activeRecords).join("circle")
+          .attr("class", "mark").attr("cx", function (d) { return x(d.cost); })
+          .attr("cy", function (d) { return y(d.score); }).attr("r", 4.2)
+          .attr("fill", function (d) { return color(d.date); })
+          .attr("opacity", 0.82)
+          .attr("aria-label", function (d) {
+            return d.name + ", " + d.provider + ", " + (costView === "price" ? "mean score " : "index score ") + d.score.toFixed(2) + ", " +
+              (costView === "price" ? money(d.price) + " per million tokens" : taskMoney(d.taskCost) + " per Intelligence Index task");
+          })
+          .append("title").text(function (d) { return d.name + " · " + d.score.toFixed(2) + " · " +
+            (costView === "price" ? money(d.price) + "/1M" : taskMoney(d.taskCost) + "/task"); });
+        g.append("g").attr("class", "frontier-labels").attr("aria-hidden", "true")
+          .selectAll("text").data(frontierGeometry).join("text")
+          .attr("class", "frontier-label")
+          .attr("x", function (d) { return d.labelX; })
+          .attr("y", function (d) { return d.labelY; })
+          .attr("transform", function (d) { return "rotate(" + d.angle + " " + d.labelX + " " + d.labelY + ")"; })
+          .attr("pointer-events", "none")
+          .text(function (d) { return d.label; });
+        tree = d3.quadtree(activeRecords, function (d) { return x(d.cost); }, function (d) { return y(d.score); });
+        g.append("rect").attr("data-chart-hit", "").attr("data-chart-hover-overlay", "nearest-point")
+          .attr("x", 0).attr("y", 0).attr("width", plotW).attr("height", plotH)
+          .attr("fill", "transparent").attr("pointer-events", "all")
+          .on("pointermove", function (event) {
+            const p = d3.pointer(event, this);
+            const nearest = tree.find(p[0], p[1], 22);
+            if (nearest) showTip(nearest, event); else hideTip();
+          })
+          .on("pointerdown", function (event) {
+            const p = d3.pointer(event, this);
+            const nearest = tree.find(p[0], p[1], 22);
+            if (nearest) showTip(nearest, event);
+          })
+          .on("pointerleave", hideTip);
+      }
+      root.querySelectorAll("[data-cost-view]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (costView !== button.dataset.costView) {
+            costView = button.dataset.costView;
+            draw();
+          }
+        });
+      });
+      root.querySelectorAll("[data-frontier-view]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (frontierView !== button.dataset.frontierView) {
+            frontierView = button.dataset.frontierView;
+            draw();
+          }
+        });
+      });
+      new ResizeObserver(draw).observe(host);
+      draw();
+    })();
+  </script>
+</div>
+
+
+
+<script>
+  (function () {
+    if (window.parent === window) return;
+    const chart = document.getElementById('model-intelligence-cost');
+    function reportHeight() {
+      const bottom = Math.max(chart.getBoundingClientRect().bottom, document.body.getBoundingClientRect().bottom);
+      window.parent.postMessage({ type: 'model-frontier-frame-height', height: Math.ceil(bottom + window.scrollY) }, '*');
+    }
+    const observer = new ResizeObserver(reportHeight);
+    observer.observe(chart);
+    observer.observe(document.body);
+    window.addEventListener('resize', reportHeight);
+    window.addEventListener('message', function (event) {
+      if (event.source === window.parent && event.data?.type === 'model-frontier-measure') reportHeight();
+    });
+    reportHeight();
+  })();
+</script>
+</body>
+</html>
+

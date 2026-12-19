@@ -1,0 +1,6398 @@
+{
+  "positions": {
+    "aaron-courville": {
+      "x": 3035.28,
+      "y": 2584.99
+    },
+    "ian-goodfellow": {
+      "x": 2732.74,
+      "y": 2538.12
+    },
+    "yoshua-bengio": {
+      "x": 2913.04,
+      "y": 2566.85
+    },
+    "mehdi-mirza": {
+      "x": 3033.43,
+      "y": 2419.15
+    },
+    "bing-xu": {
+      "x": 3153.25,
+      "y": 2574.14
+    },
+    "david-warde-farley": {
+      "x": 3130.23,
+      "y": 2610.97
+    },
+    "jean-pouget-abadie": {
+      "x": 3149.72,
+      "y": 2531.06
+    },
+    "sherjil-ozair": {
+      "x": 2882,
+      "y": 2374.62
+    },
+    "richard-zemel": {
+      "x": 3010.67,
+      "y": 2636.25
+    },
+    "ruslan-salakhutdinov": {
+      "x": 2864.47,
+      "y": 2668.82
+    },
+    "jimmy-ba": {
+      "x": 2810.14,
+      "y": 2497.87
+    },
+    "sanjay-ghemawat": {
+      "x": 2616.8,
+      "y": 2350.06
+    },
+    "andrew-ng": {
+      "x": 2446.77,
+      "y": 2620.04
+    },
+    "greg-corrado": {
+      "x": 2552.64,
+      "y": 2479.8
+    },
+    "chris-olah": {
+      "x": 2178.85,
+      "y": 2657.04
+    },
+    "ilya-sutskever": {
+      "x": 2270.88,
+      "y": 2436.74
+    },
+    "jeff-dean": {
+      "x": 2414.56,
+      "y": 2276.28
+    },
+    "lukasz-kaiser": {
+      "x": 2359.04,
+      "y": 2549.5
+    },
+    "oriol-vinyals": {
+      "x": 2683.19,
+      "y": 2321.51
+    },
+    "geoffrey-hinton": {
+      "x": 2790.59,
+      "y": 2551.8
+    },
+    "yann-lecun": {
+      "x": 2759.75,
+      "y": 2419.11
+    },
+    "michael-i-jordan": {
+      "x": 2567.17,
+      "y": 2609.33
+    },
+    "alex-graves": {
+      "x": 2908.35,
+      "y": 2165.21
+    },
+    "david-silver": {
+      "x": 2742.88,
+      "y": 2244.72
+    },
+    "koray-kavukcuoglu": {
+      "x": 2770.47,
+      "y": 2227.11
+    },
+    "volodymyr-mnih": {
+      "x": 2881.53,
+      "y": 2223.71
+    },
+    "arthur-mensch": {
+      "x": 2991.1,
+      "y": 2072.75
+    },
+    "demis-hassabis": {
+      "x": 2611.33,
+      "y": 2142.09
+    },
+    "ioannis-antonoglou": {
+      "x": 2725.8,
+      "y": 2192.76
+    },
+    "jacob-devlin": {
+      "x": 2811.06,
+      "y": 2301.91
+    },
+    "laurent-sifre": {
+      "x": 2806.05,
+      "y": 2195.12
+    },
+    "ming-wei-chang": {
+      "x": 2885.24,
+      "y": 2268.15
+    },
+    "quoc-le": {
+      "x": 2672.56,
+      "y": 2408.15
+    },
+    "sebastian-borgeaud": {
+      "x": 2807.27,
+      "y": 2223.85
+    },
+    "zihang-dai": {
+      "x": 2805.64,
+      "y": 2415.27
+    },
+    "peter-dayan": {
+      "x": 2905.58,
+      "y": 2344.29
+    },
+    "navdeep-jaitly": {
+      "x": 2957.35,
+      "y": 2507.67
+    },
+    "nitish-srivastava": {
+      "x": 2828.79,
+      "y": 2627.11
+    },
+    "zhilin-yang": {
+      "x": 2771.9,
+      "y": 2709.08
+    },
+    "alex-krizhevsky": {
+      "x": 2641.11,
+      "y": 2636.01
+    },
+    "kaiming-he": {
+      "x": 3304.72,
+      "y": 3044.6
+    },
+    "william-cohen": {
+      "x": 2843.97,
+      "y": 2784.2
+    },
+    "diederik-kingma": {
+      "x": 2201.04,
+      "y": 2299.87
+    },
+    "barret-zoph": {
+      "x": 2295.52,
+      "y": 2456.64
+    },
+    "noam-shazeer": {
+      "x": 2559.69,
+      "y": 2442.19
+    },
+    "daphne-koller": {
+      "x": 2235.51,
+      "y": 2787.67
+    },
+    "zico-kolter": {
+      "x": 2218.12,
+      "y": 2356.1
+    },
+    "carol-reiley": {
+      "x": 2521.86,
+      "y": 2935.39
+    },
+    "fei-fei-li": {
+      "x": 1988.35,
+      "y": 2487.39
+    },
+    "pieter-abbeel": {
+      "x": 2296.96,
+      "y": 2633.92
+    },
+    "david-ha": {
+      "x": 2624.39,
+      "y": 2731.13
+    },
+    "amanda-askell": {
+      "x": 2040.88,
+      "y": 2752.79
+    },
+    "ben-mann": {
+      "x": 1987.74,
+      "y": 2738.45
+    },
+    "jack-clark": {
+      "x": 1988.42,
+      "y": 2788.65
+    },
+    "daniela-amodei": {
+      "x": 1936.77,
+      "y": 2728.78
+    },
+    "danny-hernandez": {
+      "x": 2014.11,
+      "y": 2928.9
+    },
+    "dario-amodei": {
+      "x": 1971.64,
+      "y": 2578.84
+    },
+    "deep-ganguli": {
+      "x": 1941.1,
+      "y": 2903.37
+    },
+    "jared-kaplan": {
+      "x": 2013.56,
+      "y": 2774.62
+    },
+    "sam-mccandlish": {
+      "x": 2028.8,
+      "y": 2802.43
+    },
+    "tom-brown": {
+      "x": 2057.17,
+      "y": 2793.17
+    },
+    "tom-henighan": {
+      "x": 2061.74,
+      "y": 2829.02
+    },
+    "yuntao-bai": {
+      "x": 1922.17,
+      "y": 2875.1
+    },
+    "greg-brockman": {
+      "x": 1975.67,
+      "y": 2366.46
+    },
+    "catherine-olsson": {
+      "x": 1986.86,
+      "y": 2881.85
+    },
+    "nelson-elhage": {
+      "x": 1951.07,
+      "y": 2936.67
+    },
+    "neel-nanda": {
+      "x": 1982.92,
+      "y": 2935.68
+    },
+    "jeff-wu": {
+      "x": 2111.79,
+      "y": 2629.04
+    },
+    "alec-radford": {
+      "x": 2161.62,
+      "y": 2555.82
+    },
+    "prafulla-dhariwal": {
+      "x": 2070.92,
+      "y": 2582.36
+    },
+    "adam-dangelo": {
+      "x": 2010.01,
+      "y": 2154.52
+    },
+    "andy-bechtolsheim": {
+      "x": 1652.06,
+      "y": 2023.98
+    },
+    "daniel-levy": {
+      "x": 2137.83,
+      "y": 2464.1
+    },
+    "jan-leike": {
+      "x": 2084.5,
+      "y": 2617.06
+    },
+    "jie-tang": {
+      "x": 2345.98,
+      "y": 2697.66
+    },
+    "lilian-weng": {
+      "x": 2168.48,
+      "y": 2513.18
+    },
+    "long-ouyang": {
+      "x": 2121.7,
+      "y": 2543.55
+    },
+    "mira-murati": {
+      "x": 2109.63,
+      "y": 2424.9
+    },
+    "john-schulman": {
+      "x": 2170.58,
+      "y": 2429.16
+    },
+    "sam-altman": {
+      "x": 1963.16,
+      "y": 2162.28
+    },
+    "andrej-karpathy": {
+      "x": 2063.06,
+      "y": 2366.98
+    },
+    "andrew-tulloch": {
+      "x": 2110.62,
+      "y": 2496.02
+    },
+    "luke-metz": {
+      "x": 2206.7,
+      "y": 2445.89
+    },
+    "elon-musk": {
+      "x": 2036.39,
+      "y": 2050.14
+    },
+    "pamela-vagata": {
+      "x": 2088.96,
+      "y": 2297.03
+    },
+    "trevor-blackwell": {
+      "x": 1986.87,
+      "y": 2223.69
+    },
+    "vicki-cheung": {
+      "x": 2111.45,
+      "y": 2274.08
+    },
+    "wojciech-zaremba": {
+      "x": 2122.62,
+      "y": 2389.32
+    },
+    "jensen-huang": {
+      "x": 1858.87,
+      "y": 2353.59
+    },
+    "leopold-aschenbrenner": {
+      "x": 2107.89,
+      "y": 2940.59
+    },
+    "daniel-gross": {
+      "x": 2055.93,
+      "y": 2160.98
+    },
+    "eric-wu": {
+      "x": 1877.16,
+      "y": 1937.95
+    },
+    "keith-rabois": {
+      "x": 1953.66,
+      "y": 1880.57
+    },
+    "nat-friedman": {
+      "x": 1936.47,
+      "y": 2174.44
+    },
+    "vinod-khosla": {
+      "x": 1704.24,
+      "y": 1952.22
+    },
+    "sundar-pichai": {
+      "x": 2040.18,
+      "y": 2259.48
+    },
+    "alessio-fanelli": {
+      "x": 2179.09,
+      "y": 2096.61
+    },
+    "daniel-de-freitas": {
+      "x": 2615.9,
+      "y": 2245.3
+    },
+    "mustafa-suleyman": {
+      "x": 2349.07,
+      "y": 2140.8
+    },
+    "shawn-wang": {
+      "x": 2158.35,
+      "y": 2078.6
+    },
+    "elad-gil": {
+      "x": 1918.75,
+      "y": 2144.55
+    },
+    "garry-tan": {
+      "x": 2081.76,
+      "y": 1963.31
+    },
+    "eric-schmidt": {
+      "x": 1941.17,
+      "y": 2250.18
+    },
+    "guillermo-rauch": {
+      "x": 1863.63,
+      "y": 2284.54
+    },
+    "aidan-gomez": {
+      "x": 2691.32,
+      "y": 2657.24
+    },
+    "ashish-vaswani": {
+      "x": 2427.47,
+      "y": 2727.04
+    },
+    "jakob-uszkoreit": {
+      "x": 2331.03,
+      "y": 2452.48
+    },
+    "llion-jones": {
+      "x": 2576.6,
+      "y": 2798.49
+    },
+    "niki-parmar": {
+      "x": 2432.89,
+      "y": 2690.05
+    },
+    "ivan-zhang": {
+      "x": 2776.77,
+      "y": 2841.77
+    },
+    "illia-polosukhin": {
+      "x": 2556.5,
+      "y": 2863.93
+    },
+    "simon-osindero": {
+      "x": 2917.54,
+      "y": 2244.31
+    },
+    "john-jumper": {
+      "x": 2953.05,
+      "y": 2115.79
+    },
+    "jordan-hoffmann": {
+      "x": 2893.75,
+      "y": 2069.21
+    },
+    "karen-simonyan": {
+      "x": 2640.97,
+      "y": 2047.56
+    },
+    "misha-bilenko": {
+      "x": 2396.45,
+      "y": 2299.23
+    },
+    "yee-whye-teh": {
+      "x": 2969.29,
+      "y": 2370.09
+    },
+    "nick-frosst": {
+      "x": 2943.42,
+      "y": 2800.94
+    },
+    "sara-sabour": {
+      "x": 3116.59,
+      "y": 2708.21
+    },
+    "kai-fu-lee": {
+      "x": 2383.03,
+      "y": 2528.32
+    },
+    "raj-reddy": {
+      "x": 2706.49,
+      "y": 2742.86
+    },
+    "soumith-chintala": {
+      "x": 2533.22,
+      "y": 2191.97
+    },
+    "pierre-sermanet": {
+      "x": 2827.79,
+      "y": 2124.09
+    },
+    "jeff-johnson": {
+      "x": 3105.9,
+      "y": 1969.74
+    },
+    "mark-zuckerberg": {
+      "x": 2085.44,
+      "y": 2109.61
+    },
+    "daan-wierstra": {
+      "x": 2880.45,
+      "y": 2009.68
+    },
+    "martin-riedmiller": {
+      "x": 2842.25,
+      "y": 2001.04
+    },
+    "shane-legg": {
+      "x": 2597.35,
+      "y": 1981.22
+    },
+    "armand-joulin": {
+      "x": 3308.64,
+      "y": 1956.7
+    },
+    "guillaume-lample": {
+      "x": 3400.54,
+      "y": 1889.56
+    },
+    "timothee-lacroix": {
+      "x": 3410.42,
+      "y": 1922.65
+    },
+    "charlie-songhurst": {
+      "x": 2340.53,
+      "y": 2017.77
+    },
+    "marie-anne-lachaux": {
+      "x": 3488.19,
+      "y": 1844.3
+    },
+    "thibaut-lavril": {
+      "x": 3517.63,
+      "y": 1914.22
+    },
+    "baptiste-roziere": {
+      "x": 3502.38,
+      "y": 1879.82
+    },
+    "peter-thiel": {
+      "x": 2208.25,
+      "y": 1836.84
+    },
+    "cyan-banister": {
+      "x": 2347.7,
+      "y": 1828.54
+    },
+    "eliezer-yudkowsky": {
+      "x": 2534.92,
+      "y": 1844.9
+    },
+    "kenton-lee": {
+      "x": 3237.63,
+      "y": 2238.01
+    },
+    "kristina-toutanova": {
+      "x": 3248.14,
+      "y": 2305.66
+    },
+    "aohan-zeng": {
+      "x": 2590.44,
+      "y": 3088.76
+    },
+    "shaoqing-ren": {
+      "x": 3664.88,
+      "y": 3279.9
+    },
+    "jian-sun": {
+      "x": 3676.07,
+      "y": 3357.68
+    },
+    "xiangyu-zhang": {
+      "x": 3597.4,
+      "y": 3359.52
+    },
+    "xiaoou-tang": {
+      "x": 3815.07,
+      "y": 3474.29
+    },
+    "bret-taylor": {
+      "x": 2136.65,
+      "y": 2195.42
+    },
+    "justin-johnson": {
+      "x": 1758.12,
+      "y": 2641.94
+    },
+    "ben-mildenhall": {
+      "x": 1636.2,
+      "y": 2736.24
+    },
+    "christoph-lassner": {
+      "x": 1668.06,
+      "y": 2778.49
+    },
+    "arvind-krishna": {
+      "x": 1856.01,
+      "y": 2409.98
+    },
+    "satya-nadella": {
+      "x": 2046.79,
+      "y": 2303
+    },
+    "lisa-su": {
+      "x": 1826.19,
+      "y": 2315.99
+    },
+    "naval-ravikant": {
+      "x": 1892.98,
+      "y": 1999.18
+    },
+    "aravind-srinivas": {
+      "x": 2009.73,
+      "y": 2421.83
+    },
+    "ren-ito": {
+      "x": 2744.18,
+      "y": 3033.66
+    },
+    "sam-bowman": {
+      "x": 1900.61,
+      "y": 2920.47
+    },
+    "ethan-perez": {
+      "x": 1884.79,
+      "y": 2878.56
+    },
+    "holden-karnofsky": {
+      "x": 1837.47,
+      "y": 2821.67
+    },
+    "mike-krieger": {
+      "x": 1904.81,
+      "y": 2442.99
+    },
+    "avital-balwit": {
+      "x": 1935.07,
+      "y": 3033.23
+    },
+    "cami-clark": {
+      "x": 1891.51,
+      "y": 2485.44
+    },
+    "charlie-cheever": {
+      "x": 1804.93,
+      "y": 2043.26
+    },
+    "mikhail-parakhin": {
+      "x": 2244.23,
+      "y": 2273.85
+    },
+    "alexandr-wang": {
+      "x": 1734.54,
+      "y": 2236.47
+    },
+    "clement-delangue": {
+      "x": 1462.35,
+      "y": 2333.09
+    },
+    "harj-taggar": {
+      "x": 1929.3,
+      "y": 2017.56
+    },
+    "julien-chaumond": {
+      "x": 1474.14,
+      "y": 2369.06
+    },
+    "lucy-guo": {
+      "x": 1661.6,
+      "y": 2258.66
+    },
+    "thomas-wolf": {
+      "x": 1202.79,
+      "y": 2390.33
+    },
+    "jessica-livingston": {
+      "x": 1836.58,
+      "y": 2086.97
+    },
+    "paul-graham": {
+      "x": 1845.99,
+      "y": 2044.55
+    },
+    "alexis-ohanian": {
+      "x": 1944.21,
+      "y": 1816.74
+    },
+    "david-sacks": {
+      "x": 2010.5,
+      "y": 1828.47
+    },
+    "jeremy-stoppelman": {
+      "x": 1863.14,
+      "y": 1791.72
+    },
+    "max-levchin": {
+      "x": 1958.21,
+      "y": 1713.41
+    },
+    "john-doerr": {
+      "x": 1622.44,
+      "y": 1887.39
+    },
+    "bill-joy": {
+      "x": 1441.86,
+      "y": 1815.99
+    },
+    "scott-mcnealy": {
+      "x": 1442.67,
+      "y": 1876.52
+    },
+    "yuxiao-dong": {
+      "x": 2463.69,
+      "y": 3113.62
+    },
+    "xiao-liu": {
+      "x": 2420.99,
+      "y": 3124.37
+    },
+    "nick-sivo": {
+      "x": 1644.34,
+      "y": 2155.64
+    },
+    "jony-ive": {
+      "x": 1486.75,
+      "y": 2100.05
+    },
+    "ben-horowitz": {
+      "x": 1798.15,
+      "y": 1950.03
+    },
+    "marc-andreessen": {
+      "x": 1797.85,
+      "y": 1901.26
+    },
+    "kevin-scott": {
+      "x": 2236.83,
+      "y": 2176.93
+    },
+    "reid-hoffman": {
+      "x": 2167.33,
+      "y": 1852.4
+    },
+    "roelof-botha": {
+      "x": 1850.5,
+      "y": 1689.99
+    },
+    "ron-conway": {
+      "x": 1576.89,
+      "y": 2172.75
+    },
+    "alex-schultz": {
+      "x": 1780.71,
+      "y": 2095.95
+    },
+    "ali-partovi": {
+      "x": 1991.22,
+      "y": 1758.97
+    },
+    "dustin-moskovitz": {
+      "x": 2113.42,
+      "y": 1854.17
+    },
+    "hadi-partovi": {
+      "x": 2046.28,
+      "y": 1606.48
+    },
+    "jack-abraham": {
+      "x": 2009.41,
+      "y": 1878.54
+    },
+    "larry-ellison": {
+      "x": 1569.88,
+      "y": 2018.91
+    },
+    "steve-wozniak": {
+      "x": 1429.61,
+      "y": 2071.95
+    },
+    "scott-banister": {
+      "x": 2194.62,
+      "y": 1650.25
+    },
+    "brian-chesky": {
+      "x": 1748.2,
+      "y": 1974.13
+    },
+    "bill-lee": {
+      "x": 1913.7,
+      "y": 1754.26
+    },
+    "blake-masters": {
+      "x": 2170.96,
+      "y": 1748.83
+    },
+    "ken-howery": {
+      "x": 2069.2,
+      "y": 1742.58
+    },
+    "luke-nosek": {
+      "x": 2120.35,
+      "y": 1684.43
+    },
+    "michael-moritz": {
+      "x": 1921.51,
+      "y": 1858.07
+    },
+    "stephen-oskoui": {
+      "x": 2128.5,
+      "y": 1758.29
+    },
+    "robert-morris": {
+      "x": 1679.68,
+      "y": 2091.04
+    },
+    "chris-malachowsky": {
+      "x": 1578.8,
+      "y": 2536.79
+    },
+    "curtis-priem": {
+      "x": 1557.7,
+      "y": 2492.57
+    },
+    "george-cameron": {
+      "x": 2073.65,
+      "y": 2015.39
+    },
+    "micah-hill-smith": {
+      "x": 2001.26,
+      "y": 2003.8
+    },
+    "brian-armstrong": {
+      "x": 1861.73,
+      "y": 1845.95
+    },
+    "joe-lonsdale": {
+      "x": 2081.98,
+      "y": 1685.58
+    },
+    "ian-wong": {
+      "x": 1706.81,
+      "y": 1657.04
+    },
+    "jd-ross": {
+      "x": 1751.33,
+      "y": 1624.37
+    },
+    "babak-nivi": {
+      "x": 1615.54,
+      "y": 1702.66
+    },
+    "andy-konwinski": {
+      "x": 1698.73,
+      "y": 2361.71
+    },
+    "denis-yarats": {
+      "x": 1730.38,
+      "y": 2326.5
+    },
+    "johnny-ho": {
+      "x": 1728.39,
+      "y": 2395.23
+    },
+    "john-giannandrea": {
+      "x": 1456.81,
+      "y": 2190.86
+    },
+    "clay-bavor": {
+      "x": 2230.28,
+      "y": 2044.98
+    },
+    "ben-dunphy": {
+      "x": 2083.85,
+      "y": 1909.31
+    },
+    "rajesh-jha": {
+      "x": 2306.73,
+      "y": 2086.01
+    },
+    "brett-gibson": {
+      "x": 1960.74,
+      "y": 1571.55
+    },
+    "shu-ding": {
+      "x": 1439.47,
+      "y": 2460.69
+    },
+    "alexander-skidanov": {
+      "x": 2695.33,
+      "y": 3257.74
+    },
+    "matthijs-douze": {
+      "x": 3429.66,
+      "y": 1682.59
+    },
+    "herve-jegou": {
+      "x": 3469.16,
+      "y": 1741.49
+    },
+    "justin-rosenstein": {
+      "x": 2267.9,
+      "y": 1742.4
+    },
+    "chamath-palihapitiya": {
+      "x": 1875.47,
+      "y": 1887.76
+    },
+    "edouard-grave": {
+      "x": 3591,
+      "y": 1808.93
+    },
+    "hugo-touvron": {
+      "x": 3569.91,
+      "y": 1761.72
+    },
+    "gautier-izacard": {
+      "x": 3610.5,
+      "y": 1767.03
+    },
+    "aurelien-rodriguez": {
+      "x": 3615.35,
+      "y": 1852.15
+    },
+    "eric-hambro": {
+      "x": 3659.33,
+      "y": 1875.14
+    },
+    "faisal-azhar": {
+      "x": 3643.22,
+      "y": 1796.26
+    },
+    "naman-goyal": {
+      "x": 3658.14,
+      "y": 1833.14
+    },
+    "xavier-martinet": {
+      "x": 3628.63,
+      "y": 1899.19
+    },
+    "david-gausebeck": {
+      "x": 2026.95,
+      "y": 1453.8
+    },
+    "alex-karp": {
+      "x": 2233.03,
+      "y": 1532.57
+    },
+    "stephen-cohen": {
+      "x": 2174.87,
+      "y": 1479.3
+    },
+    "xu-li": {
+      "x": 4067.67,
+      "y": 3687.48
+    },
+    "xiaogang-wang": {
+      "x": 4021.95,
+      "y": 3647.55
+    },
+    "dahua-lin": {
+      "x": 4078.95,
+      "y": 3625.23
+    },
+    "yang-fan": {
+      "x": 4008.23,
+      "y": 3707.79
+    },
+    "christopher-akiki": {
+      "x": 706.77,
+      "y": 2406.5
+    },
+    "giada-pistilli": {
+      "x": 760.72,
+      "y": 2506.26
+    },
+    "margot-mieskes": {
+      "x": 681.82,
+      "y": 2460.85
+    },
+    "matthias-galle": {
+      "x": 748.17,
+      "y": 2445.87
+    },
+    "suzana-ilic": {
+      "x": 738.57,
+      "y": 2559.03
+    },
+    "yacine-jernite": {
+      "x": 693.91,
+      "y": 2519.4
+    },
+    "joe-gebbia": {
+      "x": 1783.42,
+      "y": 1796.32
+    },
+    "russel-simmons": {
+      "x": 1799.35,
+      "y": 1463.22
+    },
+    "steve-chen": {
+      "x": 1713.81,
+      "y": 1436.18
+    },
+    "jawed-karim": {
+      "x": 1820.51,
+      "y": 1397.15
+    },
+    "jim-clark": {
+      "x": 1526.4,
+      "y": 1513
+    },
+    "steve-jobs": {
+      "x": 1308.4,
+      "y": 2030.51
+    },
+    "tim-cook": {
+      "x": 1231.41,
+      "y": 2081.26
+    },
+    "john-ternus": {
+      "x": 1178.93,
+      "y": 2107.31
+    },
+    "siddhartha-mukherjee": {
+      "x": 2302.81,
+      "y": 1536.03
+    },
+    "ujjwal-singh": {
+      "x": 2299.23,
+      "y": 1425.81
+    },
+    "chad-hurley": {
+      "x": 1627.98,
+      "y": 1375.97
+    },
+    "bob-miner": {
+      "x": 1163.02,
+      "y": 1878.64
+    },
+    "ed-oates": {
+      "x": 1188.87,
+      "y": 1819.64
+    },
+    "martin-newell": {
+      "x": 1335.9,
+      "y": 1283.62
+    }
+  },
+  "width": 4582.6,
+  "height": 4582.6,
+  "nodes": 262,
+  "component_bounds": [
+    {
+      "x": 2291.3,
+      "y": 2291.3,
+      "radius": 2291.3,
+      "ids": [
+        "aaron-courville",
+        "ian-goodfellow",
+        "yoshua-bengio",
+        "mehdi-mirza",
+        "bing-xu",
+        "david-warde-farley",
+        "jean-pouget-abadie",
+        "sherjil-ozair",
+        "richard-zemel",
+        "ruslan-salakhutdinov",
+        "jimmy-ba",
+        "sanjay-ghemawat",
+        "andrew-ng",
+        "greg-corrado",
+        "chris-olah",
+        "ilya-sutskever",
+        "jeff-dean",
+        "lukasz-kaiser",
+        "oriol-vinyals",
+        "geoffrey-hinton",
+        "yann-lecun",
+        "michael-i-jordan",
+        "alex-graves",
+        "david-silver",
+        "koray-kavukcuoglu",
+        "volodymyr-mnih",
+        "arthur-mensch",
+        "demis-hassabis",
+        "ioannis-antonoglou",
+        "jacob-devlin",
+        "laurent-sifre",
+        "ming-wei-chang",
+        "quoc-le",
+        "sebastian-borgeaud",
+        "zihang-dai",
+        "peter-dayan",
+        "navdeep-jaitly",
+        "nitish-srivastava",
+        "zhilin-yang",
+        "alex-krizhevsky",
+        "kaiming-he",
+        "william-cohen",
+        "diederik-kingma",
+        "barret-zoph",
+        "noam-shazeer",
+        "daphne-koller",
+        "zico-kolter",
+        "carol-reiley",
+        "fei-fei-li",
+        "pieter-abbeel",
+        "david-ha",
+        "amanda-askell",
+        "ben-mann",
+        "jack-clark",
+        "daniela-amodei",
+        "danny-hernandez",
+        "dario-amodei",
+        "deep-ganguli",
+        "jared-kaplan",
+        "sam-mccandlish",
+        "tom-brown",
+        "tom-henighan",
+        "yuntao-bai",
+        "greg-brockman",
+        "catherine-olsson",
+        "nelson-elhage",
+        "neel-nanda",
+        "jeff-wu",
+        "alec-radford",
+        "prafulla-dhariwal",
+        "adam-dangelo",
+        "andy-bechtolsheim",
+        "daniel-levy",
+        "jan-leike",
+        "jie-tang",
+        "lilian-weng",
+        "long-ouyang",
+        "mira-murati",
+        "john-schulman",
+        "sam-altman",
+        "andrej-karpathy",
+        "andrew-tulloch",
+        "luke-metz",
+        "elon-musk",
+        "pamela-vagata",
+        "trevor-blackwell",
+        "vicki-cheung",
+        "wojciech-zaremba",
+        "jensen-huang",
+        "leopold-aschenbrenner",
+        "daniel-gross",
+        "eric-wu",
+        "keith-rabois",
+        "nat-friedman",
+        "vinod-khosla",
+        "sundar-pichai",
+        "alessio-fanelli",
+        "daniel-de-freitas",
+        "mustafa-suleyman",
+        "shawn-wang",
+        "elad-gil",
+        "garry-tan",
+        "eric-schmidt",
+        "guillermo-rauch",
+        "aidan-gomez",
+        "ashish-vaswani",
+        "jakob-uszkoreit",
+        "llion-jones",
+        "niki-parmar",
+        "ivan-zhang",
+        "illia-polosukhin",
+        "simon-osindero",
+        "john-jumper",
+        "jordan-hoffmann",
+        "karen-simonyan",
+        "misha-bilenko",
+        "yee-whye-teh",
+        "nick-frosst",
+        "sara-sabour",
+        "kai-fu-lee",
+        "raj-reddy",
+        "soumith-chintala",
+        "pierre-sermanet",
+        "jeff-johnson",
+        "mark-zuckerberg",
+        "daan-wierstra",
+        "martin-riedmiller",
+        "shane-legg",
+        "armand-joulin",
+        "guillaume-lample",
+        "timothee-lacroix",
+        "charlie-songhurst",
+        "marie-anne-lachaux",
+        "thibaut-lavril",
+        "baptiste-roziere",
+        "peter-thiel",
+        "cyan-banister",
+        "eliezer-yudkowsky",
+        "kenton-lee",
+        "kristina-toutanova",
+        "aohan-zeng",
+        "shaoqing-ren",
+        "jian-sun",
+        "xiangyu-zhang",
+        "xiaoou-tang",
+        "bret-taylor",
+        "justin-johnson",
+        "ben-mildenhall",
+        "christoph-lassner",
+        "arvind-krishna",
+        "satya-nadella",
+        "lisa-su",
+        "naval-ravikant",
+        "aravind-srinivas",
+        "ren-ito",
+        "sam-bowman",
+        "ethan-perez",
+        "holden-karnofsky",
+        "mike-krieger",
+        "avital-balwit",
+        "cami-clark",
+        "charlie-cheever",
+        "mikhail-parakhin",
+        "alexandr-wang",
+        "clement-delangue",
+        "harj-taggar",
+        "julien-chaumond",
+        "lucy-guo",
+        "thomas-wolf",
+        "jessica-livingston",
+        "paul-graham",
+        "alexis-ohanian",
+        "david-sacks",
+        "jeremy-stoppelman",
+        "max-levchin",
+        "john-doerr",
+        "bill-joy",
+        "scott-mcnealy",
+        "yuxiao-dong",
+        "xiao-liu",
+        "nick-sivo",
+        "jony-ive",
+        "ben-horowitz",
+        "marc-andreessen",
+        "kevin-scott",
+        "reid-hoffman",
+        "roelof-botha",
+        "ron-conway",
+        "alex-schultz",
+        "ali-partovi",
+        "dustin-moskovitz",
+        "hadi-partovi",
+        "jack-abraham",
+        "larry-ellison",
+        "steve-wozniak",
+        "scott-banister",
+        "brian-chesky",
+        "bill-lee",
+        "blake-masters",
+        "ken-howery",
+        "luke-nosek",
+        "michael-moritz",
+        "stephen-oskoui",
+        "robert-morris",
+        "chris-malachowsky",
+        "curtis-priem",
+        "george-cameron",
+        "micah-hill-smith",
+        "brian-armstrong",
+        "joe-lonsdale",
+        "ian-wong",
+        "jd-ross",
+        "babak-nivi",
+        "andy-konwinski",
+        "denis-yarats",
+        "johnny-ho",
+        "john-giannandrea",
+        "clay-bavor",
+        "ben-dunphy",
+        "rajesh-jha",
+        "brett-gibson",
+        "shu-ding",
+        "alexander-skidanov",
+        "matthijs-douze",
+        "herve-jegou",
+        "justin-rosenstein",
+        "chamath-palihapitiya",
+        "edouard-grave",
+        "hugo-touvron",
+        "gautier-izacard",
+        "aurelien-rodriguez",
+        "eric-hambro",
+        "faisal-azhar",
+        "naman-goyal",
+        "xavier-martinet",
+        "david-gausebeck",
+        "alex-karp",
+        "stephen-cohen",
+        "xu-li",
+        "xiaogang-wang",
+        "dahua-lin",
+        "yang-fan",
+        "christopher-akiki",
+        "giada-pistilli",
+        "margot-mieskes",
+        "matthias-galle",
+        "suzana-ilic",
+        "yacine-jernite",
+        "joe-gebbia",
+        "russel-simmons",
+        "steve-chen",
+        "jawed-karim",
+        "jim-clark",
+        "steve-jobs",
+        "tim-cook",
+        "john-ternus",
+        "siddhartha-mukherjee",
+        "ujjwal-singh",
+        "chad-hurley",
+        "bob-miner",
+        "ed-oates",
+        "martin-newell"
+      ]
+    }
+  ],
+  "views": {
+    "openai": {
+      "positions": {
+        "adam-dangelo": {
+          "x": 1078.53,
+          "y": 1162.97
+        },
+        "daniel-gross": {
+          "x": 782.78,
+          "y": 1090.15
+        },
+        "aravind-srinivas": {
+          "x": 749.49,
+          "y": 731.39
+        },
+        "greg-brockman": {
+          "x": 1144.33,
+          "y": 1156.25
+        },
+        "ilya-sutskever": {
+          "x": 1361.75,
+          "y": 1064.91
+        },
+        "sam-altman": {
+          "x": 1200.39,
+          "y": 1411.53
+        },
+        "mike-krieger": {
+          "x": 907,
+          "y": 909.38
+        },
+        "mira-murati": {
+          "x": 1234.32,
+          "y": 1130.3
+        },
+        "bret-taylor": {
+          "x": 1170.62,
+          "y": 1447.84
+        },
+        "andrej-karpathy": {
+          "x": 1076.32,
+          "y": 1099.23
+        },
+        "nat-friedman": {
+          "x": 742.61,
+          "y": 915.74
+        },
+        "eric-wu": {
+          "x": 825.89,
+          "y": 1367.55
+        },
+        "jeff-dean": {
+          "x": 1095.76,
+          "y": 898.28
+        },
+        "keith-rabois": {
+          "x": 969.1,
+          "y": 1484.77
+        },
+        "vinod-khosla": {
+          "x": 214.44,
+          "y": 1209.84
+        },
+        "guillermo-rauch": {
+          "x": 779.54,
+          "y": 870.63
+        },
+        "mustafa-suleyman": {
+          "x": 546.62,
+          "y": 735.51
+        },
+        "george-cameron": {
+          "x": 475.87,
+          "y": 1033.54
+        },
+        "harj-taggar": {
+          "x": 908.32,
+          "y": 1288.11
+        },
+        "micah-hill-smith": {
+          "x": 468.14,
+          "y": 1110.97
+        },
+        "fei-fei-li": {
+          "x": 1006.59,
+          "y": 1176.77
+        },
+        "naval-ravikant": {
+          "x": 743.98,
+          "y": 1343.19
+        },
+        "brian-armstrong": {
+          "x": 200.37,
+          "y": 1106.81
+        },
+        "elad-gil": {
+          "x": 857.88,
+          "y": 1015.61
+        },
+        "garry-tan": {
+          "x": 759.99,
+          "y": 1244.96
+        },
+        "joe-lonsdale": {
+          "x": 204.31,
+          "y": 1009.29
+        },
+        "daniel-levy": {
+          "x": 1175.84,
+          "y": 1052.95
+        },
+        "jakob-uszkoreit": {
+          "x": 949.34,
+          "y": 718.3
+        },
+        "jessica-livingston": {
+          "x": 930.1,
+          "y": 1372.36
+        },
+        "paul-graham": {
+          "x": 1025.63,
+          "y": 1372.42
+        },
+        "trevor-blackwell": {
+          "x": 1042.83,
+          "y": 1263.49
+        },
+        "charlie-songhurst": {
+          "x": 225.13,
+          "y": 907.13
+        },
+        "denis-yarats": {
+          "x": 514.15,
+          "y": 465.08
+        },
+        "sundar-pichai": {
+          "x": 938.31,
+          "y": 1094.06
+        },
+        "ashish-vaswani": {
+          "x": 963.46,
+          "y": 478.78
+        },
+        "niki-parmar": {
+          "x": 1013.39,
+          "y": 448.36
+        },
+        "pieter-abbeel": {
+          "x": 871.24,
+          "y": 805.19
+        },
+        "andy-konwinski": {
+          "x": 466.29,
+          "y": 517.87
+        },
+        "johnny-ho": {
+          "x": 573.45,
+          "y": 425.63
+        },
+        "dario-amodei": {
+          "x": 1139.56,
+          "y": 951.6
+        },
+        "elon-musk": {
+          "x": 976.02,
+          "y": 1405.85
+        },
+        "jensen-huang": {
+          "x": 1217.09,
+          "y": 1222.92
+        },
+        "mark-zuckerberg": {
+          "x": 940.67,
+          "y": 1162.82
+        },
+        "alessio-fanelli": {
+          "x": 1088.45,
+          "y": 1443.57
+        },
+        "andy-bechtolsheim": {
+          "x": 1556.86,
+          "y": 1296.37
+        },
+        "charlie-cheever": {
+          "x": 1054.92,
+          "y": 1707.36
+        },
+        "alec-radford": {
+          "x": 1311.5,
+          "y": 1001.35
+        },
+        "mikhail-parakhin": {
+          "x": 1435.72,
+          "y": 1235.87
+        },
+        "misha-bilenko": {
+          "x": 1402.98,
+          "y": 1283.78
+        },
+        "barret-zoph": {
+          "x": 1392.4,
+          "y": 1001.15
+        },
+        "jan-leike": {
+          "x": 1293.73,
+          "y": 966.64
+        },
+        "jeff-wu": {
+          "x": 1271.91,
+          "y": 950.27
+        },
+        "jie-tang": {
+          "x": 1358.65,
+          "y": 1114.9
+        },
+        "john-schulman": {
+          "x": 1160.17,
+          "y": 1086.68
+        },
+        "lilian-weng": {
+          "x": 1284.54,
+          "y": 1076.52
+        },
+        "long-ouyang": {
+          "x": 1263.11,
+          "y": 1045.81
+        },
+        "lukasz-kaiser": {
+          "x": 1344.83,
+          "y": 805.27
+        },
+        "wojciech-zaremba": {
+          "x": 1214.59,
+          "y": 1161.6
+        },
+        "andrew-tulloch": {
+          "x": 1296.97,
+          "y": 1109.4
+        },
+        "luke-metz": {
+          "x": 1334.17,
+          "y": 1083.55
+        },
+        "prafulla-dhariwal": {
+          "x": 1237.29,
+          "y": 973.79
+        },
+        "alexandr-wang": {
+          "x": 996.96,
+          "y": 1265.89
+        },
+        "clement-delangue": {
+          "x": 1546.9,
+          "y": 1353.15
+        },
+        "julien-chaumond": {
+          "x": 713.83,
+          "y": 1190.68
+        },
+        "lucy-guo": {
+          "x": 703.55,
+          "y": 1120.44
+        },
+        "thomas-wolf": {
+          "x": 1492.15,
+          "y": 1401.6
+        },
+        "shawn-wang": {
+          "x": 1156.74,
+          "y": 1488.88
+        },
+        "chris-olah": {
+          "x": 1299.75,
+          "y": 839.43
+        },
+        "vicki-cheung": {
+          "x": 1151.62,
+          "y": 1250.03
+        },
+        "diederik-kingma": {
+          "x": 1243.26,
+          "y": 1290.8
+        },
+        "pamela-vagata": {
+          "x": 1175.75,
+          "y": 1267.36
+        },
+        "daniela-amodei": {
+          "x": 1172.9,
+          "y": 825.16
+        },
+        "cami-clark": {
+          "x": 1002.45,
+          "y": 1014.31
+        },
+        "geoffrey-hinton": {
+          "x": 1721.01,
+          "y": 1061.03
+        },
+        "alex-krizhevsky": {
+          "x": 1709.85,
+          "y": 1142.95
+        },
+        "oriol-vinyals": {
+          "x": 1575.45,
+          "y": 740.62
+        },
+        "quoc-le": {
+          "x": 1714.05,
+          "y": 932.91
+        },
+        "sanjay-ghemawat": {
+          "x": 1563.61,
+          "y": 860.77
+        },
+        "amanda-askell": {
+          "x": 1241.16,
+          "y": 819.38
+        },
+        "jack-clark": {
+          "x": 1219.22,
+          "y": 762.17
+        },
+        "david-silver": {
+          "x": 1842.28,
+          "y": 871.96
+        },
+        "demis-hassabis": {
+          "x": 1316.39,
+          "y": 1431.04
+        },
+        "koray-kavukcuoglu": {
+          "x": 1842.37,
+          "y": 1235.27
+        },
+        "ioannis-antonoglou": {
+          "x": 1871.6,
+          "y": 945.32
+        },
+        "laurent-sifre": {
+          "x": 1881.99,
+          "y": 1087.61
+        },
+        "ben-mann": {
+          "x": 1175.46,
+          "y": 785.2
+        },
+        "ruslan-salakhutdinov": {
+          "x": 1880.4,
+          "y": 1016.75
+        },
+        "nitish-srivastava": {
+          "x": 1869.86,
+          "y": 1159.82
+        },
+        "jared-kaplan": {
+          "x": 1240.23,
+          "y": 786.18
+        },
+        "sam-mccandlish": {
+          "x": 1280.84,
+          "y": 779.46
+        },
+        "tom-henighan": {
+          "x": 1307.91,
+          "y": 750.18
+        },
+        "greg-corrado": {
+          "x": 1602.6,
+          "y": 794.79
+        },
+        "ian-goodfellow": {
+          "x": 1538.27,
+          "y": 689.3
+        },
+        "leopold-aschenbrenner": {
+          "x": 1490.53,
+          "y": 780.04
+        },
+        "tom-brown": {
+          "x": 1259.76,
+          "y": 757.07
+        },
+        "nick-sivo": {
+          "x": 1273.15,
+          "y": 1649.85
+        },
+        "jony-ive": {
+          "x": 1438.42,
+          "y": 1876.28
+        },
+        "satya-nadella": {
+          "x": 1327.32,
+          "y": 1234.8
+        },
+        "alexis-ohanian": {
+          "x": 1636.29,
+          "y": 1839.5
+        },
+        "ben-horowitz": {
+          "x": 1411.18,
+          "y": 1728.07
+        },
+        "arvind-krishna": {
+          "x": 1093.08,
+          "y": 1234.02
+        },
+        "marc-andreessen": {
+          "x": 1513.76,
+          "y": 1626.71
+        },
+        "kevin-scott": {
+          "x": 1343.47,
+          "y": 1762.59
+        },
+        "david-sacks": {
+          "x": 1150.05,
+          "y": 2027.78
+        },
+        "jeremy-stoppelman": {
+          "x": 934.99,
+          "y": 1722.49
+        },
+        "max-levchin": {
+          "x": 884,
+          "y": 1690.04
+        },
+        "peter-thiel": {
+          "x": 1118.63,
+          "y": 1595.26
+        },
+        "reid-hoffman": {
+          "x": 1050.05,
+          "y": 1553.55
+        },
+        "roelof-botha": {
+          "x": 1050.52,
+          "y": 1625.76
+        },
+        "ron-conway": {
+          "x": 1324.76,
+          "y": 1631.79
+        },
+        "alex-schultz": {
+          "x": 1271.9,
+          "y": 1787.63
+        },
+        "ali-partovi": {
+          "x": 1038.22,
+          "y": 2009.34
+        },
+        "dustin-moskovitz": {
+          "x": 1469.16,
+          "y": 1685.18
+        },
+        "hadi-partovi": {
+          "x": 1259.37,
+          "y": 2024.75
+        },
+        "jack-abraham": {
+          "x": 1367.78,
+          "y": 1598.15
+        },
+        "larry-ellison": {
+          "x": 968.27,
+          "y": 1586.14
+        },
+        "steve-wozniak": {
+          "x": 1190.77,
+          "y": 1802.95
+        },
+        "scott-banister": {
+          "x": 1380.36,
+          "y": 1996.21
+        },
+        "zico-kolter": {
+          "x": 1211.71,
+          "y": 1670.7
+        },
+        "brian-chesky": {
+          "x": 1411.44,
+          "y": 1558.99
+        },
+        "clay-bavor": {
+          "x": 1149.29,
+          "y": 1724.67
+        },
+        "justin-johnson": {
+          "x": 703.61,
+          "y": 1013.68
+        },
+        "eric-schmidt": {
+          "x": 760.53,
+          "y": 965.74
+        },
+        "robert-morris": {
+          "x": 682.63,
+          "y": 1415.2
+        },
+        "sam-bowman": {
+          "x": 1241.11,
+          "y": 675.03
+        },
+        "neel-nanda": {
+          "x": 1278.81,
+          "y": 632.94
+        },
+        "holden-karnofsky": {
+          "x": 1105.8,
+          "y": 719.29
+        },
+        "catherine-olsson": {
+          "x": 1292.43,
+          "y": 681.7
+        },
+        "danny-hernandez": {
+          "x": 1161.61,
+          "y": 649.23
+        },
+        "deep-ganguli": {
+          "x": 1233.29,
+          "y": 641.21
+        },
+        "ethan-perez": {
+          "x": 1184.53,
+          "y": 688.28
+        },
+        "nelson-elhage": {
+          "x": 1224.46,
+          "y": 612.3
+        },
+        "yuntao-bai": {
+          "x": 1190.58,
+          "y": 636.33
+        },
+        "avital-balwit": {
+          "x": 1419.79,
+          "y": 673.08
+        },
+        "bill-lee": {
+          "x": 774.4,
+          "y": 1575.46
+        },
+        "blake-masters": {
+          "x": 727.41,
+          "y": 1636.44
+        },
+        "cyan-banister": {
+          "x": 639.48,
+          "y": 1734.3
+        },
+        "ken-howery": {
+          "x": 729.1,
+          "y": 1532.72
+        },
+        "lisa-su": {
+          "x": 751.99,
+          "y": 1738.23
+        },
+        "luke-nosek": {
+          "x": 632.46,
+          "y": 1609.56
+        },
+        "michael-moritz": {
+          "x": 647.68,
+          "y": 1249.75
+        },
+        "stephen-oskoui": {
+          "x": 815.12,
+          "y": 1625.75
+        },
+        "soumith-chintala": {
+          "x": 1645.65,
+          "y": 998.45
+        },
+        "noam-shazeer": {
+          "x": 1670.3,
+          "y": 680.01
+        },
+        "jacob-devlin": {
+          "x": 1852.34,
+          "y": 750.73
+        },
+        "michael-i-jordan": {
+          "x": 946.46,
+          "y": 809.55
+        },
+        "aidan-gomez": {
+          "x": 1519.51,
+          "y": 474.52
+        },
+        "llion-jones": {
+          "x": 1439.94,
+          "y": 306.26
+        },
+        "ivan-zhang": {
+          "x": 1621.9,
+          "y": 374.93
+        },
+        "david-ha": {
+          "x": 1697.55,
+          "y": 438.21
+        },
+        "illia-polosukhin": {
+          "x": 1535.83,
+          "y": 330.92
+        },
+        "jimmy-ba": {
+          "x": 1691.32,
+          "y": 1537.49
+        },
+        "steve-jobs": {
+          "x": 1555.08,
+          "y": 2096.3
+        },
+        "tim-cook": {
+          "x": 1635.19,
+          "y": 2165.06
+        },
+        "john-ternus": {
+          "x": 1544.37,
+          "y": 2209.39
+        },
+        "john-doerr": {
+          "x": 478.23,
+          "y": 857.78
+        },
+        "kai-fu-lee": {
+          "x": 427.18,
+          "y": 795.84
+        }
+      },
+      "width": 2309.51,
+      "height": 2309.51,
+      "nodes": 157,
+      "component_bounds": [
+        {
+          "x": 1154.76,
+          "y": 1154.76,
+          "radius": 1154.76,
+          "ids": [
+            "adam-dangelo",
+            "daniel-gross",
+            "aravind-srinivas",
+            "greg-brockman",
+            "ilya-sutskever",
+            "sam-altman",
+            "mike-krieger",
+            "mira-murati",
+            "bret-taylor",
+            "andrej-karpathy",
+            "nat-friedman",
+            "eric-wu",
+            "jeff-dean",
+            "keith-rabois",
+            "vinod-khosla",
+            "guillermo-rauch",
+            "mustafa-suleyman",
+            "george-cameron",
+            "harj-taggar",
+            "micah-hill-smith",
+            "fei-fei-li",
+            "naval-ravikant",
+            "brian-armstrong",
+            "elad-gil",
+            "garry-tan",
+            "joe-lonsdale",
+            "daniel-levy",
+            "jakob-uszkoreit",
+            "jessica-livingston",
+            "paul-graham",
+            "trevor-blackwell",
+            "charlie-songhurst",
+            "denis-yarats",
+            "sundar-pichai",
+            "ashish-vaswani",
+            "niki-parmar",
+            "pieter-abbeel",
+            "andy-konwinski",
+            "johnny-ho",
+            "dario-amodei",
+            "elon-musk",
+            "jensen-huang",
+            "mark-zuckerberg",
+            "alessio-fanelli",
+            "andy-bechtolsheim",
+            "charlie-cheever",
+            "alec-radford",
+            "mikhail-parakhin",
+            "misha-bilenko",
+            "barret-zoph",
+            "jan-leike",
+            "jeff-wu",
+            "jie-tang",
+            "john-schulman",
+            "lilian-weng",
+            "long-ouyang",
+            "lukasz-kaiser",
+            "wojciech-zaremba",
+            "andrew-tulloch",
+            "luke-metz",
+            "prafulla-dhariwal",
+            "alexandr-wang",
+            "clement-delangue",
+            "julien-chaumond",
+            "lucy-guo",
+            "thomas-wolf",
+            "shawn-wang",
+            "chris-olah",
+            "vicki-cheung",
+            "diederik-kingma",
+            "pamela-vagata",
+            "daniela-amodei",
+            "cami-clark",
+            "geoffrey-hinton",
+            "alex-krizhevsky",
+            "oriol-vinyals",
+            "quoc-le",
+            "sanjay-ghemawat",
+            "amanda-askell",
+            "jack-clark",
+            "david-silver",
+            "demis-hassabis",
+            "koray-kavukcuoglu",
+            "ioannis-antonoglou",
+            "laurent-sifre",
+            "ben-mann",
+            "ruslan-salakhutdinov",
+            "nitish-srivastava",
+            "jared-kaplan",
+            "sam-mccandlish",
+            "tom-henighan",
+            "greg-corrado",
+            "ian-goodfellow",
+            "leopold-aschenbrenner",
+            "tom-brown",
+            "nick-sivo",
+            "jony-ive",
+            "satya-nadella",
+            "alexis-ohanian",
+            "ben-horowitz",
+            "arvind-krishna",
+            "marc-andreessen",
+            "kevin-scott",
+            "david-sacks",
+            "jeremy-stoppelman",
+            "max-levchin",
+            "peter-thiel",
+            "reid-hoffman",
+            "roelof-botha",
+            "ron-conway",
+            "alex-schultz",
+            "ali-partovi",
+            "dustin-moskovitz",
+            "hadi-partovi",
+            "jack-abraham",
+            "larry-ellison",
+            "steve-wozniak",
+            "scott-banister",
+            "zico-kolter",
+            "brian-chesky",
+            "clay-bavor",
+            "justin-johnson",
+            "eric-schmidt",
+            "robert-morris",
+            "sam-bowman",
+            "neel-nanda",
+            "holden-karnofsky",
+            "catherine-olsson",
+            "danny-hernandez",
+            "deep-ganguli",
+            "ethan-perez",
+            "nelson-elhage",
+            "yuntao-bai",
+            "avital-balwit",
+            "bill-lee",
+            "blake-masters",
+            "cyan-banister",
+            "ken-howery",
+            "lisa-su",
+            "luke-nosek",
+            "michael-moritz",
+            "stephen-oskoui",
+            "soumith-chintala",
+            "noam-shazeer",
+            "jacob-devlin",
+            "michael-i-jordan",
+            "aidan-gomez",
+            "llion-jones",
+            "ivan-zhang",
+            "david-ha",
+            "illia-polosukhin",
+            "jimmy-ba",
+            "steve-jobs",
+            "tim-cook",
+            "john-ternus",
+            "john-doerr",
+            "kai-fu-lee"
+          ]
+        }
+      ]
+    },
+    "paypal": {
+      "positions": {
+        "adam-dangelo": {
+          "x": 1009.01,
+          "y": 1102.83
+        },
+        "keith-rabois": {
+          "x": 834.95,
+          "y": 1118.29
+        },
+        "david-sacks": {
+          "x": 1037.32,
+          "y": 872.93
+        },
+        "jeremy-stoppelman": {
+          "x": 1007.95,
+          "y": 837.78
+        },
+        "max-levchin": {
+          "x": 867.35,
+          "y": 870.69
+        },
+        "daniel-gross": {
+          "x": 869.06,
+          "y": 1555.54
+        },
+        "eric-wu": {
+          "x": 841.1,
+          "y": 1360.95
+        },
+        "jeff-dean": {
+          "x": 1094.72,
+          "y": 1465.99
+        },
+        "nat-friedman": {
+          "x": 749.79,
+          "y": 1547.11
+        },
+        "vinod-khosla": {
+          "x": 631.7,
+          "y": 1499.98
+        },
+        "babak-nivi": {
+          "x": 985.51,
+          "y": 1529.33
+        },
+        "reid-hoffman": {
+          "x": 596.25,
+          "y": 818.25
+        },
+        "naval-ravikant": {
+          "x": 1070.43,
+          "y": 1084.86
+        },
+        "peter-thiel": {
+          "x": 897.78,
+          "y": 747.29
+        },
+        "ian-wong": {
+          "x": 745.29,
+          "y": 1346.1
+        },
+        "jd-ross": {
+          "x": 937.36,
+          "y": 1342.59
+        },
+        "jack-abraham": {
+          "x": 928.92,
+          "y": 1019.51
+        },
+        "sam-altman": {
+          "x": 777.74,
+          "y": 828.73
+        },
+        "alexis-ohanian": {
+          "x": 1250.5,
+          "y": 952.61
+        },
+        "charlie-cheever": {
+          "x": 1168.92,
+          "y": 1056.59
+        },
+        "elad-gil": {
+          "x": 1217.4,
+          "y": 892.76
+        },
+        "garry-tan": {
+          "x": 1192.76,
+          "y": 992.13
+        },
+        "harj-taggar": {
+          "x": 1249.09,
+          "y": 829.2
+        },
+        "bill-lee": {
+          "x": 940.28,
+          "y": 634.02
+        },
+        "russel-simmons": {
+          "x": 1049.32,
+          "y": 965.75
+        },
+        "elon-musk": {
+          "x": 761.36,
+          "y": 530.32
+        },
+        "steve-chen": {
+          "x": 644.49,
+          "y": 1049.41
+        },
+        "ken-howery": {
+          "x": 830.66,
+          "y": 664.2
+        },
+        "michael-moritz": {
+          "x": 791.14,
+          "y": 746.35
+        },
+        "luke-nosek": {
+          "x": 747.15,
+          "y": 712.8
+        },
+        "jawed-karim": {
+          "x": 706.75,
+          "y": 1012.52
+        },
+        "david-gausebeck": {
+          "x": 827.37,
+          "y": 955.87
+        },
+        "scott-banister": {
+          "x": 588.46,
+          "y": 735.16
+        },
+        "mustafa-suleyman": {
+          "x": 420.33,
+          "y": 822.96
+        },
+        "karen-simonyan": {
+          "x": 305.83,
+          "y": 857.35
+        },
+        "hadi-partovi": {
+          "x": 386.86,
+          "y": 712.73
+        },
+        "chamath-palihapitiya": {
+          "x": 377.82,
+          "y": 999.01
+        },
+        "siddhartha-mukherjee": {
+          "x": 445.51,
+          "y": 911.26
+        },
+        "ujjwal-singh": {
+          "x": 310.66,
+          "y": 773.95
+        },
+        "joe-gebbia": {
+          "x": 326.42,
+          "y": 933.27
+        },
+        "mark-zuckerberg": {
+          "x": 726.63,
+          "y": 645.11
+        },
+        "demis-hassabis": {
+          "x": 969.16,
+          "y": 542.3
+        },
+        "shane-legg": {
+          "x": 1133.07,
+          "y": 731.72
+        },
+        "alex-karp": {
+          "x": 1060.02,
+          "y": 705.26
+        },
+        "joe-lonsdale": {
+          "x": 1148.52,
+          "y": 564.86
+        },
+        "blake-masters": {
+          "x": 896.61,
+          "y": 567.15
+        },
+        "eliezer-yudkowsky": {
+          "x": 1087.64,
+          "y": 618.02
+        },
+        "stephen-cohen": {
+          "x": 1193.53,
+          "y": 656.61
+        },
+        "cyan-banister": {
+          "x": 683.87,
+          "y": 677.8
+        },
+        "stephen-oskoui": {
+          "x": 814.23,
+          "y": 579.04
+        },
+        "roelof-botha": {
+          "x": 680.39,
+          "y": 857.8
+        },
+        "dario-amodei": {
+          "x": 680.81,
+          "y": 291.73
+        },
+        "jensen-huang": {
+          "x": 870.48,
+          "y": 319.47
+        },
+        "greg-brockman": {
+          "x": 517.71,
+          "y": 337.1
+        },
+        "sundar-pichai": {
+          "x": 780.43,
+          "y": 290.14
+        },
+        "lisa-su": {
+          "x": 969.5,
+          "y": 339.85
+        },
+        "andrej-karpathy": {
+          "x": 607.51,
+          "y": 250.35
+        },
+        "diederik-kingma": {
+          "x": 854.49,
+          "y": 233.62
+        },
+        "ilya-sutskever": {
+          "x": 564.45,
+          "y": 401.25
+        },
+        "john-schulman": {
+          "x": 695.1,
+          "y": 219.91
+        },
+        "pamela-vagata": {
+          "x": 930.27,
+          "y": 271.31
+        },
+        "trevor-blackwell": {
+          "x": 591.9,
+          "y": 319.25
+        },
+        "vicki-cheung": {
+          "x": 775.37,
+          "y": 214.64
+        },
+        "wojciech-zaremba": {
+          "x": 498.56,
+          "y": 439.14
+        },
+        "larry-ellison": {
+          "x": 706.54,
+          "y": 390.47
+        },
+        "jim-clark": {
+          "x": 495.29,
+          "y": 1205.52
+        },
+        "chad-hurley": {
+          "x": 563.35,
+          "y": 1095
+        },
+        "ali-partovi": {
+          "x": 155.24,
+          "y": 618.61
+        }
+      },
+      "width": 1590.35,
+      "height": 1590.35,
+      "nodes": 68,
+      "component_bounds": [
+        {
+          "x": 795.18,
+          "y": 795.18,
+          "radius": 795.18,
+          "ids": [
+            "adam-dangelo",
+            "keith-rabois",
+            "david-sacks",
+            "jeremy-stoppelman",
+            "max-levchin",
+            "daniel-gross",
+            "eric-wu",
+            "jeff-dean",
+            "nat-friedman",
+            "vinod-khosla",
+            "babak-nivi",
+            "reid-hoffman",
+            "naval-ravikant",
+            "peter-thiel",
+            "ian-wong",
+            "jd-ross",
+            "jack-abraham",
+            "sam-altman",
+            "alexis-ohanian",
+            "charlie-cheever",
+            "elad-gil",
+            "garry-tan",
+            "harj-taggar",
+            "bill-lee",
+            "russel-simmons",
+            "elon-musk",
+            "steve-chen",
+            "ken-howery",
+            "michael-moritz",
+            "luke-nosek",
+            "jawed-karim",
+            "david-gausebeck",
+            "scott-banister",
+            "mustafa-suleyman",
+            "karen-simonyan",
+            "hadi-partovi",
+            "chamath-palihapitiya",
+            "siddhartha-mukherjee",
+            "ujjwal-singh",
+            "joe-gebbia",
+            "mark-zuckerberg",
+            "demis-hassabis",
+            "shane-legg",
+            "alex-karp",
+            "joe-lonsdale",
+            "blake-masters",
+            "eliezer-yudkowsky",
+            "stephen-cohen",
+            "cyan-banister",
+            "stephen-oskoui",
+            "roelof-botha",
+            "dario-amodei",
+            "jensen-huang",
+            "greg-brockman",
+            "sundar-pichai",
+            "lisa-su",
+            "andrej-karpathy",
+            "diederik-kingma",
+            "ilya-sutskever",
+            "john-schulman",
+            "pamela-vagata",
+            "trevor-blackwell",
+            "vicki-cheung",
+            "wojciech-zaremba",
+            "larry-ellison",
+            "jim-clark",
+            "chad-hurley",
+            "ali-partovi"
+          ]
+        }
+      ]
+    },
+    "anthropic": {
+      "positions": {
+        "adam-dangelo": {
+          "x": 188.2,
+          "y": 702.39
+        },
+        "mike-krieger": {
+          "x": 561.81,
+          "y": 661.4
+        },
+        "aravind-srinivas": {
+          "x": 467.29,
+          "y": 291.51
+        },
+        "daniel-gross": {
+          "x": 210.29,
+          "y": 486.25
+        },
+        "guillermo-rauch": {
+          "x": 361.26,
+          "y": 332.54
+        },
+        "mustafa-suleyman": {
+          "x": 184,
+          "y": 591.07
+        },
+        "nat-friedman": {
+          "x": 273.12,
+          "y": 395.48
+        },
+        "alexandr-wang": {
+          "x": 367.56,
+          "y": 531.5
+        },
+        "dario-amodei": {
+          "x": 1023.8,
+          "y": 928.73
+        },
+        "ben-mann": {
+          "x": 784.38,
+          "y": 896.99
+        },
+        "elon-musk": {
+          "x": 1254.27,
+          "y": 742.24
+        },
+        "greg-brockman": {
+          "x": 1041.18,
+          "y": 1075.18
+        },
+        "jensen-huang": {
+          "x": 1176.8,
+          "y": 688.06
+        },
+        "mark-zuckerberg": {
+          "x": 1280.93,
+          "y": 825.24
+        },
+        "sundar-pichai": {
+          "x": 1302.29,
+          "y": 981.39
+        },
+        "jeff-wu": {
+          "x": 715,
+          "y": 872.14
+        },
+        "alec-radford": {
+          "x": 720.96,
+          "y": 1006.26
+        },
+        "sam-bowman": {
+          "x": 864.77,
+          "y": 815.09
+        },
+        "chris-olah": {
+          "x": 859.7,
+          "y": 1108.54
+        },
+        "neel-nanda": {
+          "x": 879.16,
+          "y": 887.71
+        },
+        "eric-schmidt": {
+          "x": 1416.14,
+          "y": 1066.07
+        },
+        "holden-karnofsky": {
+          "x": 985.18,
+          "y": 859.95
+        },
+        "sam-altman": {
+          "x": 1174.91,
+          "y": 1100.63
+        },
+        "satya-nadella": {
+          "x": 1192.77,
+          "y": 775.95
+        },
+        "arvind-krishna": {
+          "x": 1254.62,
+          "y": 896.31
+        },
+        "fei-fei-li": {
+          "x": 1102.21,
+          "y": 663.75
+        },
+        "ilya-sutskever": {
+          "x": 775.62,
+          "y": 1055.1
+        },
+        "prafulla-dhariwal": {
+          "x": 701.08,
+          "y": 943.73
+        },
+        "amanda-askell": {
+          "x": 806.67,
+          "y": 827.86
+        },
+        "catherine-olsson": {
+          "x": 838.05,
+          "y": 867.58
+        },
+        "daniela-amodei": {
+          "x": 937.88,
+          "y": 980.69
+        },
+        "danny-hernandez": {
+          "x": 936.44,
+          "y": 935.91
+        },
+        "deep-ganguli": {
+          "x": 897.84,
+          "y": 932.92
+        },
+        "ethan-perez": {
+          "x": 902.99,
+          "y": 830.17
+        },
+        "jack-clark": {
+          "x": 852.8,
+          "y": 956.92
+        },
+        "jared-kaplan": {
+          "x": 834.72,
+          "y": 919.91
+        },
+        "nelson-elhage": {
+          "x": 923.21,
+          "y": 890.45
+        },
+        "sam-mccandlish": {
+          "x": 818.06,
+          "y": 972.88
+        },
+        "tom-brown": {
+          "x": 844.05,
+          "y": 994.55
+        },
+        "tom-henighan": {
+          "x": 788.42,
+          "y": 948.15
+        },
+        "yuntao-bai": {
+          "x": 897.14,
+          "y": 986.03
+        },
+        "avital-balwit": {
+          "x": 1115.83,
+          "y": 1274.56
+        },
+        "cami-clark": {
+          "x": 1240.95,
+          "y": 1069.42
+        },
+        "jan-leike": {
+          "x": 795.93,
+          "y": 689.81
+        },
+        "sanjay-ghemawat": {
+          "x": 705.6,
+          "y": 1421.95
+        },
+        "jeff-dean": {
+          "x": 1186.97,
+          "y": 1275.1
+        },
+        "lukasz-kaiser": {
+          "x": 881.86,
+          "y": 1450.89
+        },
+        "oriol-vinyals": {
+          "x": 631.29,
+          "y": 1374.44
+        },
+        "greg-corrado": {
+          "x": 566.12,
+          "y": 1301.27
+        },
+        "ian-goodfellow": {
+          "x": 788.26,
+          "y": 1449.36
+        },
+        "john-doerr": {
+          "x": 1579.76,
+          "y": 1177.59
+        },
+        "kai-fu-lee": {
+          "x": 1643.98,
+          "y": 1005.85
+        },
+        "michael-moritz": {
+          "x": 1649.18,
+          "y": 1112.07
+        },
+        "elad-gil": {
+          "x": 1815.84,
+          "y": 1066.31
+        },
+        "garry-tan": {
+          "x": 1761.38,
+          "y": 1260.78
+        },
+        "john-schulman": {
+          "x": 801.88,
+          "y": 475.08
+        },
+        "long-ouyang": {
+          "x": 672.13,
+          "y": 518.56
+        },
+        "leopold-aschenbrenner": {
+          "x": 1178.76,
+          "y": 1456.31
+        },
+        "mira-murati": {
+          "x": 1382.07,
+          "y": 1190.81
+        }
+      },
+      "width": 1857.47,
+      "height": 1857.47,
+      "nodes": 59,
+      "component_bounds": [
+        {
+          "x": 928.73,
+          "y": 928.73,
+          "radius": 928.73,
+          "ids": [
+            "adam-dangelo",
+            "mike-krieger",
+            "aravind-srinivas",
+            "daniel-gross",
+            "guillermo-rauch",
+            "mustafa-suleyman",
+            "nat-friedman",
+            "alexandr-wang",
+            "dario-amodei",
+            "ben-mann",
+            "elon-musk",
+            "greg-brockman",
+            "jensen-huang",
+            "mark-zuckerberg",
+            "sundar-pichai",
+            "jeff-wu",
+            "alec-radford",
+            "sam-bowman",
+            "chris-olah",
+            "neel-nanda",
+            "eric-schmidt",
+            "holden-karnofsky",
+            "sam-altman",
+            "satya-nadella",
+            "arvind-krishna",
+            "fei-fei-li",
+            "ilya-sutskever",
+            "prafulla-dhariwal",
+            "amanda-askell",
+            "catherine-olsson",
+            "daniela-amodei",
+            "danny-hernandez",
+            "deep-ganguli",
+            "ethan-perez",
+            "jack-clark",
+            "jared-kaplan",
+            "nelson-elhage",
+            "sam-mccandlish",
+            "tom-brown",
+            "tom-henighan",
+            "yuntao-bai",
+            "avital-balwit",
+            "cami-clark",
+            "jan-leike",
+            "sanjay-ghemawat",
+            "jeff-dean",
+            "lukasz-kaiser",
+            "oriol-vinyals",
+            "greg-corrado",
+            "ian-goodfellow",
+            "john-doerr",
+            "kai-fu-lee",
+            "michael-moritz",
+            "elad-gil",
+            "garry-tan",
+            "john-schulman",
+            "long-ouyang",
+            "leopold-aschenbrenner",
+            "mira-murati"
+          ]
+        }
+      ]
+    },
+    "investors": {
+      "positions": {
+        "adam-dangelo": {
+          "x": 1323.05,
+          "y": 1441.72
+        },
+        "eric-wu": {
+          "x": 1161.07,
+          "y": 1403.54
+        },
+        "keith-rabois": {
+          "x": 1286.82,
+          "y": 1351.81
+        },
+        "vinod-khosla": {
+          "x": 1617.48,
+          "y": 1472.76
+        },
+        "andy-bechtolsheim": {
+          "x": 1674.23,
+          "y": 1599.31
+        },
+        "sam-altman": {
+          "x": 1302.26,
+          "y": 1628.79
+        },
+        "alexis-ohanian": {
+          "x": 1166.98,
+          "y": 1231.3
+        },
+        "david-sacks": {
+          "x": 1339.51,
+          "y": 1279.03
+        },
+        "elad-gil": {
+          "x": 1079.03,
+          "y": 1299.29
+        },
+        "garry-tan": {
+          "x": 1192.1,
+          "y": 1274.35
+        },
+        "harj-taggar": {
+          "x": 1208.63,
+          "y": 1403.46
+        },
+        "max-levchin": {
+          "x": 1520.55,
+          "y": 1235.94
+        },
+        "naval-ravikant": {
+          "x": 1149.94,
+          "y": 1348.2
+        },
+        "daniel-gross": {
+          "x": 1247.81,
+          "y": 1312.16
+        },
+        "jeff-dean": {
+          "x": 1370.18,
+          "y": 1219.47
+        },
+        "nat-friedman": {
+          "x": 1274.3,
+          "y": 1168.98
+        },
+        "ian-wong": {
+          "x": 980.64,
+          "y": 1374.06
+        },
+        "jd-ross": {
+          "x": 988.68,
+          "y": 1309.89
+        },
+        "greg-brockman": {
+          "x": 1258.05,
+          "y": 1557.62
+        },
+        "jessica-livingston": {
+          "x": 1162.61,
+          "y": 1506.29
+        },
+        "paul-graham": {
+          "x": 1199.72,
+          "y": 1509.64
+        },
+        "trevor-blackwell": {
+          "x": 1163.08,
+          "y": 1575.87
+        },
+        "babak-nivi": {
+          "x": 884.15,
+          "y": 1308.56
+        },
+        "reid-hoffman": {
+          "x": 1413.8,
+          "y": 1113.41
+        },
+        "peter-thiel": {
+          "x": 1474.51,
+          "y": 1161.39
+        },
+        "jack-abraham": {
+          "x": 1456.83,
+          "y": 1442.47
+        },
+        "john-doerr": {
+          "x": 1828.29,
+          "y": 1571.91
+        },
+        "bill-joy": {
+          "x": 1888.05,
+          "y": 1578.65
+        },
+        "scott-mcnealy": {
+          "x": 1824.17,
+          "y": 1662.16
+        },
+        "ilya-sutskever": {
+          "x": 1335.06,
+          "y": 1735.41
+        },
+        "nick-sivo": {
+          "x": 1336.26,
+          "y": 1843.82
+        },
+        "jony-ive": {
+          "x": 1262.68,
+          "y": 1838.12
+        },
+        "satya-nadella": {
+          "x": 1201.66,
+          "y": 1174.86
+        },
+        "ben-horowitz": {
+          "x": 1568.43,
+          "y": 1547.15
+        },
+        "alec-radford": {
+          "x": 1023.57,
+          "y": 2060.3
+        },
+        "mikhail-parakhin": {
+          "x": 1181.07,
+          "y": 1075.04
+        },
+        "mira-murati": {
+          "x": 1280.94,
+          "y": 1967.7
+        },
+        "misha-bilenko": {
+          "x": 1124.66,
+          "y": 1087.22
+        },
+        "dario-amodei": {
+          "x": 1574.45,
+          "y": 1778.25
+        },
+        "arvind-krishna": {
+          "x": 1214.23,
+          "y": 1957.23
+        },
+        "fei-fei-li": {
+          "x": 1497.03,
+          "y": 1703.72
+        },
+        "jensen-huang": {
+          "x": 1349.77,
+          "y": 1964.49
+        },
+        "sundar-pichai": {
+          "x": 1536.58,
+          "y": 1827.92
+        },
+        "barret-zoph": {
+          "x": 819.23,
+          "y": 1757.34
+        },
+        "daniel-levy": {
+          "x": 1149.33,
+          "y": 2117.92
+        },
+        "jan-leike": {
+          "x": 878.28,
+          "y": 1906.39
+        },
+        "jeff-wu": {
+          "x": 1368.68,
+          "y": 2123.9
+        },
+        "jie-tang": {
+          "x": 1086.49,
+          "y": 2088.09
+        },
+        "john-schulman": {
+          "x": 996.87,
+          "y": 1657.51
+        },
+        "lilian-weng": {
+          "x": 1219.04,
+          "y": 2128.69
+        },
+        "long-ouyang": {
+          "x": 919.02,
+          "y": 1966.68
+        },
+        "lukasz-kaiser": {
+          "x": 1453.59,
+          "y": 2093.08
+        },
+        "wojciech-zaremba": {
+          "x": 1061.89,
+          "y": 1756.76
+        },
+        "andrej-karpathy": {
+          "x": 1050.95,
+          "y": 1514.8
+        },
+        "andrew-tulloch": {
+          "x": 1291.49,
+          "y": 2134.76
+        },
+        "luke-metz": {
+          "x": 970.74,
+          "y": 2014.71
+        },
+        "prafulla-dhariwal": {
+          "x": 844.32,
+          "y": 1838.68
+        },
+        "marc-andreessen": {
+          "x": 1729.63,
+          "y": 1652
+        },
+        "kevin-scott": {
+          "x": 1092.59,
+          "y": 1898.64
+        },
+        "bret-taylor": {
+          "x": 1419.22,
+          "y": 1946.28
+        },
+        "charlie-cheever": {
+          "x": 1131.01,
+          "y": 1286.06
+        },
+        "jeremy-stoppelman": {
+          "x": 1285.27,
+          "y": 1263.06
+        },
+        "roelof-botha": {
+          "x": 1700.91,
+          "y": 1407.55
+        },
+        "ron-conway": {
+          "x": 1557.86,
+          "y": 1915.64
+        },
+        "alex-schultz": {
+          "x": 1514.09,
+          "y": 1628.97
+        },
+        "ali-partovi": {
+          "x": 1554.83,
+          "y": 1491.76
+        },
+        "dustin-moskovitz": {
+          "x": 1482.33,
+          "y": 1762.79
+        },
+        "hadi-partovi": {
+          "x": 1548.87,
+          "y": 1340.2
+        },
+        "larry-ellison": {
+          "x": 1647.34,
+          "y": 1787.09
+        },
+        "steve-wozniak": {
+          "x": 1029.19,
+          "y": 1852.96
+        },
+        "scott-banister": {
+          "x": 1574.49,
+          "y": 1186.27
+        },
+        "zico-kolter": {
+          "x": 1151.45,
+          "y": 1933.6
+        },
+        "diederik-kingma": {
+          "x": 1064.63,
+          "y": 1693.44
+        },
+        "elon-musk": {
+          "x": 1480.93,
+          "y": 1290.12
+        },
+        "pamela-vagata": {
+          "x": 1007.7,
+          "y": 1715.91
+        },
+        "vicki-cheung": {
+          "x": 1122.65,
+          "y": 1758.34
+        },
+        "alexandr-wang": {
+          "x": 1199.68,
+          "y": 1812.6
+        },
+        "brian-chesky": {
+          "x": 1387.78,
+          "y": 1611.51
+        },
+        "brett-gibson": {
+          "x": 979.5,
+          "y": 1110.88
+        },
+        "joe-lonsdale": {
+          "x": 1314.54,
+          "y": 1051.75
+        },
+        "bill-lee": {
+          "x": 1356.75,
+          "y": 1150.68
+        },
+        "andy-konwinski": {
+          "x": 655.61,
+          "y": 1286.34
+        },
+        "aravind-srinivas": {
+          "x": 933.62,
+          "y": 994.83
+        },
+        "denis-yarats": {
+          "x": 739.04,
+          "y": 1242.29
+        },
+        "johnny-ho": {
+          "x": 680.19,
+          "y": 1161.54
+        },
+        "eric-schmidt": {
+          "x": 1641.36,
+          "y": 1632.25
+        },
+        "brian-armstrong": {
+          "x": 1427.58,
+          "y": 1392.62
+        },
+        "jakob-uszkoreit": {
+          "x": 839.77,
+          "y": 1171.22
+        },
+        "guillermo-rauch": {
+          "x": 894.82,
+          "y": 837.74
+        },
+        "arthur-mensch": {
+          "x": 1241.12,
+          "y": 672.33
+        },
+        "charlie-songhurst": {
+          "x": 696.58,
+          "y": 985.58
+        },
+        "steve-chen": {
+          "x": 1885.55,
+          "y": 1342.06
+        },
+        "ken-howery": {
+          "x": 1599.59,
+          "y": 1114.61
+        },
+        "russel-simmons": {
+          "x": 1833.03,
+          "y": 1036.06
+        },
+        "michael-moritz": {
+          "x": 1677.04,
+          "y": 1347.78
+        },
+        "luke-nosek": {
+          "x": 1657.08,
+          "y": 1168.97
+        },
+        "jawed-karim": {
+          "x": 1831.78,
+          "y": 1222.01
+        },
+        "david-gausebeck": {
+          "x": 1686.94,
+          "y": 1015.46
+        },
+        "mustafa-suleyman": {
+          "x": 1250.53,
+          "y": 833.46
+        },
+        "robert-morris": {
+          "x": 1000.42,
+          "y": 1556.76
+        },
+        "joe-gebbia": {
+          "x": 1362.01,
+          "y": 1425.8
+        },
+        "karen-simonyan": {
+          "x": 1437.54,
+          "y": 454.31
+        },
+        "chamath-palihapitiya": {
+          "x": 1524.06,
+          "y": 1407.99
+        },
+        "siddhartha-mukherjee": {
+          "x": 1396.15,
+          "y": 858.71
+        },
+        "ujjwal-singh": {
+          "x": 1605.06,
+          "y": 796.98
+        },
+        "mark-zuckerberg": {
+          "x": 1602.54,
+          "y": 1310.41
+        },
+        "demis-hassabis": {
+          "x": 1444.69,
+          "y": 816.66
+        },
+        "shane-legg": {
+          "x": 1477.34,
+          "y": 878.66
+        },
+        "alex-karp": {
+          "x": 1472.18,
+          "y": 954.03
+        },
+        "blake-masters": {
+          "x": 1610.8,
+          "y": 1237.06
+        },
+        "eliezer-yudkowsky": {
+          "x": 1565.89,
+          "y": 875.57
+        },
+        "stephen-cohen": {
+          "x": 1354.72,
+          "y": 917.44
+        },
+        "cyan-banister": {
+          "x": 1522.77,
+          "y": 1011.69
+        },
+        "stephen-oskoui": {
+          "x": 1658.04,
+          "y": 1114.79
+        },
+        "jim-clark": {
+          "x": 2067.48,
+          "y": 1531.36
+        },
+        "kai-fu-lee": {
+          "x": 1854.21,
+          "y": 1946.08
+        },
+        "alessio-fanelli": {
+          "x": 2062.11,
+          "y": 1756.28
+        },
+        "shawn-wang": {
+          "x": 2026.44,
+          "y": 1832.51
+        },
+        "chad-hurley": {
+          "x": 2054.29,
+          "y": 1422.47
+        },
+        "clement-delangue": {
+          "x": 1634.72,
+          "y": 2251.52
+        },
+        "julien-chaumond": {
+          "x": 1760.39,
+          "y": 2184.61
+        },
+        "thomas-wolf": {
+          "x": 1702.2,
+          "y": 2226.84
+        },
+        "cami-clark": {
+          "x": 1856.59,
+          "y": 1778.49
+        },
+        "mike-krieger": {
+          "x": 977.78,
+          "y": 375.1
+        },
+        "rajesh-jha": {
+          "x": 1147.32,
+          "y": 557.22
+        },
+        "daniel-de-freitas": {
+          "x": 1199.04,
+          "y": 422.91
+        },
+        "noam-shazeer": {
+          "x": 985.46,
+          "y": 509.85
+        },
+        "quoc-le": {
+          "x": 1090.13,
+          "y": 445.31
+        },
+        "simon-osindero": {
+          "x": 1641.27,
+          "y": 98.55
+        },
+        "david-silver": {
+          "x": 1369.31,
+          "y": 46.96
+        },
+        "ioannis-antonoglou": {
+          "x": 1555.78,
+          "y": 138.14
+        },
+        "jordan-hoffmann": {
+          "x": 1687.9,
+          "y": 170.81
+        },
+        "laurent-sifre": {
+          "x": 1434.57,
+          "y": 114.59
+        },
+        "oriol-vinyals": {
+          "x": 1555.04,
+          "y": 50.94
+        },
+        "sebastian-borgeaud": {
+          "x": 1298.55,
+          "y": 94.28
+        },
+        "koray-kavukcuoglu": {
+          "x": 1466.5,
+          "y": 33.9
+        },
+        "martin-newell": {
+          "x": 2310.2,
+          "y": 1547.32
+        },
+        "raj-reddy": {
+          "x": 2060.28,
+          "y": 2194.26
+        },
+        "geoffrey-hinton": {
+          "x": 2117.69,
+          "y": 2131.75
+        }
+      },
+      "width": 2740.82,
+      "height": 2740.82,
+      "nodes": 139,
+      "component_bounds": [
+        {
+          "x": 1370.41,
+          "y": 1370.41,
+          "radius": 1370.41,
+          "ids": [
+            "adam-dangelo",
+            "eric-wu",
+            "keith-rabois",
+            "vinod-khosla",
+            "andy-bechtolsheim",
+            "sam-altman",
+            "alexis-ohanian",
+            "david-sacks",
+            "elad-gil",
+            "garry-tan",
+            "harj-taggar",
+            "max-levchin",
+            "naval-ravikant",
+            "daniel-gross",
+            "jeff-dean",
+            "nat-friedman",
+            "ian-wong",
+            "jd-ross",
+            "greg-brockman",
+            "jessica-livingston",
+            "paul-graham",
+            "trevor-blackwell",
+            "babak-nivi",
+            "reid-hoffman",
+            "peter-thiel",
+            "jack-abraham",
+            "john-doerr",
+            "bill-joy",
+            "scott-mcnealy",
+            "ilya-sutskever",
+            "nick-sivo",
+            "jony-ive",
+            "satya-nadella",
+            "ben-horowitz",
+            "alec-radford",
+            "mikhail-parakhin",
+            "mira-murati",
+            "misha-bilenko",
+            "dario-amodei",
+            "arvind-krishna",
+            "fei-fei-li",
+            "jensen-huang",
+            "sundar-pichai",
+            "barret-zoph",
+            "daniel-levy",
+            "jan-leike",
+            "jeff-wu",
+            "jie-tang",
+            "john-schulman",
+            "lilian-weng",
+            "long-ouyang",
+            "lukasz-kaiser",
+            "wojciech-zaremba",
+            "andrej-karpathy",
+            "andrew-tulloch",
+            "luke-metz",
+            "prafulla-dhariwal",
+            "marc-andreessen",
+            "kevin-scott",
+            "bret-taylor",
+            "charlie-cheever",
+            "jeremy-stoppelman",
+            "roelof-botha",
+            "ron-conway",
+            "alex-schultz",
+            "ali-partovi",
+            "dustin-moskovitz",
+            "hadi-partovi",
+            "larry-ellison",
+            "steve-wozniak",
+            "scott-banister",
+            "zico-kolter",
+            "diederik-kingma",
+            "elon-musk",
+            "pamela-vagata",
+            "vicki-cheung",
+            "alexandr-wang",
+            "brian-chesky",
+            "brett-gibson",
+            "joe-lonsdale",
+            "bill-lee",
+            "andy-konwinski",
+            "aravind-srinivas",
+            "denis-yarats",
+            "johnny-ho",
+            "eric-schmidt",
+            "brian-armstrong",
+            "jakob-uszkoreit",
+            "guillermo-rauch",
+            "arthur-mensch",
+            "charlie-songhurst",
+            "steve-chen",
+            "ken-howery",
+            "russel-simmons",
+            "michael-moritz",
+            "luke-nosek",
+            "jawed-karim",
+            "david-gausebeck",
+            "mustafa-suleyman",
+            "robert-morris",
+            "joe-gebbia",
+            "karen-simonyan",
+            "chamath-palihapitiya",
+            "siddhartha-mukherjee",
+            "ujjwal-singh",
+            "mark-zuckerberg",
+            "demis-hassabis",
+            "shane-legg",
+            "alex-karp",
+            "blake-masters",
+            "eliezer-yudkowsky",
+            "stephen-cohen",
+            "cyan-banister",
+            "stephen-oskoui",
+            "jim-clark",
+            "kai-fu-lee",
+            "alessio-fanelli",
+            "shawn-wang",
+            "chad-hurley",
+            "clement-delangue",
+            "julien-chaumond",
+            "thomas-wolf",
+            "cami-clark",
+            "mike-krieger",
+            "rajesh-jha",
+            "daniel-de-freitas",
+            "noam-shazeer",
+            "quoc-le",
+            "simon-osindero",
+            "david-silver",
+            "ioannis-antonoglou",
+            "jordan-hoffmann",
+            "laurent-sifre",
+            "oriol-vinyals",
+            "sebastian-borgeaud",
+            "koray-kavukcuoglu",
+            "martin-newell",
+            "raj-reddy",
+            "geoffrey-hinton"
+          ]
+        }
+      ]
+    },
+    "academic": {
+      "positions": {
+        "aaron-courville": {
+          "x": 2490.15,
+          "y": 1859.67
+        },
+        "ian-goodfellow": {
+          "x": 2273.75,
+          "y": 2004.92
+        },
+        "yoshua-bengio": {
+          "x": 2457.93,
+          "y": 1882.76
+        },
+        "mehdi-mirza": {
+          "x": 2395.33,
+          "y": 1724.12
+        },
+        "bing-xu": {
+          "x": 2544.58,
+          "y": 1747.88
+        },
+        "david-warde-farley": {
+          "x": 2524,
+          "y": 1790.36
+        },
+        "jean-pouget-abadie": {
+          "x": 2495.92,
+          "y": 1728.54
+        },
+        "sherjil-ozair": {
+          "x": 2266.78,
+          "y": 1726.43
+        },
+        "richard-zemel": {
+          "x": 2410.81,
+          "y": 1928.37
+        },
+        "ruslan-salakhutdinov": {
+          "x": 2439.39,
+          "y": 2031.13
+        },
+        "jimmy-ba": {
+          "x": 2421.65,
+          "y": 1805.96
+        },
+        "sanjay-ghemawat": {
+          "x": 2044.75,
+          "y": 1900.21
+        },
+        "andrew-ng": {
+          "x": 2345.42,
+          "y": 2405.75
+        },
+        "greg-corrado": {
+          "x": 2018.05,
+          "y": 1990.92
+        },
+        "chris-olah": {
+          "x": 2068.33,
+          "y": 2188.05
+        },
+        "ilya-sutskever": {
+          "x": 1928.67,
+          "y": 2283.23
+        },
+        "jeff-dean": {
+          "x": 2057.05,
+          "y": 2024.04
+        },
+        "lukasz-kaiser": {
+          "x": 1876.25,
+          "y": 2204.46
+        },
+        "oriol-vinyals": {
+          "x": 2096.73,
+          "y": 1880.88
+        },
+        "geoffrey-hinton": {
+          "x": 2250.25,
+          "y": 1936.49
+        },
+        "yann-lecun": {
+          "x": 2572.32,
+          "y": 1836.6
+        },
+        "michael-i-jordan": {
+          "x": 2628.56,
+          "y": 1961.21
+        },
+        "alex-graves": {
+          "x": 2420.01,
+          "y": 1568.78
+        },
+        "david-silver": {
+          "x": 2119.3,
+          "y": 1785.81
+        },
+        "koray-kavukcuoglu": {
+          "x": 2217.07,
+          "y": 1648.35
+        },
+        "volodymyr-mnih": {
+          "x": 2232.38,
+          "y": 1591.5
+        },
+        "arthur-mensch": {
+          "x": 2297.88,
+          "y": 1246.23
+        },
+        "demis-hassabis": {
+          "x": 2061.21,
+          "y": 1585.88
+        },
+        "ioannis-antonoglou": {
+          "x": 2075.14,
+          "y": 1813.14
+        },
+        "jacob-devlin": {
+          "x": 2049.23,
+          "y": 1687.39
+        },
+        "laurent-sifre": {
+          "x": 2148.72,
+          "y": 1656.89
+        },
+        "ming-wei-chang": {
+          "x": 2079.19,
+          "y": 1639.3
+        },
+        "quoc-le": {
+          "x": 2188.96,
+          "y": 1924.26
+        },
+        "sebastian-borgeaud": {
+          "x": 2188.53,
+          "y": 1518.9
+        },
+        "zihang-dai": {
+          "x": 2267.52,
+          "y": 1807.38
+        },
+        "peter-dayan": {
+          "x": 2222.26,
+          "y": 1719.43
+        },
+        "navdeep-jaitly": {
+          "x": 2340.82,
+          "y": 1887.31
+        },
+        "nitish-srivastava": {
+          "x": 2303.39,
+          "y": 2059.52
+        },
+        "zhilin-yang": {
+          "x": 2434.15,
+          "y": 2094.5
+        },
+        "alex-krizhevsky": {
+          "x": 2197.47,
+          "y": 2127.27
+        },
+        "kaiming-he": {
+          "x": 3034.79,
+          "y": 2100.64
+        },
+        "william-cohen": {
+          "x": 2560.62,
+          "y": 2140.9
+        },
+        "noam-shazeer": {
+          "x": 1825.83,
+          "y": 1869.05
+        },
+        "fei-fei-li": {
+          "x": 2170.02,
+          "y": 2774.46
+        },
+        "jeff-wu": {
+          "x": 1861.29,
+          "y": 2330.87
+        },
+        "alec-radford": {
+          "x": 2218.4,
+          "y": 2249.9
+        },
+        "amanda-askell": {
+          "x": 1571.31,
+          "y": 2586.13
+        },
+        "jack-clark": {
+          "x": 1512.91,
+          "y": 2363.37
+        },
+        "prafulla-dhariwal": {
+          "x": 1672.82,
+          "y": 2387.14
+        },
+        "adam-dangelo": {
+          "x": 1998.98,
+          "y": 2626.44
+        },
+        "andy-bechtolsheim": {
+          "x": 1502.15,
+          "y": 2711.89
+        },
+        "ben-mann": {
+          "x": 1694.58,
+          "y": 2675.83
+        },
+        "dario-amodei": {
+          "x": 2090.38,
+          "y": 2713.23
+        },
+        "jared-kaplan": {
+          "x": 1487.29,
+          "y": 2459.11
+        },
+        "sam-mccandlish": {
+          "x": 1526.81,
+          "y": 2516.34
+        },
+        "tom-henighan": {
+          "x": 1442.82,
+          "y": 2318.78
+        },
+        "barret-zoph": {
+          "x": 1939.88,
+          "y": 2124.93
+        },
+        "daniel-levy": {
+          "x": 1984.12,
+          "y": 2361.23
+        },
+        "greg-brockman": {
+          "x": 1655.79,
+          "y": 2699.23
+        },
+        "jan-leike": {
+          "x": 1898.98,
+          "y": 2386.08
+        },
+        "jie-tang": {
+          "x": 2173.05,
+          "y": 2389.4
+        },
+        "lilian-weng": {
+          "x": 1995.27,
+          "y": 2485.97
+        },
+        "long-ouyang": {
+          "x": 2065.93,
+          "y": 2451.21
+        },
+        "mira-murati": {
+          "x": 2039.54,
+          "y": 2384.39
+        },
+        "john-schulman": {
+          "x": 1916.89,
+          "y": 2436.61
+        },
+        "sam-altman": {
+          "x": 2034.47,
+          "y": 2539.45
+        },
+        "andrej-karpathy": {
+          "x": 1892.88,
+          "y": 2511.69
+        },
+        "andrew-tulloch": {
+          "x": 1721.52,
+          "y": 2355.76
+        },
+        "luke-metz": {
+          "x": 2196.86,
+          "y": 2208.52
+        },
+        "diederik-kingma": {
+          "x": 1781.75,
+          "y": 2479.25
+        },
+        "elon-musk": {
+          "x": 1838.18,
+          "y": 2593.69
+        },
+        "pamela-vagata": {
+          "x": 1787.17,
+          "y": 2556.85
+        },
+        "trevor-blackwell": {
+          "x": 1722.26,
+          "y": 2459.57
+        },
+        "vicki-cheung": {
+          "x": 1732.32,
+          "y": 2524.31
+        },
+        "wojciech-zaremba": {
+          "x": 1974.67,
+          "y": 2427.26
+        },
+        "jensen-huang": {
+          "x": 2086.49,
+          "y": 2548.5
+        },
+        "leopold-aschenbrenner": {
+          "x": 1514.5,
+          "y": 2246.12
+        },
+        "daniel-gross": {
+          "x": 1909.37,
+          "y": 2581.27
+        },
+        "tom-brown": {
+          "x": 1436.54,
+          "y": 2404.98
+        },
+        "aidan-gomez": {
+          "x": 1864.21,
+          "y": 1946.46
+        },
+        "ashish-vaswani": {
+          "x": 1587.74,
+          "y": 2038.03
+        },
+        "jakob-uszkoreit": {
+          "x": 1690.23,
+          "y": 2291.78
+        },
+        "llion-jones": {
+          "x": 1546.45,
+          "y": 1966.45
+        },
+        "niki-parmar": {
+          "x": 1576.05,
+          "y": 2071.07
+        },
+        "ivan-zhang": {
+          "x": 1898.74,
+          "y": 1995.43
+        },
+        "david-ha": {
+          "x": 1445.08,
+          "y": 2062.65
+        },
+        "illia-polosukhin": {
+          "x": 1527.2,
+          "y": 2006.15
+        },
+        "simon-osindero": {
+          "x": 2273.05,
+          "y": 1589.95
+        },
+        "yee-whye-teh": {
+          "x": 2117.09,
+          "y": 1619.95
+        },
+        "nick-frosst": {
+          "x": 1992.03,
+          "y": 1851.01
+        },
+        "sara-sabour": {
+          "x": 2013.93,
+          "y": 1741.76
+        },
+        "kai-fu-lee": {
+          "x": 2405.74,
+          "y": 2401.95
+        },
+        "raj-reddy": {
+          "x": 2406.8,
+          "y": 2165.18
+        },
+        "soumith-chintala": {
+          "x": 2634.06,
+          "y": 1848.95
+        },
+        "pierre-sermanet": {
+          "x": 2641.25,
+          "y": 1664.22
+        },
+        "jeff-johnson": {
+          "x": 2710.62,
+          "y": 1387.82
+        },
+        "mark-zuckerberg": {
+          "x": 2876.4,
+          "y": 1723.17
+        },
+        "daan-wierstra": {
+          "x": 2185.14,
+          "y": 1326.59
+        },
+        "martin-riedmiller": {
+          "x": 2283.27,
+          "y": 1341.62
+        },
+        "john-jumper": {
+          "x": 2098.45,
+          "y": 1213.94
+        },
+        "misha-bilenko": {
+          "x": 1832.06,
+          "y": 1560
+        },
+        "jordan-hoffmann": {
+          "x": 2457.59,
+          "y": 1393.52
+        },
+        "karen-simonyan": {
+          "x": 2386.68,
+          "y": 1355.77
+        },
+        "shane-legg": {
+          "x": 2037.32,
+          "y": 1326.77
+        },
+        "armand-joulin": {
+          "x": 2342.1,
+          "y": 1096.7
+        },
+        "guillaume-lample": {
+          "x": 2404.1,
+          "y": 952.54
+        },
+        "timothee-lacroix": {
+          "x": 2359.01,
+          "y": 942.85
+        },
+        "marie-anne-lachaux": {
+          "x": 2420.75,
+          "y": 882.85
+        },
+        "thibaut-lavril": {
+          "x": 2377.68,
+          "y": 869.91
+        },
+        "baptiste-roziere": {
+          "x": 2338.31,
+          "y": 860.01
+        },
+        "eliezer-yudkowsky": {
+          "x": 1895.19,
+          "y": 1251.18
+        },
+        "kenton-lee": {
+          "x": 1834.51,
+          "y": 1431.14
+        },
+        "kristina-toutanova": {
+          "x": 1892.63,
+          "y": 1397.49
+        },
+        "aohan-zeng": {
+          "x": 2510.53,
+          "y": 2460.85
+        },
+        "shaoqing-ren": {
+          "x": 3377.22,
+          "y": 2207.3
+        },
+        "jian-sun": {
+          "x": 3443.64,
+          "y": 2156.27
+        },
+        "xiangyu-zhang": {
+          "x": 3390.34,
+          "y": 2098.75
+        },
+        "xiaoou-tang": {
+          "x": 3607.65,
+          "y": 2167.61
+        },
+        "daniel-de-freitas": {
+          "x": 1560.32,
+          "y": 1682.38
+        },
+        "mustafa-suleyman": {
+          "x": 1454.51,
+          "y": 1601.6
+        },
+        "justin-johnson": {
+          "x": 2046.63,
+          "y": 2880.27
+        },
+        "ben-mildenhall": {
+          "x": 2162.52,
+          "y": 3027.49
+        },
+        "christoph-lassner": {
+          "x": 2109.62,
+          "y": 3051.31
+        },
+        "arvind-krishna": {
+          "x": 2208.32,
+          "y": 3119.42
+        },
+        "satya-nadella": {
+          "x": 2396.24,
+          "y": 3000.65
+        },
+        "sundar-pichai": {
+          "x": 2280.83,
+          "y": 3108.64
+        },
+        "lisa-su": {
+          "x": 2301.21,
+          "y": 3042.6
+        },
+        "naval-ravikant": {
+          "x": 1859.08,
+          "y": 2765.38
+        },
+        "nat-friedman": {
+          "x": 1764.97,
+          "y": 2775.41
+        },
+        "daphne-koller": {
+          "x": 2363.6,
+          "y": 3066.18
+        },
+        "guillermo-rauch": {
+          "x": 1939.25,
+          "y": 3000.93
+        },
+        "elad-gil": {
+          "x": 1813.88,
+          "y": 2802.54
+        },
+        "thomas-wolf": {
+          "x": 1057.62,
+          "y": 3407.16
+        },
+        "yuxiao-dong": {
+          "x": 2406.79,
+          "y": 2615.78
+        },
+        "xiao-liu": {
+          "x": 2450.07,
+          "y": 2570.2
+        },
+        "garry-tan": {
+          "x": 1437.76,
+          "y": 2623.45
+        },
+        "aravind-srinivas": {
+          "x": 1433.18,
+          "y": 2229.82
+        },
+        "pieter-abbeel": {
+          "x": 1264.32,
+          "y": 2006.02
+        },
+        "ren-ito": {
+          "x": 1245.51,
+          "y": 1820.31
+        },
+        "alexander-skidanov": {
+          "x": 1193.75,
+          "y": 1922.65
+        },
+        "eric-schmidt": {
+          "x": 2677.33,
+          "y": 2595.03
+        },
+        "alessio-fanelli": {
+          "x": 2957.99,
+          "y": 1850.78
+        },
+        "shawn-wang": {
+          "x": 2961.19,
+          "y": 1765.97
+        },
+        "matthijs-douze": {
+          "x": 2675.91,
+          "y": 1024.46
+        },
+        "herve-jegou": {
+          "x": 2599.96,
+          "y": 975.09
+        },
+        "edouard-grave": {
+          "x": 2459.59,
+          "y": 820.57
+        },
+        "hugo-touvron": {
+          "x": 2505.02,
+          "y": 848.01
+        },
+        "gautier-izacard": {
+          "x": 2490.07,
+          "y": 794.37
+        },
+        "aurelien-rodriguez": {
+          "x": 2374.45,
+          "y": 786.78
+        },
+        "eric-hambro": {
+          "x": 2391.17,
+          "y": 739.93
+        },
+        "faisal-azhar": {
+          "x": 2342.46,
+          "y": 765.33
+        },
+        "naman-goyal": {
+          "x": 2419.72,
+          "y": 777.67
+        },
+        "xavier-martinet": {
+          "x": 2448.11,
+          "y": 748.86
+        },
+        "peter-thiel": {
+          "x": 1747.73,
+          "y": 1019.06
+        },
+        "xu-li": {
+          "x": 3871.72,
+          "y": 2124.59
+        },
+        "xiaogang-wang": {
+          "x": 3840.5,
+          "y": 2193.58
+        },
+        "dahua-lin": {
+          "x": 3895.15,
+          "y": 2200.42
+        },
+        "yang-fan": {
+          "x": 3854.73,
+          "y": 2268.32
+        },
+        "clement-delangue": {
+          "x": 1041.66,
+          "y": 3624.56
+        },
+        "julien-chaumond": {
+          "x": 948.5,
+          "y": 3560.44
+        },
+        "alexandr-wang": {
+          "x": 1015.57,
+          "y": 3717.9
+        },
+        "christopher-akiki": {
+          "x": 852.01,
+          "y": 3714.88
+        },
+        "giada-pistilli": {
+          "x": 791.26,
+          "y": 3697.54
+        },
+        "margot-mieskes": {
+          "x": 858.33,
+          "y": 3657.22
+        },
+        "matthias-galle": {
+          "x": 758.81,
+          "y": 3589.08
+        },
+        "suzana-ilic": {
+          "x": 752.55,
+          "y": 3649.88
+        },
+        "yacine-jernite": {
+          "x": 817.93,
+          "y": 3607.04
+        },
+        "ron-conway": {
+          "x": 842.43,
+          "y": 3454.68
+        },
+        "reid-hoffman": {
+          "x": 3967.85,
+          "y": 3450.2
+        },
+        "siddhartha-mukherjee": {
+          "x": 3980.97,
+          "y": 3364.13
+        },
+        "ujjwal-singh": {
+          "x": 3997.33,
+          "y": 3256.78
+        },
+        "jim-clark": {
+          "x": 4038.41,
+          "y": 3073.66
+        },
+        "martin-newell": {
+          "x": 4115.94,
+          "y": 3074.85
+        }
+      },
+      "width": 4196.93,
+      "height": 4196.93,
+      "nodes": 173,
+      "component_bounds": [
+        {
+          "x": 2098.46,
+          "y": 2098.46,
+          "radius": 2098.46,
+          "ids": [
+            "aaron-courville",
+            "ian-goodfellow",
+            "yoshua-bengio",
+            "mehdi-mirza",
+            "bing-xu",
+            "david-warde-farley",
+            "jean-pouget-abadie",
+            "sherjil-ozair",
+            "richard-zemel",
+            "ruslan-salakhutdinov",
+            "jimmy-ba",
+            "sanjay-ghemawat",
+            "andrew-ng",
+            "greg-corrado",
+            "chris-olah",
+            "ilya-sutskever",
+            "jeff-dean",
+            "lukasz-kaiser",
+            "oriol-vinyals",
+            "geoffrey-hinton",
+            "yann-lecun",
+            "michael-i-jordan",
+            "alex-graves",
+            "david-silver",
+            "koray-kavukcuoglu",
+            "volodymyr-mnih",
+            "arthur-mensch",
+            "demis-hassabis",
+            "ioannis-antonoglou",
+            "jacob-devlin",
+            "laurent-sifre",
+            "ming-wei-chang",
+            "quoc-le",
+            "sebastian-borgeaud",
+            "zihang-dai",
+            "peter-dayan",
+            "navdeep-jaitly",
+            "nitish-srivastava",
+            "zhilin-yang",
+            "alex-krizhevsky",
+            "kaiming-he",
+            "william-cohen",
+            "noam-shazeer",
+            "fei-fei-li",
+            "jeff-wu",
+            "alec-radford",
+            "amanda-askell",
+            "jack-clark",
+            "prafulla-dhariwal",
+            "adam-dangelo",
+            "andy-bechtolsheim",
+            "ben-mann",
+            "dario-amodei",
+            "jared-kaplan",
+            "sam-mccandlish",
+            "tom-henighan",
+            "barret-zoph",
+            "daniel-levy",
+            "greg-brockman",
+            "jan-leike",
+            "jie-tang",
+            "lilian-weng",
+            "long-ouyang",
+            "mira-murati",
+            "john-schulman",
+            "sam-altman",
+            "andrej-karpathy",
+            "andrew-tulloch",
+            "luke-metz",
+            "diederik-kingma",
+            "elon-musk",
+            "pamela-vagata",
+            "trevor-blackwell",
+            "vicki-cheung",
+            "wojciech-zaremba",
+            "jensen-huang",
+            "leopold-aschenbrenner",
+            "daniel-gross",
+            "tom-brown",
+            "aidan-gomez",
+            "ashish-vaswani",
+            "jakob-uszkoreit",
+            "llion-jones",
+            "niki-parmar",
+            "ivan-zhang",
+            "david-ha",
+            "illia-polosukhin",
+            "simon-osindero",
+            "yee-whye-teh",
+            "nick-frosst",
+            "sara-sabour",
+            "kai-fu-lee",
+            "raj-reddy",
+            "soumith-chintala",
+            "pierre-sermanet",
+            "jeff-johnson",
+            "mark-zuckerberg",
+            "daan-wierstra",
+            "martin-riedmiller",
+            "john-jumper",
+            "misha-bilenko",
+            "jordan-hoffmann",
+            "karen-simonyan",
+            "shane-legg",
+            "armand-joulin",
+            "guillaume-lample",
+            "timothee-lacroix",
+            "marie-anne-lachaux",
+            "thibaut-lavril",
+            "baptiste-roziere",
+            "eliezer-yudkowsky",
+            "kenton-lee",
+            "kristina-toutanova",
+            "aohan-zeng",
+            "shaoqing-ren",
+            "jian-sun",
+            "xiangyu-zhang",
+            "xiaoou-tang",
+            "daniel-de-freitas",
+            "mustafa-suleyman",
+            "justin-johnson",
+            "ben-mildenhall",
+            "christoph-lassner",
+            "arvind-krishna",
+            "satya-nadella",
+            "sundar-pichai",
+            "lisa-su",
+            "naval-ravikant",
+            "nat-friedman",
+            "daphne-koller",
+            "guillermo-rauch",
+            "elad-gil",
+            "thomas-wolf",
+            "yuxiao-dong",
+            "xiao-liu",
+            "garry-tan",
+            "aravind-srinivas",
+            "pieter-abbeel",
+            "ren-ito",
+            "alexander-skidanov",
+            "eric-schmidt",
+            "alessio-fanelli",
+            "shawn-wang",
+            "matthijs-douze",
+            "herve-jegou",
+            "edouard-grave",
+            "hugo-touvron",
+            "gautier-izacard",
+            "aurelien-rodriguez",
+            "eric-hambro",
+            "faisal-azhar",
+            "naman-goyal",
+            "xavier-martinet",
+            "peter-thiel",
+            "xu-li",
+            "xiaogang-wang",
+            "dahua-lin",
+            "yang-fan",
+            "clement-delangue",
+            "julien-chaumond",
+            "alexandr-wang",
+            "christopher-akiki",
+            "giada-pistilli",
+            "margot-mieskes",
+            "matthias-galle",
+            "suzana-ilic",
+            "yacine-jernite",
+            "ron-conway"
+          ]
+        },
+        {
+          "x": 3982.05,
+          "y": 3357.03,
+          "radius": 138.9,
+          "ids": [
+            "reid-hoffman",
+            "siddhartha-mukherjee",
+            "ujjwal-singh"
+          ]
+        },
+        {
+          "x": 4077.17,
+          "y": 3074.26,
+          "radius": 79.77,
+          "ids": [
+            "jim-clark",
+            "martin-newell"
+          ]
+        }
+      ]
+    },
+    "china": {
+      "positions": {
+        "alec-radford": {
+          "x": 497.39,
+          "y": 999.82
+        },
+        "jie-tang": {
+          "x": 737.58,
+          "y": 837.38
+        },
+        "zhilin-yang": {
+          "x": 1049.8,
+          "y": 1124.91
+        },
+        "yuxiao-dong": {
+          "x": 873.75,
+          "y": 795.65
+        },
+        "xiao-liu": {
+          "x": 840.52,
+          "y": 875.28
+        },
+        "aohan-zeng": {
+          "x": 924.4,
+          "y": 928.09
+        },
+        "barret-zoph": {
+          "x": 539.36,
+          "y": 762.55
+        },
+        "daniel-levy": {
+          "x": 742.51,
+          "y": 527.55
+        },
+        "greg-brockman": {
+          "x": 437.45,
+          "y": 895.89
+        },
+        "ilya-sutskever": {
+          "x": 621.17,
+          "y": 661.28
+        },
+        "jeff-wu": {
+          "x": 854.63,
+          "y": 570.69
+        },
+        "jan-leike": {
+          "x": 430.75,
+          "y": 787.79
+        },
+        "long-ouyang": {
+          "x": 634.67,
+          "y": 545.86
+        },
+        "lukasz-kaiser": {
+          "x": 607.55,
+          "y": 1026.73
+        },
+        "mira-murati": {
+          "x": 466.37,
+          "y": 679.58
+        },
+        "wojciech-zaremba": {
+          "x": 755.12,
+          "y": 630.63
+        },
+        "john-schulman": {
+          "x": 547.71,
+          "y": 895.41
+        },
+        "lilian-weng": {
+          "x": 534.38,
+          "y": 596.66
+        },
+        "sam-altman": {
+          "x": 927.35,
+          "y": 652.75
+        },
+        "william-cohen": {
+          "x": 946.07,
+          "y": 1143.13
+        },
+        "ruslan-salakhutdinov": {
+          "x": 1173.07,
+          "y": 1237.87
+        },
+        "zihang-dai": {
+          "x": 1145.56,
+          "y": 1453.85
+        },
+        "quoc-le": {
+          "x": 1084.75,
+          "y": 1262.98
+        },
+        "kaiming-he": {
+          "x": 1508.26,
+          "y": 887.06
+        },
+        "yann-lecun": {
+          "x": 871.78,
+          "y": 1256.28
+        },
+        "arthur-mensch": {
+          "x": 1353.85,
+          "y": 1366.2
+        },
+        "david-silver": {
+          "x": 1309.94,
+          "y": 1539.79
+        },
+        "demis-hassabis": {
+          "x": 925.34,
+          "y": 1633.3
+        },
+        "ioannis-antonoglou": {
+          "x": 1422.47,
+          "y": 1559.06
+        },
+        "jacob-devlin": {
+          "x": 1096.17,
+          "y": 1748.73
+        },
+        "jeff-dean": {
+          "x": 1062.47,
+          "y": 1623.82
+        },
+        "koray-kavukcuoglu": {
+          "x": 1295.08,
+          "y": 1719.61
+        },
+        "laurent-sifre": {
+          "x": 996.32,
+          "y": 1716.25
+        },
+        "ming-wei-chang": {
+          "x": 1417.05,
+          "y": 1450.2
+        },
+        "oriol-vinyals": {
+          "x": 1195.66,
+          "y": 1757.6
+        },
+        "sanjay-ghemawat": {
+          "x": 934.8,
+          "y": 1529.75
+        },
+        "sebastian-borgeaud": {
+          "x": 1367.76,
+          "y": 1651.73
+        },
+        "sherjil-ozair": {
+          "x": 1205.79,
+          "y": 1642.81
+        },
+        "xiaoou-tang": {
+          "x": 1822.8,
+          "y": 725.41
+        },
+        "xu-li": {
+          "x": 1889.44,
+          "y": 609.07
+        },
+        "xiaogang-wang": {
+          "x": 1942.17,
+          "y": 579.61
+        },
+        "dahua-lin": {
+          "x": 1941.52,
+          "y": 676.22
+        },
+        "jian-sun": {
+          "x": 2063.07,
+          "y": 780.62
+        },
+        "yang-fan": {
+          "x": 1984.99,
+          "y": 633.17
+        },
+        "eric-schmidt": {
+          "x": 2074.52,
+          "y": 2007.03
+        },
+        "kai-fu-lee": {
+          "x": 1957.16,
+          "y": 1957.38
+        },
+        "raj-reddy": {
+          "x": 2007.23,
+          "y": 1840.25
+        },
+        "geoffrey-hinton": {
+          "x": 1907.52,
+          "y": 2074.61
+        },
+        "fei-fei-li": {
+          "x": 1840.16,
+          "y": 1907.33
+        }
+      },
+      "width": 2135.39,
+      "height": 2135.39,
+      "nodes": 49,
+      "component_bounds": [
+        {
+          "x": 1067.7,
+          "y": 1067.7,
+          "radius": 1067.7,
+          "ids": [
+            "alec-radford",
+            "jie-tang",
+            "zhilin-yang",
+            "yuxiao-dong",
+            "xiao-liu",
+            "aohan-zeng",
+            "barret-zoph",
+            "daniel-levy",
+            "greg-brockman",
+            "ilya-sutskever",
+            "jeff-wu",
+            "jan-leike",
+            "long-ouyang",
+            "lukasz-kaiser",
+            "mira-murati",
+            "wojciech-zaremba",
+            "john-schulman",
+            "lilian-weng",
+            "sam-altman",
+            "william-cohen",
+            "ruslan-salakhutdinov",
+            "zihang-dai",
+            "quoc-le",
+            "kaiming-he",
+            "yann-lecun",
+            "arthur-mensch",
+            "david-silver",
+            "demis-hassabis",
+            "ioannis-antonoglou",
+            "jacob-devlin",
+            "jeff-dean",
+            "koray-kavukcuoglu",
+            "laurent-sifre",
+            "ming-wei-chang",
+            "oriol-vinyals",
+            "sanjay-ghemawat",
+            "sebastian-borgeaud",
+            "sherjil-ozair",
+            "xiaoou-tang",
+            "xu-li",
+            "xiaogang-wang",
+            "dahua-lin",
+            "jian-sun",
+            "yang-fan"
+          ]
+        },
+        {
+          "x": 1957.32,
+          "y": 1957.32,
+          "radius": 162.42,
+          "ids": [
+            "eric-schmidt",
+            "kai-fu-lee",
+            "raj-reddy",
+            "geoffrey-hinton",
+            "fei-fei-li"
+          ]
+        }
+      ]
+    },
+    "europe": {
+      "positions": {
+        "armand-joulin": {
+          "x": 562.71,
+          "y": 321.47
+        },
+        "guillaume-lample": {
+          "x": 628.61,
+          "y": 344.37
+        },
+        "edouard-grave": {
+          "x": 655.15,
+          "y": 251.23
+        },
+        "hugo-touvron": {
+          "x": 617.74,
+          "y": 223.28
+        },
+        "timothee-lacroix": {
+          "x": 609.05,
+          "y": 373.94
+        },
+        "gautier-izacard": {
+          "x": 765.32,
+          "y": 280.68
+        },
+        "matthijs-douze": {
+          "x": 495.85,
+          "y": 41.69
+        },
+        "herve-jegou": {
+          "x": 669.68,
+          "y": 103.35
+        },
+        "aurelien-rodriguez": {
+          "x": 532.83,
+          "y": 176.68
+        },
+        "baptiste-roziere": {
+          "x": 717.51,
+          "y": 388.39
+        },
+        "eric-hambro": {
+          "x": 752.93,
+          "y": 220.12
+        },
+        "faisal-azhar": {
+          "x": 599.2,
+          "y": 150.95
+        },
+        "marie-anne-lachaux": {
+          "x": 668.54,
+          "y": 419.09
+        },
+        "naman-goyal": {
+          "x": 490.27,
+          "y": 224.1
+        },
+        "thibaut-lavril": {
+          "x": 515.61,
+          "y": 369.66
+        },
+        "xavier-martinet": {
+          "x": 705.46,
+          "y": 177.18
+        },
+        "laurent-sifre": {
+          "x": 490.71,
+          "y": 727.66
+        },
+        "demis-hassabis": {
+          "x": 438.53,
+          "y": 518.42
+        },
+        "koray-kavukcuoglu": {
+          "x": 525.23,
+          "y": 532.22
+        },
+        "yee-whye-teh": {
+          "x": 345.62,
+          "y": 462.35
+        },
+        "arthur-mensch": {
+          "x": 562.3,
+          "y": 626.86
+        },
+        "david-silver": {
+          "x": 591.46,
+          "y": 913.44
+        },
+        "ilya-sutskever": {
+          "x": 215.14,
+          "y": 923.34
+        },
+        "ioannis-antonoglou": {
+          "x": 719.94,
+          "y": 827.71
+        },
+        "jordan-hoffmann": {
+          "x": 440.59,
+          "y": 852.02
+        },
+        "karen-simonyan": {
+          "x": 322.88,
+          "y": 610.06
+        },
+        "oriol-vinyals": {
+          "x": 663.68,
+          "y": 879.67
+        },
+        "sebastian-borgeaud": {
+          "x": 368.08,
+          "y": 820.16
+        },
+        "simon-osindero": {
+          "x": 746.77,
+          "y": 747.81
+        },
+        "jacob-devlin": {
+          "x": 506.08,
+          "y": 899.02
+        },
+        "jeff-dean": {
+          "x": 282.23,
+          "y": 679.17
+        },
+        "ming-wei-chang": {
+          "x": 652.8,
+          "y": 762.33
+        },
+        "quoc-le": {
+          "x": 374.14,
+          "y": 699.42
+        },
+        "sanjay-ghemawat": {
+          "x": 718.3,
+          "y": 670.19
+        },
+        "sherjil-ozair": {
+          "x": 573.16,
+          "y": 825.91
+        },
+        "zihang-dai": {
+          "x": 308.16,
+          "y": 763.01
+        },
+        "john-jumper": {
+          "x": 465.77,
+          "y": 1068.77
+        },
+        "garry-tan": {
+          "x": 360.11,
+          "y": 990.13
+        },
+        "charlie-songhurst": {
+          "x": 941.88,
+          "y": 734.19
+        },
+        "alexandr-wang": {
+          "x": 1307.9,
+          "y": 992.07
+        },
+        "clement-delangue": {
+          "x": 1210.11,
+          "y": 950.19
+        },
+        "julien-chaumond": {
+          "x": 1188.53,
+          "y": 902.61
+        },
+        "thomas-wolf": {
+          "x": 1128.98,
+          "y": 1011.28
+        },
+        "greg-brockman": {
+          "x": 1090.54,
+          "y": 861.18
+        },
+        "ron-conway": {
+          "x": 1269.83,
+          "y": 841.71
+        }
+      },
+      "width": 1362.79,
+      "height": 1107.69,
+      "nodes": 45,
+      "component_bounds": [
+        {
+          "x": 553.85,
+          "y": 553.85,
+          "radius": 553.85,
+          "ids": [
+            "armand-joulin",
+            "guillaume-lample",
+            "edouard-grave",
+            "hugo-touvron",
+            "timothee-lacroix",
+            "gautier-izacard",
+            "matthijs-douze",
+            "herve-jegou",
+            "aurelien-rodriguez",
+            "baptiste-roziere",
+            "eric-hambro",
+            "faisal-azhar",
+            "marie-anne-lachaux",
+            "naman-goyal",
+            "thibaut-lavril",
+            "xavier-martinet",
+            "laurent-sifre",
+            "demis-hassabis",
+            "koray-kavukcuoglu",
+            "yee-whye-teh",
+            "arthur-mensch",
+            "david-silver",
+            "ilya-sutskever",
+            "ioannis-antonoglou",
+            "jordan-hoffmann",
+            "karen-simonyan",
+            "oriol-vinyals",
+            "sebastian-borgeaud",
+            "simon-osindero",
+            "jacob-devlin",
+            "jeff-dean",
+            "ming-wei-chang",
+            "quoc-le",
+            "sanjay-ghemawat",
+            "sherjil-ozair",
+            "zihang-dai",
+            "john-jumper",
+            "garry-tan",
+            "charlie-songhurst"
+          ]
+        },
+        {
+          "x": 1199.31,
+          "y": 926.51,
+          "radius": 163.47,
+          "ids": [
+            "alexandr-wang",
+            "clement-delangue",
+            "julien-chaumond",
+            "thomas-wolf",
+            "greg-brockman",
+            "ron-conway"
+          ]
+        }
+      ]
+    },
+    "personal": {
+      "positions": {
+        "aaron-courville": {
+          "x": 923.86,
+          "y": 2604.55
+        },
+        "yoshua-bengio": {
+          "x": 995.97,
+          "y": 2481.75
+        },
+        "michael-i-jordan": {
+          "x": 1024.56,
+          "y": 2641.93
+        },
+        "geoffrey-hinton": {
+          "x": 1010.56,
+          "y": 2266.65
+        },
+        "yann-lecun": {
+          "x": 1046.73,
+          "y": 2398.35
+        },
+        "peter-dayan": {
+          "x": 1176.55,
+          "y": 1957.91
+        },
+        "raj-reddy": {
+          "x": 941.67,
+          "y": 2204.43
+        },
+        "aidan-gomez": {
+          "x": 852.96,
+          "y": 2257.43
+        },
+        "nick-frosst": {
+          "x": 944.22,
+          "y": 2379.47
+        },
+        "alex-krizhevsky": {
+          "x": 861.34,
+          "y": 2348.45
+        },
+        "demis-hassabis": {
+          "x": 1343.8,
+          "y": 1631.33
+        },
+        "peter-thiel": {
+          "x": 1524.83,
+          "y": 1344.26
+        },
+        "eliezer-yudkowsky": {
+          "x": 1456.72,
+          "y": 1541.62
+        },
+        "mustafa-suleyman": {
+          "x": 1319.95,
+          "y": 1462.09
+        },
+        "mark-zuckerberg": {
+          "x": 1735.78,
+          "y": 1194.24
+        },
+        "shane-legg": {
+          "x": 1541.93,
+          "y": 1529.83
+        },
+        "alex-karp": {
+          "x": 1576.7,
+          "y": 1459.9
+        },
+        "blake-masters": {
+          "x": 1415.83,
+          "y": 1256.48
+        },
+        "reid-hoffman": {
+          "x": 1363.29,
+          "y": 1251.34
+        },
+        "david-sacks": {
+          "x": 1663.17,
+          "y": 1401.59
+        },
+        "cyan-banister": {
+          "x": 1732.22,
+          "y": 1510.35
+        },
+        "keith-rabois": {
+          "x": 1530.38,
+          "y": 1159.36
+        },
+        "sam-altman": {
+          "x": 1473.31,
+          "y": 1012.45
+        },
+        "adam-dangelo": {
+          "x": 1870.28,
+          "y": 1136.24
+        },
+        "alexandr-wang": {
+          "x": 1674.11,
+          "y": 1060.73
+        },
+        "alex-schultz": {
+          "x": 1798.96,
+          "y": 1074
+        },
+        "elon-musk": {
+          "x": 1279.99,
+          "y": 1106.32
+        },
+        "siddhartha-mukherjee": {
+          "x": 1223.02,
+          "y": 1331.49
+        },
+        "scott-banister": {
+          "x": 1858.86,
+          "y": 1609.87
+        },
+        "jack-abraham": {
+          "x": 1516.13,
+          "y": 1072.2
+        },
+        "nick-sivo": {
+          "x": 1397.71,
+          "y": 905.05
+        },
+        "jony-ive": {
+          "x": 1250.54,
+          "y": 878.69
+        },
+        "roelof-botha": {
+          "x": 1434.08,
+          "y": 832.76
+        },
+        "ron-conway": {
+          "x": 1564.49,
+          "y": 899.97
+        },
+        "paul-graham": {
+          "x": 1579.54,
+          "y": 732.23
+        },
+        "brian-chesky": {
+          "x": 1594.21,
+          "y": 813.34
+        },
+        "bill-lee": {
+          "x": 1301.85,
+          "y": 1190.98
+        },
+        "ken-howery": {
+          "x": 1132.32,
+          "y": 1155.6
+        },
+        "stephen-oskoui": {
+          "x": 1342.13,
+          "y": 1108.73
+        },
+        "larry-ellison": {
+          "x": 1122.55,
+          "y": 952.54
+        },
+        "steve-jobs": {
+          "x": 1052.29,
+          "y": 799.64
+        },
+        "robert-morris": {
+          "x": 1561.72,
+          "y": 559.4
+        },
+        "trevor-blackwell": {
+          "x": 1658.14,
+          "y": 567.14
+        },
+        "jessica-livingston": {
+          "x": 1699.45,
+          "y": 704.4
+        },
+        "joe-gebbia": {
+          "x": 1637.5,
+          "y": 671.13
+        },
+        "steve-wozniak": {
+          "x": 916.29,
+          "y": 730.63
+        },
+        "tim-cook": {
+          "x": 930.48,
+          "y": 664.09
+        },
+        "andy-bechtolsheim": {
+          "x": 3367.61,
+          "y": 1570.4
+        },
+        "john-doerr": {
+          "x": 3325.96,
+          "y": 1676.6
+        },
+        "eric-schmidt": {
+          "x": 3263.16,
+          "y": 1833.56
+        },
+        "dario-amodei": {
+          "x": 3164.99,
+          "y": 1953.28
+        },
+        "cami-clark": {
+          "x": 3250.94,
+          "y": 1965.29
+        },
+        "greg-brockman": {
+          "x": 3175.2,
+          "y": 2098.33
+        },
+        "daniela-amodei": {
+          "x": 3093.83,
+          "y": 2004.91
+        },
+        "holden-karnofsky": {
+          "x": 3058.21,
+          "y": 1918.55
+        },
+        "mira-murati": {
+          "x": 3289.72,
+          "y": 2055.39
+        },
+        "chris-olah": {
+          "x": 3081.04,
+          "y": 2164.33
+        },
+        "ilya-sutskever": {
+          "x": 3188.72,
+          "y": 2321.24
+        },
+        "jensen-huang": {
+          "x": 3196.22,
+          "y": 2501.41
+        },
+        "chris-malachowsky": {
+          "x": 3120.72,
+          "y": 2587.8
+        },
+        "curtis-priem": {
+          "x": 3180.51,
+          "y": 2618.58
+        },
+        "lisa-su": {
+          "x": 3292,
+          "y": 2570.31
+        },
+        "daniel-gross": {
+          "x": 2907.75,
+          "y": 1434.91
+        },
+        "george-cameron": {
+          "x": 2901.99,
+          "y": 1342.19
+        },
+        "micah-hill-smith": {
+          "x": 2836.82,
+          "y": 1374.96
+        },
+        "nat-friedman": {
+          "x": 2831.01,
+          "y": 1282.23
+        },
+        "jie-tang": {
+          "x": 2495.78,
+          "y": 2529.26
+        },
+        "zhilin-yang": {
+          "x": 2440.78,
+          "y": 2436.87
+        },
+        "zihang-dai": {
+          "x": 2487.9,
+          "y": 2353.26
+        },
+        "quoc-le": {
+          "x": 2333.36,
+          "y": 2438.43
+        },
+        "alexis-ohanian": {
+          "x": 349.13,
+          "y": 2531.04
+        },
+        "garry-tan": {
+          "x": 431.23,
+          "y": 2561.98
+        },
+        "brian-armstrong": {
+          "x": 522.48,
+          "y": 2596.38
+        },
+        "arthur-mensch": {
+          "x": 221.56,
+          "y": 2355.69
+        },
+        "guillaume-lample": {
+          "x": 176.25,
+          "y": 2431.47
+        },
+        "timothee-lacroix": {
+          "x": 266.84,
+          "y": 2279.99
+        },
+        "chad-hurley": {
+          "x": 100.4,
+          "y": 371.72
+        },
+        "jim-clark": {
+          "x": 158.74,
+          "y": 437.9
+        },
+        "martin-newell": {
+          "x": 217.13,
+          "y": 504.14
+        },
+        "jeff-dean": {
+          "x": 354.43,
+          "y": 218.36
+        },
+        "sanjay-ghemawat": {
+          "x": 273.94,
+          "y": 252.98
+        },
+        "noam-shazeer": {
+          "x": 444.06,
+          "y": 179.8
+        },
+        "ali-partovi": {
+          "x": 2185,
+          "y": 2540.84
+        },
+        "hadi-partovi": {
+          "x": 2161.49,
+          "y": 2614.79
+        },
+        "andrew-ng": {
+          "x": 122.64,
+          "y": 2073.03
+        },
+        "carol-reiley": {
+          "x": 54.69,
+          "y": 2110.48
+        },
+        "avital-balwit": {
+          "x": 632.28,
+          "y": 50.51
+        },
+        "leopold-aschenbrenner": {
+          "x": 618.52,
+          "y": 126.84
+        },
+        "bret-taylor": {
+          "x": 2057.21,
+          "y": 106.31
+        },
+        "clay-bavor": {
+          "x": 2126.3,
+          "y": 71.03
+        },
+        "joe-lonsdale": {
+          "x": 2215.86,
+          "y": 179.37
+        },
+        "stephen-cohen": {
+          "x": 2286.59,
+          "y": 211.13
+        },
+        "navdeep-jaitly": {
+          "x": 2404.23,
+          "y": 284.06
+        },
+        "nitish-srivastava": {
+          "x": 2386.56,
+          "y": 359.44
+        },
+        "sam-mccandlish": {
+          "x": 2483.49,
+          "y": 460.66
+        },
+        "tom-brown": {
+          "x": 2560.32,
+          "y": 471.18
+        }
+      },
+      "width": 3813.35,
+      "height": 2732.76,
+      "nodes": 96,
+      "component_bounds": [
+        {
+          "x": 1358.57,
+          "y": 1358.57,
+          "radius": 1358.57,
+          "ids": [
+            "aaron-courville",
+            "yoshua-bengio",
+            "michael-i-jordan",
+            "geoffrey-hinton",
+            "yann-lecun",
+            "peter-dayan",
+            "raj-reddy",
+            "aidan-gomez",
+            "nick-frosst",
+            "alex-krizhevsky",
+            "demis-hassabis",
+            "peter-thiel",
+            "eliezer-yudkowsky",
+            "mustafa-suleyman",
+            "mark-zuckerberg",
+            "shane-legg",
+            "alex-karp",
+            "blake-masters",
+            "reid-hoffman",
+            "david-sacks",
+            "cyan-banister",
+            "keith-rabois",
+            "sam-altman",
+            "adam-dangelo",
+            "alexandr-wang",
+            "alex-schultz",
+            "elon-musk",
+            "siddhartha-mukherjee",
+            "scott-banister",
+            "jack-abraham",
+            "nick-sivo",
+            "jony-ive",
+            "roelof-botha",
+            "ron-conway",
+            "paul-graham",
+            "brian-chesky",
+            "bill-lee",
+            "ken-howery",
+            "stephen-oskoui",
+            "larry-ellison",
+            "steve-jobs",
+            "robert-morris",
+            "trevor-blackwell",
+            "jessica-livingston",
+            "joe-gebbia",
+            "steve-wozniak",
+            "tim-cook"
+          ]
+        },
+        {
+          "x": 3203.26,
+          "y": 2122.67,
+          "radius": 610.1,
+          "ids": [
+            "andy-bechtolsheim",
+            "john-doerr",
+            "eric-schmidt",
+            "dario-amodei",
+            "cami-clark",
+            "greg-brockman",
+            "daniela-amodei",
+            "holden-karnofsky",
+            "mira-murati",
+            "chris-olah",
+            "ilya-sutskever",
+            "jensen-huang",
+            "chris-malachowsky",
+            "curtis-priem",
+            "lisa-su"
+          ]
+        },
+        {
+          "x": 2869.39,
+          "y": 1358.57,
+          "radius": 124.24,
+          "ids": [
+            "daniel-gross",
+            "george-cameron",
+            "micah-hill-smith",
+            "nat-friedman"
+          ]
+        },
+        {
+          "x": 2439.45,
+          "y": 2439.45,
+          "radius": 142.03,
+          "ids": [
+            "jie-tang",
+            "zhilin-yang",
+            "zihang-dai",
+            "quoc-le"
+          ]
+        },
+        {
+          "x": 434.28,
+          "y": 2563.14,
+          "radius": 131.75,
+          "ids": [
+            "alexis-ohanian",
+            "garry-tan",
+            "brian-armstrong"
+          ]
+        },
+        {
+          "x": 221.55,
+          "y": 2355.72,
+          "radius": 125.75,
+          "ids": [
+            "arthur-mensch",
+            "guillaume-lample",
+            "timothee-lacroix"
+          ]
+        },
+        {
+          "x": 158.76,
+          "y": 437.92,
+          "radius": 125.76,
+          "ids": [
+            "chad-hurley",
+            "jim-clark",
+            "martin-newell"
+          ]
+        },
+        {
+          "x": 357.48,
+          "y": 217.05,
+          "radius": 131.74,
+          "ids": [
+            "jeff-dean",
+            "sanjay-ghemawat",
+            "noam-shazeer"
+          ]
+        },
+        {
+          "x": 2173.24,
+          "y": 2577.81,
+          "radius": 79.8,
+          "ids": [
+            "ali-partovi",
+            "hadi-partovi"
+          ]
+        },
+        {
+          "x": 88.66,
+          "y": 2091.75,
+          "radius": 79.79,
+          "ids": [
+            "andrew-ng",
+            "carol-reiley"
+          ]
+        },
+        {
+          "x": 625.4,
+          "y": 88.68,
+          "radius": 79.78,
+          "ids": [
+            "avital-balwit",
+            "leopold-aschenbrenner"
+          ]
+        },
+        {
+          "x": 2091.75,
+          "y": 88.67,
+          "radius": 79.79,
+          "ids": [
+            "bret-taylor",
+            "clay-bavor"
+          ]
+        },
+        {
+          "x": 2251.22,
+          "y": 195.25,
+          "radius": 79.77,
+          "ids": [
+            "joe-lonsdale",
+            "stephen-cohen"
+          ]
+        },
+        {
+          "x": 2395.39,
+          "y": 321.75,
+          "radius": 79.71,
+          "ids": [
+            "navdeep-jaitly",
+            "nitish-srivastava"
+          ]
+        },
+        {
+          "x": 2521.9,
+          "y": 465.92,
+          "radius": 79.77,
+          "ids": [
+            "sam-mccandlish",
+            "tom-brown"
+          ]
+        }
+      ]
+    },
+    "central": {
+      "positions": {
+        "adam-dangelo": {
+          "x": 1478.25,
+          "y": 1446.35
+        },
+        "charlie-cheever": {
+          "x": 1641.64,
+          "y": 1563.98
+        },
+        "mark-zuckerberg": {
+          "x": 1227.82,
+          "y": 1539.83
+        },
+        "eric-wu": {
+          "x": 1537.2,
+          "y": 1292.15
+        },
+        "jeff-dean": {
+          "x": 1348.63,
+          "y": 932.37
+        },
+        "daniel-gross": {
+          "x": 1593.23,
+          "y": 1310.7
+        },
+        "keith-rabois": {
+          "x": 1472.71,
+          "y": 1392.9
+        },
+        "nat-friedman": {
+          "x": 1708.09,
+          "y": 1334.45
+        },
+        "vinod-khosla": {
+          "x": 1767.07,
+          "y": 1113.77
+        },
+        "aravind-srinivas": {
+          "x": 1781.9,
+          "y": 1398.12
+        },
+        "alexandr-wang": {
+          "x": 1509.83,
+          "y": 1528.18
+        },
+        "greg-brockman": {
+          "x": 1270.77,
+          "y": 1398.56
+        },
+        "ilya-sutskever": {
+          "x": 1179.59,
+          "y": 1163.28
+        },
+        "andy-bechtolsheim": {
+          "x": 1430.86,
+          "y": 1501.77
+        },
+        "sam-altman": {
+          "x": 1290.08,
+          "y": 1587.81
+        },
+        "mike-krieger": {
+          "x": 1301.85,
+          "y": 1493.46
+        },
+        "mira-murati": {
+          "x": 1237.31,
+          "y": 1337.2
+        },
+        "bret-taylor": {
+          "x": 1423.32,
+          "y": 1607.86
+        },
+        "alexis-ohanian": {
+          "x": 1743.02,
+          "y": 1754.65
+        },
+        "david-sacks": {
+          "x": 1780.05,
+          "y": 1695.47
+        },
+        "elad-gil": {
+          "x": 1652.08,
+          "y": 1419.3
+        },
+        "garry-tan": {
+          "x": 1588.53,
+          "y": 1258.96
+        },
+        "harj-taggar": {
+          "x": 1562.01,
+          "y": 1495.93
+        },
+        "jeremy-stoppelman": {
+          "x": 1397.68,
+          "y": 1691.8
+        },
+        "max-levchin": {
+          "x": 1350.23,
+          "y": 1693.27
+        },
+        "naval-ravikant": {
+          "x": 1690.15,
+          "y": 1521.21
+        },
+        "zico-kolter": {
+          "x": 1542.14,
+          "y": 1712.55
+        },
+        "andrej-karpathy": {
+          "x": 1316.41,
+          "y": 1330.12
+        },
+        "charlie-songhurst": {
+          "x": 1916.87,
+          "y": 1528.57
+        },
+        "guillermo-rauch": {
+          "x": 1600.36,
+          "y": 1196.23
+        },
+        "fei-fei-li": {
+          "x": 1343.49,
+          "y": 1374.46
+        },
+        "dario-amodei": {
+          "x": 910.32,
+          "y": 1419.59
+        },
+        "elon-musk": {
+          "x": 1114.02,
+          "y": 1550.2
+        },
+        "andrew-ng": {
+          "x": 1517.03,
+          "y": 700.58
+        },
+        "sanjay-ghemawat": {
+          "x": 1241.59,
+          "y": 821.04
+        },
+        "noam-shazeer": {
+          "x": 1201.18,
+          "y": 743.42
+        },
+        "quoc-le": {
+          "x": 1257.44,
+          "y": 704.37
+        },
+        "sundar-pichai": {
+          "x": 1219.22,
+          "y": 1215.04
+        },
+        "alessio-fanelli": {
+          "x": 1397.15,
+          "y": 1102.45
+        },
+        "greg-corrado": {
+          "x": 1161.9,
+          "y": 800.74
+        },
+        "arthur-mensch": {
+          "x": 1441.03,
+          "y": 582.95
+        },
+        "laurent-sifre": {
+          "x": 1365.05,
+          "y": 766.15
+        },
+        "sebastian-borgeaud": {
+          "x": 1387.83,
+          "y": 562.36
+        },
+        "sherjil-ozair": {
+          "x": 1410.57,
+          "y": 628.71
+        },
+        "zihang-dai": {
+          "x": 1465.15,
+          "y": 628.2
+        },
+        "david-silver": {
+          "x": 1347.81,
+          "y": 599.1
+        },
+        "ioannis-antonoglou": {
+          "x": 1277.78,
+          "y": 762.31
+        },
+        "jacob-devlin": {
+          "x": 1215.5,
+          "y": 573.33
+        },
+        "demis-hassabis": {
+          "x": 1332.47,
+          "y": 747.86
+        },
+        "koray-kavukcuoglu": {
+          "x": 1308.84,
+          "y": 541.23
+        },
+        "ming-wei-chang": {
+          "x": 1272.47,
+          "y": 577.96
+        },
+        "oriol-vinyals": {
+          "x": 1230.98,
+          "y": 684.13
+        },
+        "barret-zoph": {
+          "x": 1219.08,
+          "y": 1148.34
+        },
+        "daniel-de-freitas": {
+          "x": 1093.96,
+          "y": 556.06
+        },
+        "mustafa-suleyman": {
+          "x": 1519.1,
+          "y": 884.45
+        },
+        "david-ha": {
+          "x": 1043.06,
+          "y": 726.79
+        },
+        "lukasz-kaiser": {
+          "x": 1021.08,
+          "y": 1063.91
+        },
+        "shawn-wang": {
+          "x": 1453.71,
+          "y": 1101.48
+        },
+        "chris-olah": {
+          "x": 1082.34,
+          "y": 1155.97
+        },
+        "ian-goodfellow": {
+          "x": 1092.09,
+          "y": 855.55
+        },
+        "eric-schmidt": {
+          "x": 1141.18,
+          "y": 1231.62
+        },
+        "george-cameron": {
+          "x": 1866.28,
+          "y": 1247.49
+        },
+        "micah-hill-smith": {
+          "x": 1874.43,
+          "y": 1306.82
+        },
+        "brian-armstrong": {
+          "x": 2033.77,
+          "y": 1340.73
+        },
+        "joe-lonsdale": {
+          "x": 2017.14,
+          "y": 1270.96
+        },
+        "daniel-levy": {
+          "x": 1296.74,
+          "y": 1268.88
+        },
+        "jakob-uszkoreit": {
+          "x": 1490.18,
+          "y": 1157.7
+        },
+        "jessica-livingston": {
+          "x": 1568.77,
+          "y": 1614.29
+        },
+        "paul-graham": {
+          "x": 1495.5,
+          "y": 1617.94
+        },
+        "trevor-blackwell": {
+          "x": 1307.68,
+          "y": 1424.65
+        },
+        "lucy-guo": {
+          "x": 1717.27,
+          "y": 1465.2
+        },
+        "andy-konwinski": {
+          "x": 2000.45,
+          "y": 1491.53
+        },
+        "denis-yarats": {
+          "x": 1950.67,
+          "y": 1434.5
+        },
+        "johnny-ho": {
+          "x": 2014.05,
+          "y": 1415.86
+        },
+        "jensen-huang": {
+          "x": 1114.89,
+          "y": 1422
+        },
+        "alec-radford": {
+          "x": 1018.95,
+          "y": 1241.28
+        },
+        "mikhail-parakhin": {
+          "x": 1038.3,
+          "y": 1589.08
+        },
+        "misha-bilenko": {
+          "x": 1263.08,
+          "y": 972.82
+        },
+        "jan-leike": {
+          "x": 1044.89,
+          "y": 1301.29
+        },
+        "jeff-wu": {
+          "x": 967.06,
+          "y": 1341.63
+        },
+        "jie-tang": {
+          "x": 1071.41,
+          "y": 1262.44
+        },
+        "john-schulman": {
+          "x": 1078.69,
+          "y": 1394.7
+        },
+        "lilian-weng": {
+          "x": 1108.25,
+          "y": 1330.79
+        },
+        "long-ouyang": {
+          "x": 1024.66,
+          "y": 1333.79
+        },
+        "wojciech-zaremba": {
+          "x": 1161.04,
+          "y": 1367.26
+        },
+        "andrew-tulloch": {
+          "x": 1129.01,
+          "y": 1291.76
+        },
+        "luke-metz": {
+          "x": 1173.1,
+          "y": 1290.39
+        },
+        "prafulla-dhariwal": {
+          "x": 1019.78,
+          "y": 1372.4
+        },
+        "clement-delangue": {
+          "x": 1643.87,
+          "y": 1688.48
+        },
+        "julien-chaumond": {
+          "x": 1593.66,
+          "y": 1766.15
+        },
+        "thomas-wolf": {
+          "x": 1513.19,
+          "y": 1791.66
+        },
+        "vicki-cheung": {
+          "x": 1218.3,
+          "y": 1455.34
+        },
+        "diederik-kingma": {
+          "x": 1199.99,
+          "y": 1420.75
+        },
+        "pamela-vagata": {
+          "x": 1173.15,
+          "y": 1457.61
+        },
+        "daniela-amodei": {
+          "x": 985.86,
+          "y": 1470.63
+        },
+        "cami-clark": {
+          "x": 985.4,
+          "y": 1531.02
+        },
+        "geoffrey-hinton": {
+          "x": 1021.71,
+          "y": 866.36
+        },
+        "alex-krizhevsky": {
+          "x": 889.96,
+          "y": 954.71
+        },
+        "amanda-askell": {
+          "x": 752.16,
+          "y": 1362.51
+        },
+        "jack-clark": {
+          "x": 772.03,
+          "y": 1219.03
+        },
+        "ben-mann": {
+          "x": 803.69,
+          "y": 1304.89
+        },
+        "ruslan-salakhutdinov": {
+          "x": 1430.77,
+          "y": 834.97
+        },
+        "nitish-srivastava": {
+          "x": 1635.34,
+          "y": 958.29
+        },
+        "jared-kaplan": {
+          "x": 760.99,
+          "y": 1268.02
+        },
+        "sam-mccandlish": {
+          "x": 822.89,
+          "y": 1251.03
+        },
+        "tom-henighan": {
+          "x": 780.07,
+          "y": 1153.57
+        },
+        "leopold-aschenbrenner": {
+          "x": 1611.92,
+          "y": 890.35
+        },
+        "tom-brown": {
+          "x": 827.59,
+          "y": 1198.12
+        },
+        "nick-sivo": {
+          "x": 1326.64,
+          "y": 1877
+        },
+        "jony-ive": {
+          "x": 1234.52,
+          "y": 1869.29
+        },
+        "satya-nadella": {
+          "x": 953.06,
+          "y": 1661.94
+        },
+        "ben-horowitz": {
+          "x": 1325.89,
+          "y": 2000.24
+        },
+        "arvind-krishna": {
+          "x": 999.31,
+          "y": 1687.75
+        },
+        "marc-andreessen": {
+          "x": 1455.98,
+          "y": 1966.48
+        },
+        "kevin-scott": {
+          "x": 1188.27,
+          "y": 1985.72
+        },
+        "peter-thiel": {
+          "x": 1302.75,
+          "y": 1219.31
+        },
+        "reid-hoffman": {
+          "x": 1175.3,
+          "y": 1725.83
+        },
+        "roelof-botha": {
+          "x": 1165.37,
+          "y": 1802.85
+        },
+        "ron-conway": {
+          "x": 1368.59,
+          "y": 1842.8
+        },
+        "alex-schultz": {
+          "x": 1258.02,
+          "y": 1999.87
+        },
+        "ali-partovi": {
+          "x": 1559.36,
+          "y": 2173.09
+        },
+        "dustin-moskovitz": {
+          "x": 1392.32,
+          "y": 1988.67
+        },
+        "hadi-partovi": {
+          "x": 1256.39,
+          "y": 2231.38
+        },
+        "jack-abraham": {
+          "x": 1422.78,
+          "y": 1838.54
+        },
+        "larry-ellison": {
+          "x": 1105.81,
+          "y": 1756.77
+        },
+        "steve-wozniak": {
+          "x": 1519.13,
+          "y": 1933.29
+        },
+        "scott-banister": {
+          "x": 1411.46,
+          "y": 2221.93
+        },
+        "brian-chesky": {
+          "x": 1285.18,
+          "y": 1844.37
+        },
+        "justin-johnson": {
+          "x": 1686.63,
+          "y": 1236.59
+        },
+        "sam-bowman": {
+          "x": 460.71,
+          "y": 1527.49
+        },
+        "neel-nanda": {
+          "x": 450.28,
+          "y": 1362.36
+        },
+        "holden-karnofsky": {
+          "x": 656.32,
+          "y": 1476.3
+        },
+        "catherine-olsson": {
+          "x": 444.48,
+          "y": 1444.61
+        },
+        "danny-hernandez": {
+          "x": 486.68,
+          "y": 1305.2
+        },
+        "deep-ganguli": {
+          "x": 520.45,
+          "y": 1548.25
+        },
+        "ethan-perez": {
+          "x": 499.46,
+          "y": 1397.4
+        },
+        "nelson-elhage": {
+          "x": 516.01,
+          "y": 1607.05
+        },
+        "yuntao-bai": {
+          "x": 502.77,
+          "y": 1474.97
+        },
+        "avital-balwit": {
+          "x": 600.47,
+          "y": 1656.9
+        },
+        "bill-lee": {
+          "x": 963.05,
+          "y": 1786.27
+        },
+        "blake-masters": {
+          "x": 904.38,
+          "y": 1827.07
+        },
+        "cyan-banister": {
+          "x": 1155.65,
+          "y": 1061.72
+        },
+        "ken-howery": {
+          "x": 894.98,
+          "y": 1739.62
+        },
+        "lisa-su": {
+          "x": 968.63,
+          "y": 1939.66
+        },
+        "luke-nosek": {
+          "x": 891.83,
+          "y": 1911.64
+        },
+        "michael-moritz": {
+          "x": 818.95,
+          "y": 1847.15
+        },
+        "stephen-oskoui": {
+          "x": 1016.65,
+          "y": 1823.85
+        },
+        "zhilin-yang": {
+          "x": 1073.64,
+          "y": 432.48
+        },
+        "navdeep-jaitly": {
+          "x": 1065.18,
+          "y": 350.52
+        },
+        "volodymyr-mnih": {
+          "x": 1559.18,
+          "y": 427.99
+        },
+        "alex-graves": {
+          "x": 1234.11,
+          "y": 400.53
+        },
+        "daan-wierstra": {
+          "x": 1501.34,
+          "y": 381.55
+        },
+        "martin-riedmiller": {
+          "x": 1356.59,
+          "y": 321.61
+        },
+        "john-jumper": {
+          "x": 1286.25,
+          "y": 388.69
+        },
+        "karen-simonyan": {
+          "x": 1337.5,
+          "y": 409.43
+        },
+        "yee-whye-teh": {
+          "x": 1433.13,
+          "y": 339.07
+        },
+        "mehdi-mirza": {
+          "x": 1416.29,
+          "y": 199.3
+        },
+        "simon-osindero": {
+          "x": 1451.43,
+          "y": 459.76
+        },
+        "shane-legg": {
+          "x": 1416.86,
+          "y": 426.49
+        },
+        "peter-dayan": {
+          "x": 1562.44,
+          "y": 542.55
+        },
+        "eliezer-yudkowsky": {
+          "x": 1231.8,
+          "y": 461.94
+        },
+        "jordan-hoffmann": {
+          "x": 1175.01,
+          "y": 375.01
+        },
+        "armand-joulin": {
+          "x": 1542.9,
+          "y": 322.08
+        },
+        "yann-lecun": {
+          "x": 1274.24,
+          "y": 156.83
+        },
+        "pierre-sermanet": {
+          "x": 1347.8,
+          "y": 35.53
+        },
+        "soumith-chintala": {
+          "x": 946.21,
+          "y": 734.63
+        },
+        "aidan-gomez": {
+          "x": 723.71,
+          "y": 871.98
+        },
+        "ashish-vaswani": {
+          "x": 684.31,
+          "y": 688.81
+        },
+        "llion-jones": {
+          "x": 555.78,
+          "y": 853.99
+        },
+        "niki-parmar": {
+          "x": 628.55,
+          "y": 737.84
+        },
+        "ivan-zhang": {
+          "x": 534.79,
+          "y": 924.85
+        },
+        "illia-polosukhin": {
+          "x": 587.34,
+          "y": 793.09
+        },
+        "michael-i-jordan": {
+          "x": 770.31,
+          "y": 1624.84
+        },
+        "pieter-abbeel": {
+          "x": 745.29,
+          "y": 1553.7
+        }
+      },
+      "width": 2474.47,
+      "height": 2474.47,
+      "nodes": 174,
+      "component_bounds": [
+        {
+          "x": 1237.24,
+          "y": 1237.24,
+          "radius": 1237.24,
+          "ids": [
+            "adam-dangelo",
+            "charlie-cheever",
+            "mark-zuckerberg",
+            "eric-wu",
+            "jeff-dean",
+            "daniel-gross",
+            "keith-rabois",
+            "nat-friedman",
+            "vinod-khosla",
+            "aravind-srinivas",
+            "alexandr-wang",
+            "greg-brockman",
+            "ilya-sutskever",
+            "andy-bechtolsheim",
+            "sam-altman",
+            "mike-krieger",
+            "mira-murati",
+            "bret-taylor",
+            "alexis-ohanian",
+            "david-sacks",
+            "elad-gil",
+            "garry-tan",
+            "harj-taggar",
+            "jeremy-stoppelman",
+            "max-levchin",
+            "naval-ravikant",
+            "zico-kolter",
+            "andrej-karpathy",
+            "charlie-songhurst",
+            "guillermo-rauch",
+            "fei-fei-li",
+            "dario-amodei",
+            "elon-musk",
+            "andrew-ng",
+            "sanjay-ghemawat",
+            "noam-shazeer",
+            "quoc-le",
+            "sundar-pichai",
+            "alessio-fanelli",
+            "greg-corrado",
+            "arthur-mensch",
+            "laurent-sifre",
+            "sebastian-borgeaud",
+            "sherjil-ozair",
+            "zihang-dai",
+            "david-silver",
+            "ioannis-antonoglou",
+            "jacob-devlin",
+            "demis-hassabis",
+            "koray-kavukcuoglu",
+            "ming-wei-chang",
+            "oriol-vinyals",
+            "barret-zoph",
+            "daniel-de-freitas",
+            "mustafa-suleyman",
+            "david-ha",
+            "lukasz-kaiser",
+            "shawn-wang",
+            "chris-olah",
+            "ian-goodfellow",
+            "eric-schmidt",
+            "george-cameron",
+            "micah-hill-smith",
+            "brian-armstrong",
+            "joe-lonsdale",
+            "daniel-levy",
+            "jakob-uszkoreit",
+            "jessica-livingston",
+            "paul-graham",
+            "trevor-blackwell",
+            "lucy-guo",
+            "andy-konwinski",
+            "denis-yarats",
+            "johnny-ho",
+            "jensen-huang",
+            "alec-radford",
+            "mikhail-parakhin",
+            "misha-bilenko",
+            "jan-leike",
+            "jeff-wu",
+            "jie-tang",
+            "john-schulman",
+            "lilian-weng",
+            "long-ouyang",
+            "wojciech-zaremba",
+            "andrew-tulloch",
+            "luke-metz",
+            "prafulla-dhariwal",
+            "clement-delangue",
+            "julien-chaumond",
+            "thomas-wolf",
+            "vicki-cheung",
+            "diederik-kingma",
+            "pamela-vagata",
+            "daniela-amodei",
+            "cami-clark",
+            "geoffrey-hinton",
+            "alex-krizhevsky",
+            "amanda-askell",
+            "jack-clark",
+            "ben-mann",
+            "ruslan-salakhutdinov",
+            "nitish-srivastava",
+            "jared-kaplan",
+            "sam-mccandlish",
+            "tom-henighan",
+            "leopold-aschenbrenner",
+            "tom-brown",
+            "nick-sivo",
+            "jony-ive",
+            "satya-nadella",
+            "ben-horowitz",
+            "arvind-krishna",
+            "marc-andreessen",
+            "kevin-scott",
+            "peter-thiel",
+            "reid-hoffman",
+            "roelof-botha",
+            "ron-conway",
+            "alex-schultz",
+            "ali-partovi",
+            "dustin-moskovitz",
+            "hadi-partovi",
+            "jack-abraham",
+            "larry-ellison",
+            "steve-wozniak",
+            "scott-banister",
+            "brian-chesky",
+            "justin-johnson",
+            "sam-bowman",
+            "neel-nanda",
+            "holden-karnofsky",
+            "catherine-olsson",
+            "danny-hernandez",
+            "deep-ganguli",
+            "ethan-perez",
+            "nelson-elhage",
+            "yuntao-bai",
+            "avital-balwit",
+            "bill-lee",
+            "blake-masters",
+            "cyan-banister",
+            "ken-howery",
+            "lisa-su",
+            "luke-nosek",
+            "michael-moritz",
+            "stephen-oskoui",
+            "zhilin-yang",
+            "navdeep-jaitly",
+            "volodymyr-mnih",
+            "alex-graves",
+            "daan-wierstra",
+            "martin-riedmiller",
+            "john-jumper",
+            "karen-simonyan",
+            "yee-whye-teh",
+            "mehdi-mirza",
+            "simon-osindero",
+            "shane-legg",
+            "peter-dayan",
+            "eliezer-yudkowsky",
+            "jordan-hoffmann",
+            "armand-joulin",
+            "yann-lecun",
+            "pierre-sermanet",
+            "soumith-chintala",
+            "aidan-gomez",
+            "ashish-vaswani",
+            "llion-jones",
+            "niki-parmar",
+            "ivan-zhang",
+            "illia-polosukhin",
+            "michael-i-jordan",
+            "pieter-abbeel"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#070a15">
+    <link rel="icon" href="./assets/moon-C1tY_Q5g.webp">
+    <meta name="description" content="Explore the night sky from the Moon or Earth’s poles and open Hubble, Webb and Roman images by sky position.">
+    <link rel="canonical" href="https://octavejagora.com/blog/night-sky/">
+    <title>The Night Sky — Octave Jagora</title>
+    <script type="module" crossorigin src="./assets/index-B2jQNu3U.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cd4RtnbQ.css">
+  </head>
+  <body>
+    <main>
+      <div id="view" tabindex="0" role="region" aria-label="Sky map. Drag or use arrow keys to look around. Scroll or press plus and minus to zoom.">
+        <canvas id="sky" aria-hidden="true"></canvas>
+        <canvas id="aurora" aria-hidden="true"></canvas>
+        <canvas id="overlay" aria-hidden="true"></canvas>
+        <canvas id="land" aria-hidden="true"></canvas>
+        <canvas id="lunar" aria-hidden="true"></canvas>
+        <canvas id="drift" aria-hidden="true"></canvas>
+        <img id="field" hidden alt="">
+        <div id="markers"></div>
+      </div>
+      <header>
+        <a class="circle" href="/blog?topic=physics" aria-label="Back to physics posts" title="Back to blog" data-icon="back"></a>
+        <h1>The Night Sky</h1>
+        <button id="site" aria-haspopup="dialog"><span class="planet"></span><span id="place">Moon</span><span data-icon="down"></span></button>
+        <button class="circle" id="sound" hidden aria-pressed="false" aria-label="Polar wind sound" title="Turn on wind" data-icon="mute"></button>
+        <button class="circle" id="search" data-icon="search" aria-label="Search images" title="Search images"></button>
+        <button class="circle" id="immerse" data-icon="eye" aria-label="Hide controls and sky labels" aria-keyshortcuts="H" title="Hide controls and labels (H)"></button>
+        <button class="circle" id="info" data-icon="info" aria-label="About this map" title="About this map"></button>
+        <button class="circle" id="expand" data-icon="expand" aria-label="Full screen" title="Full screen"></button>
+      </header>
+      <aside id="preview" hidden aria-label="Telescope image preview">
+        <a class="picture" target="_blank" rel="noopener noreferrer"></a>
+        <button class="dismiss" data-icon="close" aria-label="Close preview"></button>
+        <div class="caption">
+          <div class="meta"><span class="mission instrument"></span><span class="count"></span></div>
+          <strong></strong>
+          <div class="credit"></div>
+          <div class="actions">
+            <button class="previous" aria-label="Previous image" data-icon="back"></button>
+            <button class="next" aria-label="Next image" data-icon="back"></button>
+            <button class="fit" title="Zoom to sky scale">On sky</button>
+            <a class="original" target="_blank" rel="noopener noreferrer">Original ↗</a>
+          </div>
+        </div>
+      </aside>
+      <aside id="inspection" hidden>
+        <button id="return"><span data-icon="back"></span>Back to sky</button>
+        <div><a target="_blank" rel="noopener noreferrer"></a><div class="credit"></div></div>
+      </aside>
+      <footer>
+        <div id="heading">
+          <div class="compass"><span>N</span><div></div></div>
+          <div><div>AZ <output id="az"></output></div><div>ALT <output id="alt"></output></div></div>
+        </div>
+        <nav aria-label="Sky layers">
+          <button data-mission="hubble" aria-pressed="true" title="Hubble Space Telescope">Hubble</button>
+          <button data-mission="webb" aria-pressed="true" title="James Webb Space Telescope">JWST</button>
+          <button data-mission="roman" aria-pressed="true" title="Nancy Grace Roman Space Telescope">Roman</button>
+          <span class="divider"></span>
+          <button id="lines" aria-pressed="true" aria-label="Constellations" title="Constellations">
+            <span data-icon="lines"></span><span class="long">Constellations</span>
+          </button>
+        </nav>
+        <div id="zoom">
+          <div><button id="minus" data-icon="minus" aria-label="Zoom out"></button><output id="level">1×</output><button id="plus" data-icon="plus" aria-label="Zoom in"></button></div>
+          <button class="circle" id="reset" data-icon="reset" title="Reset view" aria-label="Reset view"></button>
+        </div>
+      </footer>
+      <div id="hint" role="status">Loading star map…</div>
+      <dialog id="panel" aria-labelledby="title">
+        <div class="panel-top"><h2 id="title"></h2><button data-icon="close" id="close" aria-label="Close"></button></div>
+        <div id="content"></div>
+      </dialog>
+      <noscript>Enable JavaScript to explore the sky.</noscript>
+    </main>
+  </body>
+</html>

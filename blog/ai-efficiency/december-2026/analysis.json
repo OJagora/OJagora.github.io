@@ -1,0 +1,1668 @@
+{
+  "snapshot": "2026-12-18",
+  "index": "5.0.2",
+  "leaderboard": "https://artificialanalysis.ai/leaderboards/models",
+  "announcement": "https://mistral.ai/news/mistral-5/",
+  "comparison": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano/",
+  "closed": [
+    {
+      "name": "Claude Fable 5.2 (Max, default fallback)",
+      "score": 65
+    },
+    {
+      "name": "GPT-6.3 Astra (Max)",
+      "score": 64
+    },
+    {
+      "name": "Gemini 4 Neon (Xhigh)",
+      "score": 62
+    }
+  ],
+  "models": [
+    {
+      "slug": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "setting": "",
+      "lab": "Kimi",
+      "month": "2026-10",
+      "score": 47,
+      "activeB": 104,
+      "totalB": 2800,
+      "outputK": 72.2,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+      "S": {
+        "predicted": 31.3783408,
+        "raw": 15.6216592,
+        "interval": [
+          8.7892615,
+          23.167191
+        ],
+        "omitLab": 17.9425263,
+        "recent": 8.5893161
+      },
+      "C": {
+        "predicted": 29.4375024,
+        "raw": 17.5624976,
+        "interval": [
+          10.8556425,
+          24.157537
+        ],
+        "omitLab": 20.2291829,
+        "recent": 9.3025796
+      },
+      "F": {
+        "predicted": 30.1915265,
+        "raw": 16.8084735,
+        "interval": [
+          10.4564853,
+          22.5309645
+        ],
+        "omitLab": 19.3819928,
+        "recent": 10.595277
+      }
+    },
+    {
+      "slug": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "setting": "Max",
+      "lab": "DeepSeek",
+      "month": "2026-12",
+      "score": 41,
+      "activeB": 16,
+      "totalB": 552,
+      "outputK": 208,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "S": {
+        "predicted": 20.7371687,
+        "raw": 20.2628313,
+        "interval": [
+          16.504372,
+          24.0994993
+        ],
+        "omitLab": 20.7442189,
+        "recent": 13.7671314
+      },
+      "C": {
+        "predicted": 29.7078359,
+        "raw": 11.2921641,
+        "interval": [
+          6.953572,
+          16.3538091
+        ],
+        "omitLab": 12.0710618,
+        "recent": 7.7458009
+      },
+      "F": {
+        "predicted": 33.5104536,
+        "raw": 7.4895464,
+        "interval": [
+          1.2241181,
+          11.6661132
+        ],
+        "omitLab": 8.2938545,
+        "recent": 3.3883271
+      }
+    },
+    {
+      "slug": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash",
+      "setting": "Max",
+      "lab": "Mistral",
+      "month": "2026-12",
+      "score": 40,
+      "activeB": 24.1,
+      "totalB": 422.1,
+      "outputK": 113,
+      "heldOut": true,
+      "source": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+      "card": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "S": {
+        "predicted": 23.0658711,
+        "raw": 16.9341289,
+        "interval": [
+          13.0999337,
+          21.1181081
+        ],
+        "omitLab": 16.6466479,
+        "recent": 10.3209906
+      },
+      "C": {
+        "predicted": 25.9240336,
+        "raw": 14.0759664,
+        "interval": [
+          10.9762589,
+          17.8558592
+        ],
+        "omitLab": 13.9336659,
+        "recent": 9.2859527
+      },
+      "F": {
+        "predicted": 29.0785947,
+        "raw": 10.9214053,
+        "interval": [
+          6.348313,
+          14.0183866
+        ],
+        "omitLab": 10.7291601,
+        "recent": 5.7634847
+      }
+    },
+    {
+      "slug": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "setting": "",
+      "lab": "Amazon",
+      "month": "2026-12",
+      "score": 38,
+      "activeB": 55,
+      "totalB": 1100,
+      "outputK": 141,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/amazon-ergo",
+      "S": {
+        "predicted": 27.7566756,
+        "raw": 10.2433244,
+        "interval": [
+          4.9087148,
+          16.1724436
+        ],
+        "omitLab": 11.0612042,
+        "recent": 3.3936249
+      },
+      "C": {
+        "predicted": 32.5714399,
+        "raw": 5.4285601,
+        "interval": [
+          0.7398572,
+          10.6933111
+        ],
+        "omitLab": 5.9599778,
+        "recent": -1.0538683
+      },
+      "F": {
+        "predicted": 33.1916754,
+        "raw": 4.8083246,
+        "interval": [
+          -0.6501953,
+          9.3687711
+        ],
+        "omitLab": 5.3783442,
+        "recent": -3.7539978
+      }
+    },
+    {
+      "slug": "mistral-5-0-nano",
+      "name": "Mistral 5 Nano",
+      "setting": "Max",
+      "lab": "Mistral",
+      "month": "2026-12",
+      "score": 36,
+      "activeB": 6.7,
+      "totalB": 95.2,
+      "outputK": 115,
+      "heldOut": true,
+      "source": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+      "card": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "S": {
+        "predicted": 15.788494,
+        "raw": 20.211506,
+        "interval": [
+          14.9883184,
+          24.7097771
+        ],
+        "omitLab": 19.6394687,
+        "recent": 13.9653719
+      },
+      "C": {
+        "predicted": 19.162521,
+        "raw": 16.837479,
+        "interval": [
+          14.1589053,
+          20.3197006
+        ],
+        "omitLab": 16.9005443,
+        "recent": 14.8753723
+      },
+      "F": {
+        "predicted": 24.3448764,
+        "raw": 11.6551236,
+        "interval": [
+          7.3435824,
+          14.4606111
+        ],
+        "omitLab": 11.7118683,
+        "recent": 11.421593
+      }
+    },
+    {
+      "slug": "tencent-hy4",
+      "name": "Tencent Hy4",
+      "setting": "",
+      "lab": "Tencent",
+      "month": "2026-11",
+      "score": 35,
+      "activeB": 50.2,
+      "totalB": 774,
+      "outputK": 78.1,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/tencent-hy4",
+      "S": {
+        "predicted": 27.237533,
+        "raw": 7.762467,
+        "interval": [
+          2.591786,
+          13.4712601
+        ],
+        "omitLab": 8.446646,
+        "recent": 0.9389483
+      },
+      "C": {
+        "predicted": 26.2647862,
+        "raw": 8.7352138,
+        "interval": [
+          3.9278158,
+          13.6589883
+        ],
+        "omitLab": 9.7273004,
+        "recent": 2.1227878
+      },
+      "F": {
+        "predicted": 27.5192641,
+        "raw": 7.4807359,
+        "interval": [
+          1.8136625,
+          12.3227498
+        ],
+        "omitLab": 8.3861492,
+        "recent": 1.8922824
+      }
+    },
+    {
+      "slug": "ling-3-2-flash",
+      "name": "Ling 3.2 Flash",
+      "setting": "",
+      "lab": "InclusionAI",
+      "month": "2026-12",
+      "score": 33,
+      "activeB": 25,
+      "totalB": 560,
+      "outputK": 189,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/ling-3-2-flash",
+      "S": {
+        "predicted": 23.2743053,
+        "raw": 9.7256947,
+        "interval": [
+          5.8529906,
+          13.9465989
+        ],
+        "omitLab": 10.2223511,
+        "recent": 3.1020448
+      },
+      "C": {
+        "predicted": 31.1829062,
+        "raw": 1.8170938,
+        "interval": [
+          -2.4956053,
+          6.7871896
+        ],
+        "omitLab": 1.8504763,
+        "recent": -2.76542
+      },
+      "F": {
+        "predicted": 32.6034406,
+        "raw": 0.3965594,
+        "interval": [
+          -4.0922833,
+          4.1466771
+        ],
+        "omitLab": 0.0762798,
+        "recent": -5.3860974
+      }
+    },
+    {
+      "slug": "ernie-5-5-flash",
+      "name": "ERNIE 5.5 Flash Preview",
+      "setting": "",
+      "lab": "Baidu",
+      "month": "2026-11",
+      "score": 31,
+      "activeB": 14,
+      "totalB": 280,
+      "outputK": 138,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/ernie-5-5-flash",
+      "S": {
+        "predicted": 19.9780444,
+        "raw": 11.0219556,
+        "interval": [
+          7.0923797,
+          14.8104332
+        ],
+        "omitLab": 11.3476345,
+        "recent": 4.5645389
+      },
+      "C": {
+        "predicted": 24.9481373,
+        "raw": 6.0518627,
+        "interval": [
+          3.2209527,
+          9.7841212
+        ],
+        "omitLab": 6.3365068,
+        "recent": 2.5695644
+      },
+      "F": {
+        "predicted": 27.3282076,
+        "raw": 3.6717924,
+        "interval": [
+          0.8562617,
+          6.4539673
+        ],
+        "omitLab": 3.8792364,
+        "recent": 2.499597
+      }
+    },
+    {
+      "slug": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "setting": "",
+      "lab": "Thinking Machines",
+      "month": "2026-11",
+      "score": 31,
+      "activeB": 17,
+      "totalB": 594,
+      "outputK": 150,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/inkling-2-small",
+      "S": {
+        "predicted": 21.0818189,
+        "raw": 9.9181811,
+        "interval": [
+          6.187173,
+          13.8005762
+        ],
+        "omitLab": 9.925279,
+        "recent": 3.4051001
+      },
+      "C": {
+        "predicted": 26.8201573,
+        "raw": 4.1798427,
+        "interval": [
+          1.0288468,
+          8.2509035
+        ],
+        "omitLab": 4.2656491,
+        "recent": 0.3168427
+      },
+      "F": {
+        "predicted": 30.6776935,
+        "raw": 0.3223065,
+        "interval": [
+          -5.4827811,
+          4.2759666
+        ],
+        "omitLab": 0.0395497,
+        "recent": -1.6263012
+      }
+    },
+    {
+      "slug": "mimo-v2-6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "setting": "",
+      "lab": "Xiaomi",
+      "month": "2026-09",
+      "score": 30,
+      "activeB": 42,
+      "totalB": 1000,
+      "outputK": 121,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+      "S": {
+        "predicted": 26.2236416,
+        "raw": 3.7763584,
+        "interval": [
+          -0.9633131,
+          9.0073825
+        ],
+        "omitLab": 4.2153847,
+        "recent": -2.9960289
+      },
+      "C": {
+        "predicted": 29.6058033,
+        "raw": 0.3941967,
+        "interval": [
+          -3.6523361,
+          5.0796747
+        ],
+        "omitLab": 0.5133581,
+        "recent": -5.5802969
+      },
+      "F": {
+        "predicted": 27.6967778,
+        "raw": 2.3032222,
+        "interval": [
+          -1.8809438,
+          6.6661657
+        ],
+        "omitLab": 2.6066304,
+        "recent": 1.1456564
+      }
+    },
+    {
+      "slug": "minimax-m3-1-flash",
+      "name": "MiniMax-M3.1-Flash",
+      "setting": "",
+      "lab": "MiniMax",
+      "month": "2026-10",
+      "score": 29,
+      "activeB": 23,
+      "totalB": 428,
+      "outputK": 138,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+      "S": {
+        "predicted": 22.8002819,
+        "raw": 6.1997181,
+        "interval": [
+          2.4407499,
+          10.3450338
+        ],
+        "omitLab": 6.414466,
+        "recent": -0.4000264
+      },
+      "C": {
+        "predicted": 27.637254,
+        "raw": 1.362746,
+        "interval": [
+          -1.9030998,
+          5.5729312
+        ],
+        "omitLab": 1.4327239,
+        "recent": -3.2124296
+      },
+      "F": {
+        "predicted": 26.9761817,
+        "raw": 2.0238183,
+        "interval": [
+          -0.8422408,
+          5.2953135
+        ],
+        "omitLab": 2.1319398,
+        "recent": 0.9821453
+      }
+    },
+    {
+      "slug": "qwen3-8-flash-next",
+      "name": "Qwen3.8-Flash-Next",
+      "setting": "",
+      "lab": "Alibaba",
+      "month": "2026-08",
+      "score": 28,
+      "activeB": 6,
+      "totalB": 176,
+      "outputK": 148,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
+      "S": {
+        "predicted": 15.1611666,
+        "raw": 12.8388334,
+        "interval": [
+          7.4310529,
+          17.5035397
+        ],
+        "omitLab": 14.7098307,
+        "recent": 6.6243359
+      },
+      "C": {
+        "predicted": 21.0467179,
+        "raw": 6.9532821,
+        "interval": [
+          3.6827235,
+          11.296358
+        ],
+        "omitLab": 8.2206163,
+        "recent": 5.3754618
+      },
+      "F": {
+        "predicted": 21.9741232,
+        "raw": 6.0258768,
+        "interval": [
+          0.8494517,
+          13.1708286
+        ],
+        "omitLab": 7.2834442,
+        "recent": 14.29993
+      }
+    },
+    {
+      "slug": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "setting": "Max",
+      "lab": "Z.ai",
+      "month": "2026-08",
+      "score": 28,
+      "activeB": 18,
+      "totalB": 320,
+      "outputK": 134,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/glm-5-3-flash",
+      "S": {
+        "predicted": 21.4067638,
+        "raw": 6.5932362,
+        "interval": [
+          2.8765613,
+          10.5267096
+        ],
+        "omitLab": 6.7933904,
+        "recent": 0.063768
+      },
+      "C": {
+        "predicted": 26.020092,
+        "raw": 1.979908,
+        "interval": [
+          -0.905769,
+          5.7847387
+        ],
+        "omitLab": 2.0698189,
+        "recent": -2.0721263
+      },
+      "F": {
+        "predicted": 22.7585949,
+        "raw": 5.2414051,
+        "interval": [
+          2.5334522,
+          10.1876497
+        ],
+        "omitLab": 5.5723211,
+        "recent": 9.3007925
+      }
+    },
+    {
+      "slug": "mimo-v2-6-flash",
+      "name": "MiMo-V2.6-Flash",
+      "setting": "",
+      "lab": "Xiaomi",
+      "month": "2026-09",
+      "score": 27,
+      "activeB": 15,
+      "totalB": 309,
+      "outputK": 132,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+      "S": {
+        "predicted": 20.370268,
+        "raw": 6.629732,
+        "interval": [
+          2.8188588,
+          10.4182063
+        ],
+        "omitLab": 6.9486815,
+        "recent": 0.1525351
+      },
+      "C": {
+        "predicted": 24.8845435,
+        "raw": 2.1154565,
+        "interval": [
+          -0.613316,
+          5.7659707
+        ],
+        "omitLab": 2.2287732,
+        "recent": -1.5436335
+      },
+      "F": {
+        "predicted": 24.3243973,
+        "raw": 2.6756027,
+        "interval": [
+          0.0416637,
+          6.2691957
+        ],
+        "omitLab": 2.9159211,
+        "recent": 5.4092441
+      }
+    },
+    {
+      "slug": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "setting": "High",
+      "lab": "Mistral",
+      "month": "2026-10",
+      "score": 26,
+      "activeB": 52,
+      "totalB": 1100,
+      "outputK": 82,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/mistral-large-4",
+      "S": {
+        "predicted": 27.4378077,
+        "raw": -1.4378077,
+        "interval": [
+          -6.6904338,
+          4.3976079
+        ],
+        "omitLab": -1.5543395,
+        "recent": -8.2714264
+      },
+      "C": {
+        "predicted": 26.9350124,
+        "raw": -0.9350124,
+        "interval": [
+          -5.747183,
+          4.0012598
+        ],
+        "omitLab": -0.9576825,
+        "recent": -7.5976876
+      },
+      "F": {
+        "predicted": 27.6269711,
+        "raw": -1.6269711,
+        "interval": [
+          -6.0742451,
+          2.6148654
+        ],
+        "omitLab": -1.7622514,
+        "recent": -5.3036719
+      }
+    },
+    {
+      "slug": "muse-spark-open",
+      "name": "Muse Spark Open",
+      "setting": "Xhigh",
+      "lab": "Meta",
+      "month": "2026-10",
+      "score": 25,
+      "activeB": 42,
+      "totalB": 816,
+      "outputK": 66.4,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/muse-spark-open",
+      "S": {
+        "predicted": 26.2236416,
+        "raw": -1.2236416,
+        "interval": [
+          -5.9633131,
+          4.0073825
+        ],
+        "omitLab": -1.2976883,
+        "recent": -7.9960289
+      },
+      "C": {
+        "predicted": 23.7020788,
+        "raw": 1.2979212,
+        "interval": [
+          -3.4132896,
+          6.0676005
+        ],
+        "omitLab": 1.3825849,
+        "recent": -5.012826
+      },
+      "F": {
+        "predicted": 25.6393711,
+        "raw": -0.6393711,
+        "interval": [
+          -4.9744909,
+          3.5221012
+        ],
+        "omitLab": -0.6858359,
+        "recent": -3.2882504
+      }
+    },
+    {
+      "slug": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "setting": "Xhigh",
+      "lab": "Alibaba",
+      "month": "2026-12",
+      "score": 25,
+      "activeB": 3,
+      "totalB": 35,
+      "outputK": 205,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "S": {
+        "predicted": 11.2206335,
+        "raw": 13.7793665,
+        "interval": [
+          6.4822223,
+          19.9120039
+        ],
+        "omitLab": 16.393307,
+        "recent": 7.7635933
+      },
+      "C": {
+        "predicted": 20.4972544,
+        "raw": 4.5027456,
+        "interval": [
+          -0.8445664,
+          11.1301595
+        ],
+        "omitLab": 6.339321,
+        "recent": 4.6334049
+      },
+      "F": {
+        "predicted": 23.7035962,
+        "raw": 1.2964038,
+        "interval": [
+          -3.4953983,
+          6.1057489
+        ],
+        "omitLab": 2.3711121,
+        "recent": 3.5862129
+      }
+    },
+    {
+      "slug": "tencent-hy4-flash",
+      "name": "Tencent Hy4 Flash",
+      "setting": "",
+      "lab": "Tencent",
+      "month": "2026-11",
+      "score": 24,
+      "activeB": 12,
+      "totalB": 220,
+      "outputK": 41.5,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/tencent-hy4-flash",
+      "S": {
+        "predicted": 19.1016997,
+        "raw": 4.8983003,
+        "interval": [
+          0.7718014,
+          8.6568489
+        ],
+        "omitLab": 5.2349689,
+        "recent": -1.5149216
+      },
+      "C": {
+        "predicted": 12.2921693,
+        "raw": 11.7078307,
+        "interval": [
+          8.4124622,
+          16.7238743
+        ],
+        "omitLab": 12.7256763,
+        "recent": 7.8916098
+      },
+      "F": {
+        "predicted": 20.9559901,
+        "raw": 3.0440099,
+        "interval": [
+          -2.9105513,
+          7.8103533
+        ],
+        "omitLab": 4.0195451,
+        "recent": 3.6483343
+      }
+    },
+    {
+      "slug": "ling-3-2-air",
+      "name": "Ling-3.2-air",
+      "setting": "",
+      "lab": "InclusionAI",
+      "month": "2026-11",
+      "score": 23,
+      "activeB": 5.5,
+      "totalB": 124,
+      "outputK": 222,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/ling-3-2-air",
+      "S": {
+        "predicted": 14.666508,
+        "raw": 8.333492,
+        "interval": [
+          2.7101111,
+          13.1276501
+        ],
+        "omitLab": 8.9846863,
+        "recent": 2.1439405
+      },
+      "C": {
+        "predicted": 24.5643605,
+        "raw": -1.5643605,
+        "interval": [
+          -6.5303423,
+          4.2556691
+        ],
+        "omitLab": -1.638436,
+        "recent": -2.7234339
+      },
+      "F": {
+        "predicted": 27.1597725,
+        "raw": -4.1597725,
+        "interval": [
+          -9.0222533,
+          0.6376163
+        ],
+        "omitLab": -4.8343591,
+        "recent": -2.1664259
+      }
+    },
+    {
+      "slug": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro 0813",
+      "setting": "Max",
+      "lab": "DeepSeek",
+      "month": "2026-08",
+      "score": 23,
+      "activeB": 49,
+      "totalB": 1600,
+      "outputK": 98.7,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/deepseek-v4-pro",
+      "S": {
+        "predicted": 27.0999863,
+        "raw": -4.0999863,
+        "interval": [
+          -9.2236655,
+          1.503882
+        ],
+        "omitLab": -3.7105874,
+        "recent": -10.9165684
+      },
+      "C": {
+        "predicted": 28.4367548,
+        "raw": -5.4367548,
+        "interval": [
+          -9.9425845,
+          -0.7001357
+        ],
+        "omitLab": -5.3314687,
+        "recent": -11.8647457
+      },
+      "F": {
+        "predicted": 27.0056979,
+        "raw": -4.0056979,
+        "interval": [
+          -9.2724668,
+          1.382557
+        ],
+        "omitLab": -3.958734,
+        "recent": -3.4631164
+      }
+    },
+    {
+      "slug": "inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "setting": "",
+      "lab": "Thinking Machines",
+      "month": "2026-11",
+      "score": 20,
+      "activeB": 5.4,
+      "totalB": 26,
+      "outputK": 152,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/inkling-2-mini",
+      "S": {
+        "predicted": 14.5621934,
+        "raw": 5.4378066,
+        "interval": [
+          -0.2277515,
+          10.26667
+        ],
+        "omitLab": 6.0151429,
+        "recent": -0.7464842
+      },
+      "C": {
+        "predicted": 20.7383598,
+        "raw": -0.7383598,
+        "interval": [
+          -4.1878244,
+          3.8530477
+        ],
+        "omitLab": -0.3962929,
+        "recent": -2.0692918
+      },
+      "F": {
+        "predicted": 18.8014385,
+        "raw": 1.1985615,
+        "interval": [
+          -4.0847869,
+          9.4569364
+        ],
+        "omitLab": 2.152289,
+        "recent": 3.4745968
+      }
+    },
+    {
+      "slug": "k2-horizon-375b-a23b",
+      "name": "K2 Horizon 375B A23B",
+      "setting": "",
+      "lab": "Institute of Foundation Models",
+      "month": "2026-09",
+      "score": 18,
+      "activeB": 23,
+      "totalB": 375,
+      "outputK": 64.1,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/k2-horizon-375b-a23b",
+      "S": {
+        "predicted": 22.8002819,
+        "raw": -4.8002819,
+        "interval": [
+          -8.5592501,
+          -0.6549662
+        ],
+        "omitLab": -4.9504096,
+        "recent": -11.4000264
+      },
+      "C": {
+        "predicted": 20.0933778,
+        "raw": -2.0933778,
+        "interval": [
+          -5.660011,
+          1.7647002
+        ],
+        "omitLab": -2.1840709,
+        "recent": -7.0982237
+      },
+      "F": {
+        "predicted": 21.3173596,
+        "raw": -3.3173596,
+        "interval": [
+          -6.3820858,
+          -0.0012438
+        ],
+        "omitLab": -3.4770141,
+        "recent": -1.5517082
+      }
+    },
+    {
+      "slug": "reflection-beam",
+      "name": "Beam 1.0",
+      "setting": "",
+      "lab": "Reflection",
+      "month": "2026-10",
+      "score": 18,
+      "activeB": 23,
+      "totalB": 501,
+      "outputK": 34.2,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/reflection-beam",
+      "S": {
+        "predicted": 22.8002819,
+        "raw": -4.8002819,
+        "interval": [
+          -8.5592501,
+          -0.6549662
+        ],
+        "omitLab": -4.9665558,
+        "recent": -11.4000264
+      },
+      "C": {
+        "predicted": 13.9129571,
+        "raw": 4.0870429,
+        "interval": [
+          -0.8370284,
+          10.4064718
+        ],
+        "omitLab": 4.4684037,
+        "recent": -1.2698161
+      },
+      "F": {
+        "predicted": 21.2250444,
+        "raw": -3.2250444,
+        "interval": [
+          -9.4537515,
+          1.9308107
+        ],
+        "omitLab": -3.9051914,
+        "recent": -2.8708547
+      }
+    },
+    {
+      "slug": "k2-horizon-mova-36b-a4b",
+      "name": "K2 Horizon MoVA 36B A4B",
+      "setting": "",
+      "lab": "Institute of Foundation Models",
+      "month": "2026-09",
+      "score": 14,
+      "activeB": 4,
+      "totalB": 36,
+      "outputK": 96.2,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b",
+      "S": {
+        "predicted": 12.8561025,
+        "raw": 1.1438975,
+        "interval": [
+          -5.424794,
+          6.603365
+        ],
+        "omitLab": 1.1656969,
+        "recent": -4.9543537
+      },
+      "C": {
+        "predicted": 14.6123346,
+        "raw": -0.6123346,
+        "interval": [
+          -3.8446462,
+          3.0974981
+        ],
+        "omitLab": -0.6881407,
+        "recent": -1.5389296
+      },
+      "F": {
+        "predicted": 15.2968479,
+        "raw": -1.2968479,
+        "interval": [
+          -4.3269518,
+          3.2962826
+        ],
+        "omitLab": -1.4625664,
+        "recent": 6.7874975
+      }
+    },
+    {
+      "slug": "nemotron-3-5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "setting": "",
+      "lab": "NVIDIA",
+      "month": "2026-10",
+      "score": 14,
+      "activeB": 12,
+      "totalB": 120,
+      "outputK": 81.4,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl",
+      "S": {
+        "predicted": 19.1016997,
+        "raw": -5.1016997,
+        "interval": [
+          -9.2281986,
+          -1.3431511
+        ],
+        "omitLab": -5.8782297,
+        "recent": -11.5149216
+      },
+      "C": {
+        "predicted": 18.9198566,
+        "raw": -4.9198566,
+        "interval": [
+          -7.3357566,
+          -2.2153762
+        ],
+        "omitLab": -5.5094966,
+        "recent": -8.3585898
+      },
+      "F": {
+        "predicted": 19.9131183,
+        "raw": -5.9131183,
+        "interval": [
+          -9.3479948,
+          -2.1636764
+        ],
+        "omitLab": -6.7338371,
+        "recent": -3.9756868
+      }
+    },
+    {
+      "slug": "inkling",
+      "name": "Inkling",
+      "setting": "Xhigh",
+      "lab": "Thinking Machines",
+      "month": "2026-07",
+      "score": 13,
+      "activeB": 41,
+      "totalB": 975,
+      "outputK": 51.3,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/inkling",
+      "S": {
+        "predicted": 26.0866473,
+        "raw": -13.0866473,
+        "interval": [
+          -17.768082,
+          -7.892522
+        ],
+        "omitLab": -13.5172962,
+        "recent": -19.8521259
+      },
+      "C": {
+        "predicted": 21.0332783,
+        "raw": -8.0332783,
+        "interval": [
+          -13.247181,
+          -2.5541866
+        ],
+        "omitLab": -8.5936164,
+        "recent": -14.4355462
+      },
+      "F": {
+        "predicted": 20.5321521,
+        "raw": -7.5321521,
+        "interval": [
+          -12.1493884,
+          -2.4518471
+        ],
+        "omitLab": -8.3632072,
+        "recent": -3.6217183
+      }
+    },
+    {
+      "slug": "nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra 550B A55B",
+      "setting": "Reasoning",
+      "lab": "NVIDIA",
+      "month": "2026-06",
+      "score": 12,
+      "activeB": 55,
+      "totalB": 550,
+      "outputK": 51.5,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+      "S": {
+        "predicted": 27.7566756,
+        "raw": -15.7566756,
+        "interval": [
+          -21.0912852,
+          -9.8275564
+        ],
+        "omitLab": -16.993371,
+        "recent": -22.6063751
+      },
+      "C": {
+        "predicted": 22.662814,
+        "raw": -10.662814,
+        "interval": [
+          -16.5081654,
+          -4.7514786
+        ],
+        "omitLab": -11.7866931,
+        "recent": -17.7095998
+      },
+      "F": {
+        "predicted": 16.2025108,
+        "raw": -4.2025108,
+        "interval": [
+          -10.2497238,
+          4.2636442
+        ],
+        "omitLab": -5.2830843,
+        "recent": 0.536671
+      }
+    },
+    {
+      "slug": "minicpm5-15b-a2-5b",
+      "name": "MiniCPM5-15B-A2.5B",
+      "setting": "",
+      "lab": "OpenBMB",
+      "month": "2026-12",
+      "score": 11,
+      "activeB": 2.8,
+      "totalB": 15,
+      "outputK": 83.6,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b",
+      "S": {
+        "predicted": 10.8284099,
+        "raw": 0.1715901,
+        "interval": [
+          -7.2958172,
+          6.4794201
+        ],
+        "omitLab": 0.1915765,
+        "recent": -5.8244029
+      },
+      "C": {
+        "predicted": 11.2991684,
+        "raw": -0.2991684,
+        "interval": [
+          -4.1283098,
+          3.9132383
+        ],
+        "omitLab": -0.3340691,
+        "recent": -0.5192271
+      },
+      "F": {
+        "predicted": 16.0574804,
+        "raw": -5.0574804,
+        "interval": [
+          -12.5770827,
+          1.8699224
+        ],
+        "omitLab": -6.3554941,
+        "recent": -1.6954865
+      }
+    },
+    {
+      "slug": "a-x-k2",
+      "name": "A.X-K2",
+      "setting": "",
+      "lab": "SK Telecom",
+      "month": "2026-08",
+      "score": 9,
+      "activeB": 33,
+      "totalB": 692,
+      "outputK": 141,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/a-x-k2",
+      "S": {
+        "predicted": 24.8526383,
+        "raw": -15.8526383,
+        "interval": [
+          -20.2473272,
+          -11.1042288
+        ],
+        "omitLab": -16.6044152,
+        "recent": -22.5558848
+      },
+      "C": {
+        "predicted": 29.8043818,
+        "raw": -20.8043818,
+        "interval": [
+          -24.6100381,
+          -16.2175229
+        ],
+        "omitLab": -22.1647974,
+        "recent": -26.162257
+      },
+      "F": {
+        "predicted": 25.5533915,
+        "raw": -16.5533915,
+        "interval": [
+          -20.5822904,
+          -11.0091967
+        ],
+        "omitLab": -18.1566705,
+        "recent": -14.8773075
+      }
+    },
+    {
+      "slug": "k-exaone-2-0",
+      "name": "K-EXAONE 2.0",
+      "setting": "",
+      "lab": "LG AI Research",
+      "month": "2026-08",
+      "score": 8,
+      "activeB": 37,
+      "totalB": 750,
+      "outputK": 55.4,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/k-exaone-2-0",
+      "S": {
+        "predicted": 25.5030597,
+        "raw": -17.5030597,
+        "interval": [
+          -22.0247897,
+          -12.5260828
+        ],
+        "omitLab": -18.4335229,
+        "recent": -24.2391075
+      },
+      "C": {
+        "predicted": 21.2336507,
+        "raw": -13.2336507,
+        "interval": [
+          -18.0327123,
+          -8.1956607
+        ],
+        "omitLab": -14.1150888,
+        "recent": -19.3668478
+      },
+      "F": {
+        "predicted": 21.4608799,
+        "raw": -13.4608799,
+        "interval": [
+          -17.5167353,
+          -9.3234218
+        ],
+        "omitLab": -14.3869686,
+        "recent": -11.3084152
+      }
+    },
+    {
+      "slug": "command-a-plus",
+      "name": "Command A+",
+      "setting": "",
+      "lab": "Cohere",
+      "month": "2026-05",
+      "score": 6,
+      "activeB": 25,
+      "totalB": 218,
+      "outputK": 35.6,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/command-a-plus",
+      "S": {
+        "predicted": 23.2743053,
+        "raw": -17.2743053,
+        "interval": [
+          -21.1470094,
+          -13.0534011
+        ],
+        "omitLab": -17.973689,
+        "recent": -23.8979552
+      },
+      "C": {
+        "predicted": 14.7593223,
+        "raw": -8.7593223,
+        "interval": [
+          -13.8456899,
+          -2.546307
+        ],
+        "omitLab": -9.4913199,
+        "recent": -14.2772605
+      },
+      "F": {
+        "predicted": 9.9350587,
+        "raw": -3.9350587,
+        "interval": [
+          -8.9581755,
+          5.0231868
+        ],
+        "omitLab": -4.5885908,
+        "recent": 6.2752442
+      }
+    },
+    {
+      "slug": "nemotron-3-5-lightning",
+      "name": "Nemotron 3.5 Lightning",
+      "setting": "",
+      "lab": "NVIDIA",
+      "month": "2026-08",
+      "score": 6,
+      "activeB": 3.6,
+      "totalB": 31.6,
+      "outputK": 65,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/nemotron-3-5-lightning",
+      "S": {
+        "predicted": 12.2571293,
+        "raw": -6.2571293,
+        "interval": [
+          -13.1321284,
+          -0.5641438
+        ],
+        "omitLab": -6.6697491,
+        "recent": -12.3251738
+      },
+      "C": {
+        "predicted": 10.184701,
+        "raw": -4.184701,
+        "interval": [
+          -7.5287866,
+          -0.4506272
+        ],
+        "omitLab": -4.619654,
+        "recent": -5.0990258
+      },
+      "F": {
+        "predicted": 11.4950568,
+        "raw": -5.4950568,
+        "interval": [
+          -8.8863629,
+          -0.254459
+        ],
+        "omitLab": -6.2335328,
+        "recent": 5.4459563
+      }
+    },
+    {
+      "slug": "gemma-4-e4b",
+      "name": "Gemma 4 E4B",
+      "setting": "Reasoning",
+      "lab": "Google",
+      "month": "2026-04",
+      "score": 5,
+      "activeB": 4.5,
+      "totalB": 8,
+      "outputK": 16.2,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/gemma-4-e4b",
+      "S": {
+        "predicted": 13.5256976,
+        "raw": -8.5256976,
+        "interval": [
+          -14.7519662,
+          -3.3534533
+        ],
+        "omitLab": -9.9335934,
+        "recent": -14.6577171
+      },
+      "C": {
+        "predicted": -2.2752595,
+        "raw": 7.2752595,
+        "interval": [
+          1.9437378,
+          16.8658338
+        ],
+        "omitLab": 8.8457232,
+        "recent": 5.0911806
+      },
+      "F": {
+        "predicted": -7.2715966,
+        "raw": 12.2715966,
+        "interval": [
+          4.7844422,
+          29.1013528
+        ],
+        "omitLab": 21.4932271,
+        "recent": 31.8050122
+      }
+    },
+    {
+      "slug": "mistral-small-4",
+      "name": "Mistral Small 4",
+      "setting": "Reasoning",
+      "lab": "Mistral",
+      "month": "2026-03",
+      "score": 4,
+      "activeB": 6.5,
+      "totalB": 119,
+      "outputK": 14.4,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/mistral-small-4",
+      "S": {
+        "predicted": 15.6162084,
+        "raw": -11.6162084,
+        "interval": [
+          -16.8908082,
+          -7.0698305
+        ],
+        "omitLab": -12.1949824,
+        "recent": -17.8536541
+      },
+      "C": {
+        "predicted": -1.4421056,
+        "raw": 5.4421056,
+        "interval": [
+          -0.3475757,
+          15.5242314
+        ],
+        "omitLab": 7.1383703,
+        "recent": 2.3825036
+      },
+      "F": {
+        "predicted": 1.6528843,
+        "raw": 2.3471157,
+        "interval": [
+          -3.2468197,
+          13.4240015
+        ],
+        "omitLab": 3.708803,
+        "recent": 22.8803866
+      }
+    },
+    {
+      "slug": "gemma-4-26b-a4b",
+      "name": "Gemma 4 26B A4B",
+      "setting": "Reasoning",
+      "lab": "Google",
+      "month": "2026-04",
+      "score": 4,
+      "activeB": 3.8,
+      "totalB": 25.2,
+      "outputK": 114,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/gemma-4-26b-a4b",
+      "S": {
+        "predicted": 12.5645008,
+        "raw": -8.5645008,
+        "interval": [
+          -15.2823139,
+          -2.9680516
+        ],
+        "omitLab": -10.0897497,
+        "recent": -14.6480463
+      },
+      "C": {
+        "predicted": 16.004677,
+        "raw": -12.004677,
+        "interval": [
+          -15.471475,
+          -7.8225041
+        ],
+        "omitLab": -12.7874925,
+        "recent": -12.7232251
+      },
+      "F": {
+        "predicted": 6.7824736,
+        "raw": -2.7824736,
+        "interval": [
+          -6.3930325,
+          9.5987496
+        ],
+        "omitLab": 0.2268916,
+        "recent": 15.6164326
+      }
+    },
+    {
+      "slug": "gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "setting": "High",
+      "lab": "OpenAI",
+      "month": "2025-08",
+      "score": 4,
+      "activeB": 5.1,
+      "totalB": 117,
+      "outputK": 73.5,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/gpt-oss-120b",
+      "S": {
+        "predicted": 14.2372485,
+        "raw": -10.2372485,
+        "interval": [
+          -16.0616094,
+          -5.262845
+        ],
+        "omitLab": -10.8892057,
+        "recent": -16.4051521
+      },
+      "C": {
+        "predicted": 13.2804936,
+        "raw": -9.2804936,
+        "interval": [
+          -12.1244856,
+          -6.0723975
+        ],
+        "omitLab": -9.8778359,
+        "recent": -10.8927316
+      },
+      "F": {
+        "predicted": -1.6081116,
+        "raw": 5.6081116,
+        "interval": [
+          0.4028936,
+          29.3759836
+        ],
+        "omitLab": 14.3592559,
+        "recent": 39.9362106
+      }
+    },
+    {
+      "slug": "north-mini-code",
+      "name": "North Mini Code",
+      "setting": "",
+      "lab": "Cohere",
+      "month": "2026-06",
+      "score": 3,
+      "activeB": 3,
+      "totalB": 30,
+      "outputK": 30.1,
+      "heldOut": false,
+      "source": "https://artificialanalysis.ai/models/north-mini-code",
+      "S": {
+        "predicted": 11.2206335,
+        "raw": -8.2206335,
+        "interval": [
+          -15.5177777,
+          -2.0879961
+        ],
+        "omitLab": -9.245131,
+        "recent": -14.2364067
+      },
+      "C": {
+        "predicted": 1.6231858,
+        "raw": 1.3768142,
+        "interval": [
+          -2.8028698,
+          8.0024169
+        ],
+        "omitLab": 0.9580651,
+        "recent": 0.4324789
+      },
+      "F": {
+        "predicted": 4.8102765,
+        "raw": -1.8102765,
+        "interval": [
+          -6.6212387,
+          6.0493811
+        ],
+        "omitLab": -2.3672858,
+        "recent": 14.7389272
+      }
+    }
+  ],
+  "n": 35,
+  "labs": 22,
+  "recentN": 17,
+  "fits": {
+    "S": {
+      "terms": [
+        "intercept",
+        "active"
+      ],
+      "beta": [
+        4.9750364,
+        13.0901676
+      ],
+      "r2": 0.2496092,
+      "draws": 2000,
+      "labMAE": 9.4759859
+    },
+    "C": {
+      "terms": [
+        "intercept",
+        "active",
+        "output"
+      ],
+      "beta": [
+        -37.8215609,
+        12.4727232,
+        22.6528502
+      ],
+      "r2": 0.5657974,
+      "draws": 2000,
+      "labMAE": 6.4925642
+    },
+    "F": {
+      "terms": [
+        "intercept",
+        "active",
+        "output",
+        "total",
+        "month"
+      ],
+      "beta": [
+        -14.6002594,
+        -2.7205293,
+        10.5969287,
+        9.7822031,
+        1.5682009
+      ],
+      "r2": 0.7055626,
+      "draws": 2000,
+      "labMAE": 5.9094689
+    }
+  }
+}

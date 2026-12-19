@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 32 24">
+  <rect x="-3" y="-2" width="32" height="24" fill="#101217"/>
+  <!-- The opening term, in the same grid units and paint order as the player. -->
+  <g fill="none" stroke-linecap="square">
+    <path stroke="#69e7be" d="M3 4v2M7 4v2"/>
+    <path stroke="#94a4ff" d="M11 4v6M15 4v4"/>
+    <path stroke="#ffad79" d="M19 6v2"/>
+    <path stroke="#f78eb7" d="M23 4v8"/>
+    <path stroke="#f2d491" d="M3 14V6h4M15 10V8h4M11 12v-2h4M11 14v-2h12M3 16v-2h8"/>
+    <path stroke="#69e7be" d="M2 4h6"/>
+    <path stroke="#94a4ff" d="M10 4h10"/>
+    <path stroke="#ffad79" d="M10 6h10"/>
+    <path stroke="#f78eb7" d="M22 4h2"/>
+  </g>
+</svg>

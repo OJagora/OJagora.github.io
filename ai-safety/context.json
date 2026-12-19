@@ -1,0 +1,142 @@
+{
+  "essays": [
+    [
+      "October 2024",
+      "Machines of Loving Grace",
+      "https://darioamodei.com/essay/machines-of-loving-grace",
+      false
+    ],
+    [
+      "January 2025",
+      "On DeepSeek and Export Controls",
+      "https://darioamodei.com/post/on-deepseek-and-export-controls",
+      false
+    ],
+    [
+      "April 2025",
+      "The Urgency of Interpretability",
+      "https://darioamodei.com/post/the-urgency-of-interpretability",
+      false
+    ],
+    [
+      "January 2026",
+      "The Adolescence of Technology",
+      "https://darioamodei.com/essay/the-adolescence-of-technology",
+      false
+    ],
+    [
+      "June 2026",
+      "Policy on the AI Exponential",
+      "https://darioamodei.com/post/policy-on-the-ai-exponential",
+      false
+    ],
+    [
+      "September 2026",
+      "We Must Pace the Frontier",
+      "https://darioamodei.com/post/we-must-pace-the-frontier",
+      true
+    ],
+    [
+      "November 2026",
+      "We Must Pace the Frontier, Part 2",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      true
+    ]
+  ],
+  "releases": [
+    [
+      "2019-02-14",
+      "GPT-2",
+      null,
+      "https://openai.com/index/better-language-models/"
+    ],
+    [
+      "2022-11-30",
+      "ChatGPT",
+      null,
+      "https://openai.com/index/chatgpt/"
+    ],
+    [
+      "2023-03-14",
+      "GPT-4",
+      null,
+      "https://openai.com/index/gpt-4/"
+    ],
+    [
+      "2024-12-05",
+      "o1",
+      75.7,
+      "https://openai.com/index/introducing-chatgpt-pro/",
+      "https://openai.com/index/gpt-4-1/"
+    ],
+    [
+      "2025-04-16",
+      "o3",
+      83.3,
+      "https://openai.com/index/introducing-o3-and-o4-mini/",
+      "https://openai.com/index/introducing-gpt-5-for-developers/"
+    ],
+    [
+      "2025-08-07",
+      "GPT-5",
+      85.7,
+      "https://openai.com/index/introducing-gpt-5-for-developers/"
+    ],
+    [
+      "2025-12-11",
+      "GPT-5.2 Thinking",
+      92.4,
+      "https://openai.com/index/gpt-5-2-for-science-and-math/"
+    ],
+    [
+      "2026-04-23",
+      "GPT-5.5",
+      93.6,
+      "https://openai.com/index/introducing-gpt-5-5/",
+      "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf#page=8"
+    ],
+    [
+      "2026-12-11",
+      "GPT-6.3 Astra",
+      96.6,
+      "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf#page=8"
+    ]
+  ],
+  "actions": [
+    [
+      "Feb 2019",
+      "OpenAI",
+      "Release restricted",
+      "OpenAI initially withheld the largest GPT-2 model over misuse concerns.",
+      "https://openai.com/index/better-language-models/"
+    ],
+    [
+      "Nov 2019",
+      "OpenAI",
+      "Weights released",
+      "The lab released the full 1.5 billion parameter model after staged access.",
+      "https://openai.com/index/gpt-2-1-5b-release/"
+    ],
+    [
+      "Sep 2023",
+      "Anthropic",
+      "Policy adopted",
+      "The original Responsible Scaling Policy described a temporary training stop if safety procedures fell behind. This was a conditional commitment.",
+      "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+    ],
+    [
+      "May 2025",
+      "Anthropic",
+      "Safeguards applied",
+      "Anthropic reported activating ASL-3 deployment and security standards alongside the Claude Opus 4 launch.",
+      "https://www.anthropic.com/news/activating-asl3-protections"
+    ],
+    [
+      "Nov 2026",
+      "Anthropic",
+      "Delay reported",
+      "Amodei reported delaying several launches pending better misuse classifiers. November dates his account, not the start of the delay.",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ]
+  ]
+}
