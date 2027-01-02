@@ -1,0 +1,322 @@
+:root{--rail:0px;--nav:68px;--side:clamp(177px,16vw,258px);--edge:max(3.2vw,calc((100vw - 1650px)/2));--serif:Georgia,'Times New Roman',serif}
+body:not(.gallery) header{width:100%;max-width:none;padding:0 var(--edge);gap:14px}
+body:not(.gallery) #index{gap:10px;width:auto;padding:0}
+body:not(.gallery) #index svg{width:21px;height:21px}
+body:not(.gallery) #galleryLabel{display:block;font:italic 20px/1 var(--serif);letter-spacing:-.03em}
+body:not(.gallery) #current{color:var(--ink);font:400 23px/1 var(--serif);letter-spacing:-.04em}
+body:not(.gallery) #current:before{content:'/';margin-right:14px;color:#a6babb;font-weight:400}
+body:not(.gallery) #modes a{font-size:16px;letter-spacing:-.02em}
+body:not(.gallery) #locale{padding-right:0}
+body:not(.gallery) #about{width:32px}
+body.reading #levels{display:flex;position:fixed;left:var(--edge);width:var(--side);top:50%;height:auto;transform:translateY(-50%);flex-direction:column;align-items:flex-start;justify-content:center;box-shadow:none;gap:0;z-index:3}
+#levels button:nth-child(1),#text #level0{--accent:#00796b}
+#levels button:nth-child(2),#text #level1{--accent:#2068aa}
+#levels button:nth-child(3),#text #level2{--accent:#644eba}
+#levels button:nth-child(4),#text #level3{--accent:#9f3c76}
+#levels button:nth-child(5),#text #level4{--accent:#ae511c}
+body.reading #levels button{color:var(--soft);width:100%;justify-content:start;text-align:left;gap:14px;height:62px;position:relative;font-size:clamp(14px,1.08vw,17px)}
+#levels button:not(:last-child)::after{content:'';position:absolute;left:9px;top:calc(50% + 10px);height:calc(100% - 20px);border-left:1px solid #d5e0e0}
+body.reading #levels b{width:19px;height:19px;border:1px solid transparent;display:grid;place-items:center;flex:none;background:white}
+body.reading #levels b:before{content:'';width:8px;height:8px;background:var(--accent);border-radius:50%;opacity:.65}
+body.reading #levels :is(button[aria-current=step],button:hover){color:var(--accent)}
+body.reading #levels :is(button[aria-current=step],button:hover) b{border-color:var(--accent)}
+body.reading #levels [aria-current=step] b:before{opacity:1;width:11px;height:11px}
+body.reading main{width:auto;margin:0 var(--edge) 0 calc(var(--edge) + var(--side) + 2.8vw);grid-template-columns:46% 49%}
+#text small{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.1em}
+#text h2{color:var(--accent);text-wrap:balance}
+#text p{font-size:clamp(17px,1.28vw,20px);line-height:1.55}
+#text p.example{font-size:clamp(16px,1.18vw,19px);border-color:#b9cfcd}
+#text details{width:100%;margin-top:9px;line-height:1.6}
+#text summary{cursor:pointer;list-style:none;font-size:16px;font-weight:bold;color:var(--accent);min-height:44px;display:flex;align-items:center;gap:10px}
+#text summary::before{content:'+';font-size:23px;font-weight:400}
+#text summary::-webkit-details-marker{display:none}
+#text details[open] summary::before{content:'−'}
+#text h2{font:400 clamp(36px,3.55vw,59px)/1.01 var(--serif);letter-spacing:-.045em}
+
+@media(min-width:1051px) and (max-width:1320px){
+ body:not(.gallery) #index #galleryLabel{display:none}
+ body:not(.gallery) #current:before{display:none}
+ body.reading main{margin-left:calc(var(--edge) + var(--side) + 16px)}
+ :root{--edge:2.1vw}
+}
+@media(max-width:1050px){
+ :root{--edge:3%;--side:47px}
+ body:not(.gallery) #index #galleryLabel,body:not(.gallery) #current:before{display:none}
+ body.reading #levels button span{display:none}
+ body.reading #levels button{width:42px}
+ body.reading #levels button:is(:hover,:focus-visible) span{position:absolute;left:28px;display:block;width:max-content;background:white;box-shadow:0 2px 8px #1242;padding:8px 11px;border-radius:6px;z-index:5}
+ body.reading main{margin-left:calc(var(--edge) + var(--side))}
+}
+@media(min-width:851px) and (max-width:1050px){
+ body:not(.gallery) #modes{gap:12px}
+ body:not(.gallery) #modes a{font-size:14px}
+ body:not(.gallery) #current{max-width:26vw;font-size:20px}
+}
+@media(max-width:850px){
+ :root{--nav:82px;--side:31px;--edge:8px;--visual:min(40svh,355px)}
+ body:not(.gallery) header{gap:0;grid-template-columns:28px 1fr 32px auto}
+ body:not(.gallery) #index{justify-content:start}
+ html body:not(.gallery) #current{font-size:17px}
+ body:not(.gallery) #modes a{font-size:15px}
+ body.reading #levels{top:calc(var(--nav) + var(--visual) + 10px);transform:none;width:29px;left:7px;z-index:4}
+ html body.reading #levels button{height:clamp(38px,6svh,56px);width:29px}
+ body.reading #levels button span{pointer-events:none}
+ body.reading #levels button:hover:not(:focus-visible) span{display:none}
+ body.reading main{margin:0;width:100%}
+ #text{padding:0 5% 0 11%}
+ #text section{padding:22px 0 34px}
+ html #text h2{font-size:clamp(27px,7vw,38px)}
+ html #text p:not(.action){font-size:17px}
+ #text small{font-size:13px;letter-spacing:.015em}
+}
+@media(max-height:610px){
+ html body.reading #levels{top:calc(var(--nav) + 10px);transform:none}
+ html body.reading #levels button{height:clamp(36px,9vh,48px)}
+ .reading aside{padding-left:34px}
+}
+@media(max-width:850px){
+ #text footer{padding-bottom:26px}
+}
+@media(max-width:365px){
+ html .gallery header #current{font-size:11px;letter-spacing:0}
+}
+@media(min-width:1051px) and (max-width:1450px){
+ html body:not(.gallery) #current{max-width:24vw}
+}
+
+/* Atlas. Keep the diagrams large and the links visually quiet. */
+.gallery {
+  --plate-width: min(94%, 1350px);
+  --paper-ink: #132f3a;
+  --malachite: #006f68;
+  --rule: #dce8e7;
+  --serif: 'Iowan Old Style', 'Baskerville', 'Times New Roman', Times, serif;
+  color: var(--paper-ink);
+  background: #fff;
+}
+.gallery header, .gallery main {
+  width: var(--plate-width);
+  max-width: none;
+  padding-inline: 0;
+}
+.gallery header {
+  display: flex;
+  justify-content: center;
+  height: clamp(56px, 8.5svh, 102px);
+  position: relative;
+  padding-top: clamp(6px, 2svh, 19px);
+  z-index: auto;
+}
+.gallery #current {
+  font: bold clamp(11px, .87vw, 14px)/1.4 DM, Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .19em;
+  color: var(--malachite);
+  text-align: center;
+  padding-left: .19em;
+}
+.gallery #locale {
+  position: absolute;
+  right: 0;
+  margin: 0;
+  gap: .55em;
+  min-height: 44px;
+  font-size: 14px;
+}
+.gallery main { margin: 0 auto clamp(16px, 3svh, 48px) }
+.gallery .mast { padding: 0 }
+.gallery .mast h1 {
+  font: 400 clamp(50px, min(6.6vw, 9.4svh), 102px)/1.04 var(--serif);
+  letter-spacing: -.052em;
+  text-align: center;
+  margin: 0 auto clamp(24px, 4.65svh, 65px);
+  text-wrap: balance;
+}
+.gallery .mast em { font-style: italic; color: var(--malachite) }
+.gallery .atlas { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.gallery .atlas section {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  padding: clamp(20px, 3.65svh, 52px) 2px clamp(13px, 2.45svh, 42px);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.gallery .atlas section::before { display: none }
+.gallery .atlas section > a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: inherit;
+  flex: 1;
+}
+.gallery .atlas canvas {
+  width: min(97%, 34.5svh, 316px);
+  margin: 0;
+  aspect-ratio: 300/155;
+}
+.gallery .atlas h2 {
+  margin: clamp(10px, 1.65svh, 22px) 0 0;
+  font-size: clamp(16px, 1.58vw, 24px);
+  line-height: 1.2;
+  letter-spacing: -.036em;
+  text-wrap: balance;
+  transition: color .18s ease;
+}
+.gallery .atlas p {
+  display: block;
+  margin: 6px auto 0;
+  color: #536b74;
+  font-size: clamp(13px, 1.06vw, 16px);
+  line-height: 1.38;
+  letter-spacing: -.012em;
+  text-wrap: balance;
+}
+.gallery .atlas section > div {
+  margin-top: 5px;
+  gap: clamp(7px, 1.25vw, 24px);
+  font-weight: 400;
+  font-size: clamp(14px, 1.05vw, 16px);
+  color: var(--malachite);
+}
+.gallery .atlas section > div a {
+  min-height: 44px;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 4px;
+}
+.gallery .atlas section > div a + a::before { display: none }
+.gallery .atlas section > div a:first-child::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  mask: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'%3E%3Cpath d='M10 5Q6 2 1.5 3.8v12Q6 14 10 17Q14 14 18.5 15.8v-12Q14 2 10 5v12'/%3E%3C/svg%3E");
+}
+.gallery .atlas svg {
+  display: inline-block;
+  margin: 0;
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.gallery .atlas section > div a:is(:hover,:focus-visible) {
+  color: var(--malachite);
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.gallery .atlas section > a:is(:hover,:focus-visible) h2 { color: var(--malachite) }
+@media (min-width: 1001px) and (max-height: 790px) {
+  .gallery .atlas section { padding-block: 2.5svh 1.3svh }
+  .gallery .atlas canvas { width: min(93%, 32svh) }
+  .gallery .atlas h2 { margin-top: 9px }
+  .gallery .atlas section > div { margin-top: 0 }
+  .gallery .mast h1 { margin-bottom: 3svh }
+}
+@media (max-width: 1000px) {
+  .gallery { --plate-width: min(94%, 770px) }
+  .gallery .atlas { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .gallery .atlas h2 { font-size: clamp(17px, 2.7vw, 22px) }
+  .gallery .atlas p { font-size: clamp(13px, 1.85vw, 15px) }
+  .gallery .atlas canvas { width: min(95%, 245px) }
+  .gallery .atlas section { padding-block: 22px 10px }
+  .gallery .mast h1 { font-size: clamp(45px, 8.7vw, 70px); margin-bottom: 26px }
+}
+@media (max-width: 600px) {
+  .gallery { --plate-width: 95% }
+  .gallery header {
+    justify-content: flex-start;
+    padding: 0 2%;
+    height: 48px;
+  }
+  .gallery #current { letter-spacing: .145em; padding: 0; font-size: 10px }
+  .gallery #locale { font-size: 13px; right: 2% }
+  .gallery .mast h1 { font-size: clamp(33px, 10.3vw, 60px); margin-bottom: 19px }
+  .gallery .atlas section { padding: 10px 1px 2px }
+  .gallery .atlas canvas { width: min(96%, 18svh); min-width: 120px }
+  .gallery .atlas h2 {
+    display: grid;
+    place-items: center;
+    font-size: clamp(15px, 4.3vw, 19px);
+    height: 2.25em;
+    margin: 5px auto 0;
+    line-height: 1.11;
+    max-width: 97%;
+  }
+  .gallery .atlas p { display: none }
+  .gallery .atlas section > div {
+    margin-top: 0;
+    gap: clamp(6px, 2vw, 14px);
+    font-size: clamp(12px, 3.4vw, 15px);
+  }
+  .gallery .atlas section > div a { gap: 4px; padding: 0 2px }
+  .gallery .atlas section > div a:first-child::before { width: 13px; height: 13px }
+  .gallery .atlas svg { width: 11px; height: 11px }
+}
+@media (max-width: 354px) {
+  .gallery .atlas section > div a:first-child::before, .gallery .atlas svg { display: none }
+  .gallery .atlas section > div { gap: 14px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery .atlas a:is(:hover,:focus-visible) canvas { transform: none }
+  .gallery .atlas h2 { transition: none }
+}
+
+/* Original diagrams in the extended reading sections */
+.plate{margin:20px 0 26px;max-width:100%}
+.plate button{position:relative;width:100%;height:auto;cursor:zoom-in}
+.plate img{width:100%;height:auto;display:block;object-fit:contain}
+.plate button span{position:absolute;right:0;top:-14px;background:white;color:var(--soft);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.plate button:hover span,.plate button:focus-visible span{color:var(--sea);border-color:currentColor}
+.plate button svg{width:16px;height:16px}
+.plate figcaption{font-size:16px;color:var(--soft);line-height:1.55;margin-top:12px}
+body:has(.enlarged[open]){overflow:hidden}
+dialog.enlarged[open]{width:min(96vw,1600px);max-width:96vw;padding:16px 24px 20px;max-height:94dvh;display:flex;flex-direction:column;gap:12px;border-radius:10px}
+.enlarged>div:first-child{display:flex;align-items:center;gap:6px}
+.enlarged strong{margin-right:auto;font-size:clamp(17px,2.1vw,25px);line-height:1.18}
+.enlarged button{flex:none;color:var(--sea);font-size:26px}
+.enlarged p{font-size:17px;margin:0 auto;max-width:80ch;line-height:1.5}
+.plateView{width:100%;min-height:0;overflow:auto;overscroll-behavior:contain}
+.plateView img{display:block;width:100%;max-height:62dvh;object-fit:contain;cursor:zoom-in}
+.plateView.zoom img{width:max(1550px,160%);max-height:none;cursor:zoom-out}
+@media(max-width:700px){
+ dialog.enlarged[open]{padding:12px 10px 18px;gap:16px}
+ .enlarged p{font-size:16px;max-height:27dvh;overflow:auto}
+ .plateView.zoom img{width:1150px}
+}
+@media(max-height:520px){.enlarged p{max-height:18dvh;overflow:auto}.plateView img{max-height:54dvh}}
+
+#credits{
+ --inset:clamp(14px,1.35vw,22px);
+ display:flex;align-items:center;justify-content:space-between;gap:12px;
+ width:100%;margin:0;padding:0 max(var(--inset),env(safe-area-inset-right)) env(safe-area-inset-bottom) max(var(--inset),env(safe-area-inset-left));
+ pointer-events:none
+}
+#credits a,#credits button{pointer-events:auto}
+#credits a{font:400 12px/1.4 DM,Arial,sans-serif;color:#747474}
+#credits button{width:auto;height:44px;font-size:13px;color:var(--sea)}
+#credits :is(a,button):hover{text-decoration:underline;text-underline-offset:4px}
+.gallery{display:flex;flex-direction:column;min-height:100dvh}
+.gallery header{margin-block:0}
+.gallery #stage{margin-bottom:6px}
+.gallery #credits{margin-top:auto}
+@media(min-width:1051px) and (min-height:650px){
+ .reading #credits{position:fixed;bottom:0;left:0;z-index:3}
+}
+@media(min-width:1051px){
+ .sim #stage{min-height:calc(100dvh - var(--nav))}
+ .sim #credits{margin-top:calc(-44px - env(safe-area-inset-bottom));position:relative}
+}
+#bibliography{width:min(580px,94vw);padding:clamp(20px,4vw,36px);overscroll-behavior:contain}
+body:has(#bibliography[open]){overflow:hidden}
+#closeSources{position:absolute;top:7px;right:7px}
+#refTitle{font:normal 29px/1.15 var(--serif);padding-right:25px}
+#creditNote{font-size:15px;line-height:1.55;margin:14px 0 22px}
+#refList h3{margin:26px 0 9px;font:normal 23px/1.2 var(--serif)}
+#refList a{display:block;position:relative;border-top:1px solid var(--line);padding:14px 24px 14px 0;line-height:1.4;color:var(--sea)}
+#refList a::after{content:'↗';position:absolute;right:2px;top:13px}
+#refList a:hover span{text-decoration:underline;text-underline-offset:3px}
+#refList cite{display:block;color:var(--soft);font:normal 14px/1.4 DM,Arial,sans-serif;margin-top:3px}

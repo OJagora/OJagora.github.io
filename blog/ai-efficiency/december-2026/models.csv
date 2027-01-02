@@ -1,0 +1,38 @@
+name,setting,lab,month,activeB,totalB,outputK,score,heldOut,source,card,KHI-S,KHI-C,KHI-F
+"Kimi K3.1 Pro","","Kimi","2026-10",104,2800,72.2,47,false,"https://artificialanalysis.ai/models/kimi-k3-1-pro","",15.6217,17.5625,16.8085
+"DeepSeek V4.1 Flash 1214","Max","DeepSeek","2026-12",16,552,208,41,false,"https://artificialanalysis.ai/models/deepseek-v4-1-flash","",20.2628,11.2922,7.4895
+"Mistral 5 Flash","Max","Mistral","2026-12",24.1,422.1,113,40,true,"https://artificialanalysis.ai/models/mistral-5-0-flash","https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",16.9341,14.0760,10.9214
+"Amazon Ergo","","Amazon","2026-12",55,1100,141,38,false,"https://artificialanalysis.ai/models/amazon-ergo","",10.2433,5.4286,4.8083
+"Mistral 5 Nano","Max","Mistral","2026-12",6.7,95.2,115,36,true,"https://artificialanalysis.ai/models/mistral-5-0-nano","https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",20.2115,16.8375,11.6551
+"Tencent Hy4","","Tencent","2026-11",50.2,774,78.1,35,false,"https://artificialanalysis.ai/models/tencent-hy4","",7.7625,8.7352,7.4807
+"Ling 3.2 Flash","","InclusionAI","2026-12",25,560,189,33,false,"https://artificialanalysis.ai/models/ling-3-2-flash","",9.7257,1.8171,0.3966
+"ERNIE 5.5 Flash Preview","","Baidu","2026-11",14,280,138,31,false,"https://artificialanalysis.ai/models/ernie-5-5-flash","",11.0220,6.0519,3.6718
+"Inkling 2 Small","","Thinking Machines","2026-11",17,594,150,31,false,"https://artificialanalysis.ai/models/inkling-2-small","",9.9182,4.1798,0.3223
+"MiMo-V2.6-Pro","","Xiaomi","2026-09",42,1000,121,30,false,"https://artificialanalysis.ai/models/mimo-v2-6-pro","",3.7764,0.3942,2.3032
+"MiniMax-M3.1-Flash","","MiniMax","2026-10",23,428,138,29,false,"https://artificialanalysis.ai/models/minimax-m3-1-flash","",6.1997,1.3627,2.0238
+"Qwen3.8-Flash-Next","","Alibaba","2026-08",6,176,148,28,false,"https://artificialanalysis.ai/models/qwen3-8-flash-next","",12.8388,6.9533,6.0259
+"GLM-5.3-Flash","Max","Z.ai","2026-08",18,320,134,28,false,"https://artificialanalysis.ai/models/glm-5-3-flash","",6.5932,1.9799,5.2414
+"MiMo-V2.6-Flash","","Xiaomi","2026-09",15,309,132,27,false,"https://artificialanalysis.ai/models/mimo-v2-6-flash","",6.6297,2.1155,2.6756
+"Mistral Large 4","High","Mistral","2026-10",52,1100,82,26,false,"https://artificialanalysis.ai/models/mistral-large-4","",-1.4378,-0.9350,-1.6270
+"Muse Spark Open","Xhigh","Meta","2026-10",42,816,66.4,25,false,"https://artificialanalysis.ai/models/muse-spark-open","",-1.2236,1.2979,-0.6394
+"Qwen4 35B A3B","Xhigh","Alibaba","2026-12",3,35,205,25,false,"https://artificialanalysis.ai/models/qwen4-35b-a3b","",13.7794,4.5027,1.2964
+"Tencent Hy4 Flash","","Tencent","2026-11",12,220,41.5,24,false,"https://artificialanalysis.ai/models/tencent-hy4-flash","",4.8983,11.7078,3.0440
+"Ling-3.2-air","","InclusionAI","2026-11",5.5,124,222,23,false,"https://artificialanalysis.ai/models/ling-3-2-air","",8.3335,-1.5644,-4.1598
+"DeepSeek V4 Pro 0813","Max","DeepSeek","2026-08",49,1600,98.7,23,false,"https://artificialanalysis.ai/models/deepseek-v4-pro","",-4.1000,-5.4368,-4.0057
+"Inkling 2 Mini","","Thinking Machines","2026-11",5.4,26,152,20,false,"https://artificialanalysis.ai/models/inkling-2-mini","",5.4378,-0.7384,1.1986
+"K2 Horizon 375B A23B","","Institute of Foundation Models","2026-09",23,375,64.1,18,false,"https://artificialanalysis.ai/models/k2-horizon-375b-a23b","",-4.8003,-2.0934,-3.3174
+"Beam 1.0","","Reflection","2026-10",23,501,34.2,18,false,"https://artificialanalysis.ai/models/reflection-beam","",-4.8003,4.0870,-3.2250
+"K2 Horizon MoVA 36B A4B","","Institute of Foundation Models","2026-09",4,36,96.2,14,false,"https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b","",1.1439,-0.6123,-1.2968
+"Nemotron 3.5 Super VL","","NVIDIA","2026-10",12,120,81.4,14,false,"https://artificialanalysis.ai/models/nemotron-3-5-super-vl","",-5.1017,-4.9199,-5.9131
+"Inkling","Xhigh","Thinking Machines","2026-07",41,975,51.3,13,false,"https://artificialanalysis.ai/models/inkling","",-13.0866,-8.0333,-7.5322
+"Nemotron 3 Ultra 550B A55B","Reasoning","NVIDIA","2026-06",55,550,51.5,12,false,"https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b","",-15.7567,-10.6628,-4.2025
+"MiniCPM5-15B-A2.5B","","OpenBMB","2026-12",2.8,15,83.6,11,false,"https://artificialanalysis.ai/models/minicpm5-15b-a2-5b","",0.1716,-0.2992,-5.0575
+"A.X-K2","","SK Telecom","2026-08",33,692,141,9,false,"https://artificialanalysis.ai/models/a-x-k2","",-15.8526,-20.8044,-16.5534
+"K-EXAONE 2.0","","LG AI Research","2026-08",37,750,55.4,8,false,"https://artificialanalysis.ai/models/k-exaone-2-0","",-17.5031,-13.2337,-13.4609
+"Command A+","","Cohere","2026-05",25,218,35.6,6,false,"https://artificialanalysis.ai/models/command-a-plus","",-17.2743,-8.7593,-3.9351
+"Nemotron 3.5 Lightning","","NVIDIA","2026-08",3.6,31.6,65,6,false,"https://artificialanalysis.ai/models/nemotron-3-5-lightning","",-6.2571,-4.1847,-5.4951
+"Gemma 4 E4B","Reasoning","Google","2026-04",4.5,8,16.2,5,false,"https://artificialanalysis.ai/models/gemma-4-e4b","",-8.5257,7.2753,12.2716
+"Mistral Small 4","Reasoning","Mistral","2026-03",6.5,119,14.4,4,false,"https://artificialanalysis.ai/models/mistral-small-4","",-11.6162,5.4421,2.3471
+"Gemma 4 26B A4B","Reasoning","Google","2026-04",3.8,25.2,114,4,false,"https://artificialanalysis.ai/models/gemma-4-26b-a4b","",-8.5645,-12.0047,-2.7825
+"gpt-oss-120b","High","OpenAI","2025-08",5.1,117,73.5,4,false,"https://artificialanalysis.ai/models/gpt-oss-120b","",-10.2372,-9.2805,5.6081
+"North Mini Code","","Cohere","2026-06",3,30,30.1,3,false,"https://artificialanalysis.ai/models/north-mini-code","",-8.2206,1.3768,-1.8103

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Scanner X en mouvement</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="go" viewBox="0 0 24 24"><path d="M5 4.7Q5 2.4 7 3.5L20 11Q21.7 12 20 13L7 20.5Q5 21.6 5 19.3Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+</svg>
+<main>
+ <section class="study" aria-label="Acquisition">
+  <div class="acquire">
+   <div><h2>Scanner</h2><canvas id="scan" tabindex="0" aria-label="Scanner. On déplace les inclusions ou on fait tourner l’anneau en le saisissant par le bord." title="Déplacer une inclusion ou faire tourner le scanner par le bord"></canvas></div>
+   <div><h2>Projection</h2><canvas id="relief" tabindex="0" aria-label="Profils en relief. On fait glisser le pointeur verticalement pour basculer la vue, horizontalement pour tourner le scanner." title="Glisser vers le haut ou double-cliquer pour voir le sinogramme"></canvas></div>
+   <div><h2>Sinogramme</h2><canvas id="sino" tabindex="0" aria-label="Sinogramme. Sélectionner un angle et un rayon." title="Choisir un angle et un rayon"></canvas></div>
+   <svg id="projectionGuide" aria-hidden="true">
+    <path class="plane"/><path class="guides"/><path class="nodes"/>
+   </svg>
+  </div>
+ </section>
+ <div class="processing">
+  <section class="unfiltered">
+   <h2>Rétroprojection sans filtre</h2>
+   <canvas id="raw" tabindex="0" aria-label="Vues sans filtre. Glisser pour feuilleter la pile, cliquer pour voir la coupe." title="Cliquer pour basculer entre la pile et la coupe. Glisser pour sortir une feuille de la pile."></canvas>
+  </section>
+  <section class="filter">
+   <div class="bar"><button id="sweep" class="play" aria-label="Animer le filtre"><svg><use href="#go"/></svg></button><h2>Filtre</h2></div>
+   <canvas id="profile" tabindex="0" aria-label="Filtre rampe. Ondes de Fourier de la projection. Régler le gain en glissant au centre de chaque ligne. Les flèches permettent de choisir une ligne et de modifier son gain."></canvas>
+  </section>
+  <section class="filtered">
+   <h2>Rétroprojection filtrée</h2>
+   <canvas id="fbp" tabindex="0" aria-label="Vues filtrées. Glisser pour feuilleter la pile, cliquer pour voir la coupe." title="Cliquer pour basculer entre la pile et la coupe. Glisser pour sortir une feuille de la pile."></canvas>
+  </section>
+ </div>
+  <div class="transport">
+   <button class="play run" aria-label="Faire tourner le scanner"><svg><use href="#go"/></svg></button>
+   <label for="angle">θ</label>
+   <div class="track"><input type="range" min="0" max="360" step="1" value="240" id="angle" aria-label="Angle du scanner"><div><span>0°</span><span>45°</span><span>90°</span><span>135°</span><span>180°</span></div></div>
+  </div>
+</main>
+<script src="../i18n.js"></script>
+<script src="physics.js"></script>
+<script src="views.js"></script>
+<script src="filter.js"></script>
+<script src="volume.js"></script>
+<script src="app.js"></script>
+</html>

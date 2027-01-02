@@ -1,0 +1,150 @@
+{
+  "_AiEfficiencyPage-!~{009}~.js": {
+    "file": "assets/AiEfficiencyPage-LMT_oBdV.css",
+    "src": "_AiEfficiencyPage-!~{009}~.js"
+  },
+  "index.html": {
+    "file": "assets/index-BHxNp7bW.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/components/AiRewindPage.jsx",
+      "src/components/AiProfitabilityPage.jsx",
+      "src/components/AiUsageGrowthPage.jsx",
+      "src/components/AiEfficiencyPage.jsx",
+      "src/components/PretrainingLossPage.jsx",
+      "src/components/AiAccessGapPage.jsx",
+      "src/components/AiInnerCirclePage.jsx",
+      "src/components/AiRewindPage.jsx",
+      "src/components/PretrainingLossPage.jsx",
+      "src/components/AiProfitabilityPage.jsx",
+      "src/components/AiUsageGrowthPage.jsx",
+      "src/components/AiInnerCirclePage.jsx",
+      "src/components/AiAccessGapPage.jsx",
+      "src/components/AiEfficiencyPage.jsx"
+    ],
+    "css": [
+      "assets/index-DDifrsjf.css"
+    ]
+  },
+  "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-italic.woff2": {
+    "file": "assets/dm-sans-latin-ext-wght-italic-DUE6_iCb.woff2",
+    "src": "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-normal.woff2": {
+    "file": "assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2",
+    "src": "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-italic.woff2": {
+    "file": "assets/dm-sans-latin-wght-italic-Cz4n9dED.woff2",
+    "src": "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2": {
+    "file": "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+    "src": "node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff": {
+    "file": "assets/newsreader-latin-400-italic-CNZoH1hn.woff",
+    "src": "node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff"
+  },
+  "node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff2": {
+    "file": "assets/newsreader-latin-400-italic-CEihAR-f.woff2",
+    "src": "node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff2"
+  },
+  "src/components/AiAccessGapPage.jsx": {
+    "file": "assets/AiAccessGapPage-Cp641yow.js",
+    "name": "AiAccessGapPage",
+    "src": "src/components/AiAccessGapPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiAccessGapPage-C3q2BQJE.css",
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/AiEfficiencyPage.jsx": {
+    "file": "assets/AiEfficiencyPage-DjmQPGvB.js",
+    "name": "AiEfficiencyPage",
+    "src": "src/components/AiEfficiencyPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiEfficiencyPage-CcmVIPl1.css",
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/AiInnerCirclePage.jsx": {
+    "file": "assets/AiInnerCirclePage-CUPIffXV.js",
+    "name": "AiInnerCirclePage",
+    "src": "src/components/AiInnerCirclePage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiInnerCirclePage-sVJOiq2A.css"
+    ]
+  },
+  "src/components/AiProfitabilityPage.jsx": {
+    "file": "assets/AiProfitabilityPage-BgaJEQ-8.js",
+    "name": "AiProfitabilityPage",
+    "src": "src/components/AiProfitabilityPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiProfitabilityPage-W7y4hBla.css"
+    ]
+  },
+  "src/components/AiRewindPage.jsx": {
+    "file": "assets/AiRewindPage-BB5c6piJ.js",
+    "name": "AiRewindPage",
+    "src": "src/components/AiRewindPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiRewindPage-CaRhb6rt.css"
+    ],
+    "assets": [
+      "assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2",
+      "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+      "assets/dm-sans-latin-ext-wght-italic-DUE6_iCb.woff2",
+      "assets/dm-sans-latin-wght-italic-Cz4n9dED.woff2",
+      "assets/newsreader-latin-400-italic-CEihAR-f.woff2",
+      "assets/newsreader-latin-400-italic-CNZoH1hn.woff"
+    ]
+  },
+  "src/components/AiUsageGrowthPage.jsx": {
+    "file": "assets/AiUsageGrowthPage-BuWu5H-4.js",
+    "name": "AiUsageGrowthPage",
+    "src": "src/components/AiUsageGrowthPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/AiUsageGrowthPage-30fZhIsg.css",
+      "assets/AiEfficiencyPage-LMT_oBdV.css"
+    ]
+  },
+  "src/components/PretrainingLossPage.jsx": {
+    "file": "assets/PretrainingLossPage-qiWJ2kTm.js",
+    "name": "PretrainingLossPage",
+    "src": "src/components/PretrainingLossPage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "css": [
+      "assets/PretrainingLossPage-RXo2kgpY.css"
+    ]
+  }
+}
